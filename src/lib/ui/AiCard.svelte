@@ -74,6 +74,10 @@
   .card {
     display: grid;
     gap: 10px;
+    padding: 18px 20px;
+    border-radius: var(--radius);
+    background: var(--surface);
+    border: 1px solid var(--border);
   }
 
   h2,

@@ -14,6 +14,8 @@
   import CaptureLanding from './lib/ui/CaptureLanding.svelte';
   import Inbox from './lib/ui/Inbox.svelte';
   import Reader from './lib/ui/Reader.svelte';
+  import RootsExplorer from './lib/ui/RootsExplorer.svelte';
+  import RootsPractice from './lib/ui/RootsPractice.svelte';
   import ReadingList from './lib/ui/ReadingList.svelte';
   import Journal from './lib/ui/Journal.svelte';
   import Onboarding from './lib/ui/Onboarding.svelte';
@@ -35,7 +37,9 @@
     | { name: 'placement' }
     | { name: 'journal' }
     | { name: 'reading' }
-    | { name: 'reader'; id: string };
+    | { name: 'reader'; id: string }
+    | { name: 'roots' }
+    | { name: 'roots-practice'; back: 'roots' | 'today' };
 
   let view = $state<View>({ name: 'tabs' });
   let tab = $state<Tab>('today');
@@ -177,6 +181,20 @@
 {:else if view.name === 'reader'}
   <TopBar />
   <Reader id={view.id} onclose={() => (view = { name: 'reading' })} />
+{:else if view.name === 'roots'}
+  <TopBar />
+  <RootsExplorer
+    onpractice={() => (view = { name: 'roots-practice', back: 'roots' })}
+    onclose={() => home('progress')}
+  />
+{:else if view.name === 'roots-practice'}
+  <TopBar />
+  <RootsPractice
+    onclose={() =>
+      view.name === 'roots-practice' && view.back === 'roots'
+        ? (view = { name: 'roots' })
+        : home('today')}
+  />
 {:else if view.name === 'placement'}
   <PlacementFlow continueLabel="Done" oncontinue={() => home('progress')} oncancel={() => home()} />
 {:else if view.name === 'summary'}
@@ -196,6 +214,7 @@
         onstart={(session) => (view = { name: 'session', session })}
         onplacement={() => (view = { name: 'placement' })}
         oninbox={() => home('inbox')}
+        onroots={() => (view = { name: 'roots-practice', back: 'today' })}
       />
       {#if !installed}
         <section class="card tip" aria-label="Install tip">
@@ -213,6 +232,7 @@
       <Progress
         onplacement={() => (view = { name: 'placement' })}
         onjournal={() => (view = { name: 'journal' })}
+        onroots={() => (view = { name: 'roots' })}
       />
     {:else}
       <Settings {offlineReady} {persistent} />

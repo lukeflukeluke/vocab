@@ -12,6 +12,7 @@ import type {
   WordSource,
   WordStatus,
 } from '../events/types';
+import type { RootProgress } from '../roots/roots';
 import type { Memory } from '../scheduler/memory';
 
 /** Everything the app knows, rebuilt by replaying the event log. Never stored. */
@@ -35,6 +36,8 @@ export interface State {
   readings: Record<string, Reading>;
   /** Times each word was seen in the wild (PLAN 9), by entry id. */
   seen: Record<string, number>;
+  /** Roots practised (ROADMAP S13), by root id. */
+  roots: Record<string, RootProgress>;
   /** Number of events replayed. */
   eventCount: number;
   /** Time of the latest event replayed, or 0 for an empty log. */
@@ -129,6 +132,7 @@ export function emptyState(): State {
     feedback: {},
     readings: {},
     seen: {},
+    roots: {},
     eventCount: 0,
     latestEventTime: 0,
   };

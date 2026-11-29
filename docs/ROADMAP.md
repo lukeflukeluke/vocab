@@ -314,7 +314,7 @@ app highlights words you are learning and frontier words you don't know yet; tap
 capture it with its sentence. Includes "seen in the wild" logging and handling of word
 forms (studies, studied, studying).
 
-### [ ] S13: Roots
+### [x] S13: Roots
 About 150 roots and affixes as content, each with its own recognition track; "decode
 it" exercises; roots on word pages; and a root explorer.
 

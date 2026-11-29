@@ -11,7 +11,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Entry } from '../src/lib/content/types';
-import { validateAcademic, validateEntries } from '../src/lib/content/validate';
+import { validateAcademic, validateRoots, validateEntries } from '../src/lib/content/validate';
 
 const root = new URL('../content/', import.meta.url).pathname;
 const entriesDir = join(root, 'entries');
@@ -52,13 +52,20 @@ const academic = existsSync(academicFile)
   ? (JSON.parse(readFileSync(academicFile, 'utf8')) as Record<string, object>)
   : {};
 
+// Roots and affixes (ROADMAP S13).
+const rootsFile = join(root, 'roots.json');
+const roots = existsSync(rootsFile)
+  ? (JSON.parse(readFileSync(rootsFile, 'utf8')) as unknown[])
+  : [];
+
 const issues = [
   ...validateEntries(entries, candidates),
   ...validateAcademic(academic, entries),
+  ...validateRoots(roots),
 ].filter((issue) => !onlyIds || onlyIds.has(issue.id));
 for (const issue of issues) console.error(`${issue.id}  ${issue.field}: ${issue.message}`);
 console.log(
-  `${entries.length} entries in ${files.length} files, ${Object.keys(academic).length} academic pairs, ${issues.length} problems`,
+  `${entries.length} entries in ${files.length} files, ${Object.keys(academic).length} academic pairs, ${roots.length} roots, ${issues.length} problems`,
 );
 
 const previewAt = process.argv.indexOf('--preview');

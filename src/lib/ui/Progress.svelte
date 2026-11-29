@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { ROOTS } from '../roots/data';
   import { now as clockNow, tzOffsetMinutes } from '../clock';
   import { studyDay } from '../scheduler/day';
   import type { Stage } from '../scheduler/stages';
@@ -11,9 +12,11 @@
   interface Props {
     onplacement: () => void;
     onjournal: () => void;
+    onroots: () => void;
   }
 
-  let { onplacement, onjournal }: Props = $props();
+  let { onplacement, onjournal, onroots }: Props = $props();
+  const rootsMet = $derived(Object.keys(vocab.state.roots).length);
   const accepted = $derived(
     Object.values(vocab.state.words).reduce(
       (n, w) => n + w.sentences.filter((s) => s.accepted).length,
@@ -167,6 +170,16 @@
       : 'Sentences you write with your words collect here.'}
   </p>
   <button class="btn wide" data-testid="open-journal" onclick={onjournal}>Open the journal</button>
+</section>
+
+<section class="card">
+  <h2>Word parts</h2>
+  <p class="muted small">
+    {rootsMet
+      ? `${rootsMet} of ${ROOTS.length} roots and affixes met.`
+      : `${ROOTS.length} roots and affixes (spec, bene, -cracy...) that unlock words you have never seen.`}
+  </p>
+  <button class="btn wide" data-testid="open-roots" onclick={onroots}>Explore roots</button>
 </section>
 
 <section class="card">
