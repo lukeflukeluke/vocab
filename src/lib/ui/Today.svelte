@@ -5,7 +5,6 @@
   import { yourBank } from '../content/yourBank';
   import { unsorted } from '../inbox/inbox';
   import { reminders } from '../reminders/reminders.svelte';
-  import { paceFromHistory } from '../scheduler/budget';
   import { studyDay } from '../scheduler/day';
   import { DAY_MS } from '../scheduler/memory';
   import { planDay, type DayPlan } from '../scheduler/planner';
@@ -14,6 +13,7 @@
   import { todaysSession } from '../session/today';
   import { vocab } from '../state/store.svelte';
   import { funnel, LADDER, streak } from '../stats/stats';
+  import { pendingCheckIn, pickUseToday } from '../session/useToday';
   import Ring from './Ring.svelte';
 
   // The Today screen (PLAN 7): what is left of today, Start, and 2-minute mode.
@@ -28,9 +28,23 @@
 
   const bank = $derived(yourBank(getBank(), vocab.state));
   const toSort = $derived(unsorted(vocab.state).length);
+
   const now = clockNow();
   const tz = tzOffsetMinutes();
   const today = studyDay(now, tz);
+
+  // "Use it today" (U2): two words at Use to use for real, and yesterday's check-in.
+  const useIds = $derived(vocab.state.useToday[today] ?? pickUseToday(vocab.state, today, tz));
+  const useWords = $derived(useIds.flatMap((id) => bank.byId.get(id) ?? []));
+  const checkIn = $derived(pendingCheckIn(vocab.state, today));
+  $effect(() => {
+    if (!vocab.state.useToday[today] && useIds.length) {
+      void vocab.record({ type: 'use_today_set', day: today, entryIds: [...useIds] });
+    }
+  });
+  function logUse(day: number, entryId: string, used: boolean) {
+    void vocab.record({ type: 'use_logged', entryId, day, used });
+  }
 
   /** Days between placement tests (PLAN 3.1: monthly). */
   const RETEST_DAYS = 30;
@@ -49,17 +63,9 @@
   });
   const reviews = $derived(todays.reviews.length);
   const newWords = $derived(todays.newWords.length);
-  const steps = $derived(reviews + newWords + leftover.length);
-  // Writing tasks (U1) arrive in S10; until then their time is not part of a session.
-  const minutes = $derived(
-    Math.max(
-      1,
-      Math.round(
-        (todays.estimatedSeconds - todays.writing.length * paceFromHistory(vocab.state).writing) /
-          60,
-      ),
-    ),
-  );
+  const writing = $derived(todays.writing.length);
+  const steps = $derived(reviews + newWords + leftover.length + writing);
+  const minutes = $derived(Math.max(1, Math.round(todays.estimatedSeconds / 60)));
   const started = $derived(todays.spentSeconds > 0);
   // Nothing left today: no reminder needed (server/reminders.ts).
   $effect(() => {
@@ -148,6 +154,7 @@
       {#if leftover.length && !newWords}<li class="new">
           finish {plural(leftover.length, 'new word')}
         </li>{/if}
+      {#if writing}<li>{plural(writing, 'sentence')} to write</li>{/if}
     </ul>
     {#if todays.backlog}
       <p class="soft">{plural(todays.backlog, 'more review')} will wait until tomorrow.</p>
@@ -182,6 +189,51 @@
     </span>
   </div>
 </section>
+
+{#if checkIn}
+  <section class="card" data-testid="use-check-in" aria-labelledby="check-in-heading">
+    <p class="eyebrow">Check-in</p>
+    <h2 id="check-in-heading">
+      {checkIn.day === today - 1 ? 'Yesterday' : 'Recently'}, did you use these for real?
+    </h2>
+    {#each checkIn.entryIds as id (id)}
+      {@const w = bank.byId.get(id)}
+      {#if w}
+        <div class="use-row">
+          <strong>{w.headword}</strong>
+          <span class="use-buttons">
+            <button
+              class="btn"
+              data-testid="used-yes"
+              onclick={() => logUse(checkIn.day, id, true)}
+            >
+              Yes
+            </button>
+            <button
+              class="btn quiet"
+              data-testid="used-no"
+              onclick={() => logUse(checkIn.day, id, false)}
+            >
+              Not yet
+            </button>
+          </span>
+        </div>
+      {/if}
+    {/each}
+  </section>
+{/if}
+
+{#if useWords.length}
+  <section class="card use" data-testid="use-today" aria-labelledby="use-heading">
+    <p class="eyebrow">Use it today</p>
+    <h2 id="use-heading">Slip these into a conversation, a message or your writing</h2>
+    <ul class="use-list">
+      {#each useWords as w (w.id)}
+        <li><strong>{w.headword}</strong> <span class="soft-text">{w.definition}</span></li>
+      {/each}
+    </ul>
+  </section>
+{/if}
 
 {#if inHoard}
   <section class="card hoard" aria-label="Your hoard">
@@ -416,6 +468,47 @@
   .ladder-mini span {
     flex-basis: 0;
     min-width: 0;
+  }
+
+  .use-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .use-row strong,
+  .use-list strong {
+    font-family: var(--serif);
+    font-size: 1.15rem;
+  }
+
+  .use-buttons {
+    display: flex;
+    gap: 6px;
+  }
+
+  .use-buttons .btn {
+    min-height: 40px;
+    padding: 6px 14px;
+  }
+
+  .use-list {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .soft-text {
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+
+  .use {
+    border-color: var(--accent);
   }
 
   .placement {

@@ -26,6 +26,22 @@
   let message = $state<{ text: string; bad?: boolean } | null>(null);
   let busyStart = $state(vocab.state.settings.busyStart ?? '');
   let busyEnd = $state(vocab.state.settings.busyEnd ?? '');
+  let subjects = $state((vocab.state.settings.subjects ?? []).join(', '));
+
+  async function saveSubjects() {
+    const list = subjects
+      .split(/[,;\n]/)
+      .map((s) => s.trim().toLowerCase())
+      .filter(Boolean)
+      .slice(0, 8);
+    await change({ subjects: list });
+    subjects = list.join(', ');
+    message = {
+      text: list.length
+        ? `Writing prompts will use: ${list.join(', ')}.`
+        : 'Subjects cleared. Writing prompts will be general.',
+    };
+  }
   let versionTaps = $state(0);
   const travel = timeTravelDays();
   const showTravel = $derived(travel !== null || versionTaps >= 7);
@@ -143,6 +159,27 @@
 </section>
 
 <section class="card">
+  <h2>Your subjects</h2>
+  <p class="muted small">
+    Writing tasks ask for a sentence you could put in an essay. Name your subjects and they use
+    them.
+  </p>
+  <label class="field">
+    Subjects, separated by commas
+    <input
+      type="text"
+      bind:value={subjects}
+      placeholder="history, economics, English literature"
+      data-testid="subjects"
+      autocomplete="off"
+    />
+  </label>
+  <div class="row">
+    <button class="btn" data-testid="save-subjects" onclick={saveSubjects}>Save</button>
+  </div>
+</section>
+
+<section class="card">
   <h2>How much to remember</h2>
   <div class="choices" role="radiogroup" aria-label="Target recall">
     {#each RETENTION as r (r.value)}
@@ -172,7 +209,7 @@
     <label>To <input type="date" bind:value={busyEnd} data-testid="busy-end" /></label>
   </div>
   <div class="row">
-    <button class="btn" onclick={saveBusy}>Save</button>
+    <button class="btn" data-testid="save-busy" onclick={saveBusy}>Save</button>
     {#if settings.busyStart}
       <button class="btn quiet" onclick={clearBusy}>Clear</button>
     {/if}
@@ -356,6 +393,25 @@
     /* 16px or more stops iPhone zooming in. */
     font: inherit;
     font-size: 1rem;
+  }
+
+  .field {
+    display: grid;
+    gap: 6px;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .field input {
+    width: 100%;
+    min-height: 48px;
+    padding: 8px 12px;
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+    font-size: 1.05rem;
   }
 
   .row {

@@ -11,3 +11,4 @@ __pycache__
 
 # Word-bank pipeline downloads (scripts/wordbank/fetch.py)
 data/raw
+data/placement-shortlist.tsv

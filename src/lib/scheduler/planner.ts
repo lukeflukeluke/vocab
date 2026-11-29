@@ -139,7 +139,9 @@ export function planDay(input: PlanInput): DayPlan {
   const writing: string[] = [];
   if (mode !== 'catch-up') {
     const ready = words
-      .filter((w) => writingReady(w) && !done.wrote.has(w.entryId) && !done.reviewed.has(w.entryId))
+      .filter(
+        (w) => writingReady(w, now) && !done.wrote.has(w.entryId) && !done.reviewed.has(w.entryId),
+      )
       .sort((a, b) => a.memory.production!.firstReview - b.memory.production!.firstReview);
     const cap = newWordsTarget + 2;
     for (const word of ready) {

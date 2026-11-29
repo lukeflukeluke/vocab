@@ -94,7 +94,7 @@ test.describe('after the welcome', () => {
       new Date(today.getTime() + n * 86_400_000).toISOString().slice(0, 10);
     await page.getByTestId('busy-start').fill(inDays(2));
     await page.getByTestId('busy-end').fill(inDays(9));
-    await page.getByRole('button', { name: 'Save' }).click();
+    await page.getByTestId('save-busy').click();
     await expect(page.getByTestId('settings-message')).toContainText('Busy period saved');
     await page.getByTestId('tab-today').click();
     await expect(page.getByTestId('today-done')).toBeVisible();

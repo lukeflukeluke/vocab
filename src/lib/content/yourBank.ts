@@ -17,9 +17,16 @@ export function yourBank(base: Bank, state: State): Bank {
   const made = Object.values(state.entries)
     .filter((e) => !base.byId.has(e.id))
     .map((e): BankEntry => ({ ...e, band: null, priority: 0 }));
+  // Your sentences: ones you captured the word in, and ones you wrote and accepted (U1,
+  // U3), which come back as fill-in-the-blank tests (PLAN 9, sentence journal).
   const withSentences = (entry: BankEntry) => {
-    const contexts = state.words[entry.id]?.contexts;
-    return contexts?.length ? withCapturedSentences(entry, contexts) : entry;
+    const word = state.words[entry.id];
+    if (!word) return entry;
+    const yours = [
+      ...word.contexts,
+      ...word.sentences.filter((s) => s.accepted).map((s) => s.text),
+    ];
+    return yours.length ? withCapturedSentences(entry, yours) : entry;
   };
   const changed = Object.keys(state.entries).length > 0 || hasContexts(state);
   const bank = changed
@@ -30,6 +37,8 @@ export function yourBank(base: Bank, state: State): Bank {
 }
 
 function hasContexts(state: State): boolean {
-  for (const word of Object.values(state.words)) if (word.contexts.length) return true;
+  for (const word of Object.values(state.words)) {
+    if (word.contexts.length || word.sentences.some((s) => s.accepted)) return true;
+  }
   return false;
 }

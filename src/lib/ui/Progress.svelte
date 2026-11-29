@@ -10,9 +10,16 @@
 
   interface Props {
     onplacement: () => void;
+    onjournal: () => void;
   }
 
-  let { onplacement }: Props = $props();
+  let { onplacement, onjournal }: Props = $props();
+  const accepted = $derived(
+    Object.values(vocab.state.words).reduce(
+      (n, w) => n + w.sentences.filter((s) => s.accepted).length,
+      0,
+    ),
+  );
 
   const tz = tzOffsetMinutes();
   const today = studyDay(clockNow(), tz);
@@ -150,6 +157,16 @@
     {week.weeks === 1 ? 'week' : 'weeks'} in a row with 5 or more study days.
   </p>
   <p class="muted small">This week so far: {week.thisWeek} of 7 days.</p>
+</section>
+
+<section class="card">
+  <h2>Your sentences</h2>
+  <p class="muted small">
+    {accepted
+      ? `${accepted} ${accepted === 1 ? 'sentence' : 'sentences'} in your journal.`
+      : 'Sentences you write with your words collect here.'}
+  </p>
+  <button class="btn wide" data-testid="open-journal" onclick={onjournal}>Open the journal</button>
 </section>
 
 <section class="card">

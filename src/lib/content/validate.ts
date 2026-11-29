@@ -175,3 +175,51 @@ function checkSentence(text: string, field: string, fail: (f: string, m: string)
   if (!/^["']?[A-Z]/.test(text ?? '')) fail(field, 'start with a capital letter');
   if (!/[.!?]["']?$/.test(text ?? '')) fail(field, 'end with . ! or ?');
 }
+
+/**
+ * "Make it academic" pairs (content/academic.json, U3): each belongs to an entry; the
+ * casual sentence avoids the word and its family; the model answer uses one of the
+ * word's forms; both are single plain sentences.
+ */
+export function validateAcademic(
+  pairs: Readonly<Record<string, { casual?: unknown; model?: unknown }>>,
+  entries: readonly Entry[],
+): Issue[] {
+  const issues: Issue[] = [];
+  const byId = new Map(entries.map((e) => [e.id, e]));
+  for (const [id, pair] of Object.entries(pairs)) {
+    const fail = (field: string, message: string) => issues.push({ id, field, message });
+    const entry = byId.get(id);
+    if (!entry) {
+      fail('academic', 'no entry with this id');
+      continue;
+    }
+    const { casual, model } = pair;
+    if (typeof casual !== 'string' || typeof model !== 'string') {
+      fail('academic', 'needs a casual and a model sentence');
+      continue;
+    }
+    const forms = [entry.headword, ...entry.forms].map((f) => f.toLowerCase());
+    const family = (entry.family ?? []).map((f) => f.toLowerCase());
+    for (const [field, text] of [
+      ['academic.casual', casual],
+      ['academic.model', model],
+    ] as const) {
+      const n = sentenceLength(text);
+      if (n < 6 || n > 30) fail(field, 'between 6 and 30 words');
+      if (!/^[A-Z"']/.test(text) || !/[.!?]["']?$/.test(text)) {
+        fail(field, 'a capital letter at the start and . ! or ? at the end');
+      }
+      if (/[–—]/.test(text)) fail(field, 'use a normal hyphen, not a long dash');
+      if (/[‘’“”]/.test(text)) fail(field, 'straight quotes only');
+    }
+    const casualWords = wordsIn(casual);
+    if (casualWords.some((w) => forms.includes(w) || family.includes(w))) {
+      fail('academic.casual', 'must not use the word or its family');
+    }
+    if (!wordsIn(model).some((w) => forms.includes(w))) {
+      fail('academic.model', `must use "${entry.headword}" or one of its forms`);
+    }
+  }
+  return issues;
+}

@@ -89,7 +89,13 @@ describe('buildSession', () => {
     for (const id of today.newWords) {
       const prompts = steps
         .filter((s) => s.entryId === id)
-        .flatMap((s) => (s.kind === 'page' || s.kind === 'leech' ? s.promptIds : [s.promptId]));
+        .flatMap((s) =>
+          s.kind === 'page' || s.kind === 'leech'
+            ? s.promptIds
+            : s.kind === 'write'
+              ? []
+              : [s.promptId],
+        );
       expect(new Set(prompts).size).toBe(prompts.length);
     }
   });

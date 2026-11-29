@@ -68,7 +68,11 @@ describe('entryFromSense', () => {
     expect(entry.examples).toEqual([
       { text: sense.context, form: 'posited', setting: 'captured' },
     ]);
-    expect(entry.cloze[0]).toEqual({ text: 'She ___ that the effect was real.', answer: 'posited' });
+    expect(entry.cloze[0]).toEqual({
+      text: 'She ___ that the effect was real.',
+      answer: 'posited',
+      mine: true,
+    });
     expect(entry.cloze[1]!.answer).toBe('posit');
     expect(entry.cloze[1]!.text).toContain('___');
     expect(entry.forms).toEqual(['posited', 'posits', 'positing']);
