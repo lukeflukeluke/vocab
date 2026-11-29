@@ -1,6 +1,8 @@
 <script lang="ts">
   import { aiOn, enrich } from '../ai/ai';
   import type { BankEntry } from '../content/bank';
+  import { ROOTS } from '../roots/data';
+  import { rootsIn } from '../roots/roots';
   import { vocab } from '../state/store.svelte';
   import { exampleFor } from '../session/prompts';
   import { splitAtWord } from '../session/exercises';
@@ -31,6 +33,7 @@
   const ipa = $derived(entry.ipa?.uk ?? entry.ipa?.us);
 
   // A word you made an entry for (captured, not in the bank) can be filled in by AI.
+  const parts = $derived(rootsIn(entry.headword, ROOTS));
   const seenCount = $derived(vocab.state.seen[entry.id] ?? 0);
   const made = $derived(vocab.state.entries[entry.id]);
   const canFill = $derived(Boolean(made && !made.byAi && aiOn(vocab.state)));
@@ -56,6 +59,7 @@
       entry.antonyms.length ||
       entry.confusables.length ||
       entry.roots.length ||
+      parts.length ||
       entry.origin,
     ),
   );
@@ -161,6 +165,19 @@
           {#each entry.confusables as c (c.word)}
             <p><strong>{c.word}</strong>: {c.note}</p>
           {/each}
+        {/if}
+        {#if parts.length}
+          <h3>Word parts</h3>
+          <p class="parts" data-testid="word-parts">
+            {#each parts as r, i (r.id)}{i ? ' · ' : ''}<strong
+                >{r.kind === 'prefix'
+                  ? `${r.id}-`
+                  : r.kind === 'suffix'
+                    ? `-${r.id}`
+                    : r.id}</strong
+              >
+              {r.meaning}{/each}
+          </p>
         {/if}
         {#if entry.roots.length || entry.origin}
           <h3>Roots</h3>

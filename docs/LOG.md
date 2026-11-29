@@ -4,6 +4,37 @@ Newest first. Every session adds an entry at the top.
 
 ---
 
+## 2026-11-29 · S13: Roots
+
+**Done**
+- **Content**: `content/roots.json` with 156 roots and affixes (52 prefixes, 88 roots,
+  16 suffixes). Each has its forms, meaning, origin, 3-5 familiar examples and a "decode
+  it" word with its parts. Haiku writers drafted them and a Sonnet reviewer checked
+  etymology, examples and decode words. `validateRoots` runs in `npm test`.
+- **Practice** (Progress, Word parts; or Today when roots are due):
+  - "What does it mean?" with four meanings of the same kind, and familiar words as a
+    hint.
+  - Once a root has been met twice, "Decode it": a less familiar word with its parts
+    hidden until you answer.
+  - Each root has its own FSRS memory (`root_review` events); up to 4 new roots per
+    practice.
+- **Explorer**: search by form, meaning or example. Each root shows your progress (new,
+  learning, known), its origin, examples, the decode word and the bank words that
+  contain it.
+- **Word page**: "Word parts" lists the roots found in the headword.
+- **Fix**: three new cards (Roots practice, the AI help card in Settings, the reading
+  paste box) were missing their padding, background and border.
+
+**Decisions**
+- Roots get their own short practice and Today card rather than steps inside the daily
+  session, so the daily session stays fitted to its minutes.
+- Matching roots in words is by spelling, so short forms (a-, de-, in-) are left out of
+  matching to avoid false links. The entries' own `roots` field stays as written.
+
+**What's next**: S14, progress you can trust.
+
+---
+
 ## 2026-11-29 · S12: Reading companion
 
 **Done**

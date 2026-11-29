@@ -135,6 +135,20 @@ function applyInPlace(state: State, event: VocabEvent): void {
       }
       return;
     }
+    case 'root_review': {
+      const before = state.roots[event.rootId];
+      state.roots = {
+        ...state.roots,
+        [event.rootId]: {
+          memory: remember(before?.memory ?? null, event.t, event.rating),
+          reviews: [
+            ...(before?.reviews ?? []),
+            { t: event.t, exercise: event.exercise, correct: event.correct },
+          ],
+        },
+      };
+      return;
+    }
     case 'seen_in_wild': {
       state.seen = { ...state.seen, [event.entryId]: (state.seen[event.entryId] ?? 0) + 1 };
       return;

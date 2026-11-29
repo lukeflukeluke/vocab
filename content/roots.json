@@ -1,0 +1,3351 @@
+[
+  {
+    "id": "a",
+    "kind": "prefix",
+    "forms": [
+      "a",
+      "an"
+    ],
+    "meaning": "not, without",
+    "from": "Greek",
+    "source": "a",
+    "examples": [
+      "amoral",
+      "atypical",
+      "anonymous",
+      "atheist"
+    ],
+    "decode": {
+      "word": "amorphous",
+      "meaning": "Having no clear or fixed shape.",
+      "gloss": "a (without) + morph (shape) + -ous (having)"
+    }
+  },
+  {
+    "id": "ab",
+    "kind": "prefix",
+    "forms": [
+      "ab",
+      "abs"
+    ],
+    "meaning": "away from",
+    "from": "Latin",
+    "source": "ab",
+    "examples": [
+      "abnormal",
+      "abduct",
+      "abstract",
+      "absolve"
+    ],
+    "decode": {
+      "word": "abjure",
+      "meaning": "To renounce a belief or claim solemnly and publicly.",
+      "gloss": "ab (away) + jur (swear)"
+    }
+  },
+  {
+    "id": "ad",
+    "kind": "prefix",
+    "forms": [
+      "ad",
+      "ac",
+      "af",
+      "ag",
+      "al",
+      "an",
+      "ap",
+      "ar",
+      "as",
+      "at"
+    ],
+    "meaning": "to, toward",
+    "from": "Latin",
+    "source": "ad",
+    "examples": [
+      "attract",
+      "approach",
+      "assist",
+      "arrive"
+    ],
+    "decode": {
+      "word": "adduce",
+      "meaning": "To cite something as evidence or proof.",
+      "gloss": "ad (to) + duc (lead)"
+    }
+  },
+  {
+    "id": "ambi",
+    "kind": "prefix",
+    "forms": [
+      "ambi"
+    ],
+    "meaning": "both",
+    "from": "Latin",
+    "source": "ambo",
+    "examples": [
+      "ambivalent",
+      "ambidextrous",
+      "ambiguous"
+    ],
+    "decode": {
+      "word": "ambivert",
+      "meaning": "A person with traits of both introvert and extrovert.",
+      "gloss": "ambi (both) + vert (turn)"
+    }
+  },
+  {
+    "id": "ante",
+    "kind": "prefix",
+    "forms": [
+      "ante"
+    ],
+    "meaning": "before",
+    "from": "Latin",
+    "source": "ante",
+    "examples": [
+      "antecedent",
+      "antedate",
+      "anteroom",
+      "antenatal"
+    ],
+    "decode": {
+      "word": "antecede",
+      "meaning": "To go before in time, order or rank.",
+      "gloss": "ante (before) + ced (go)"
+    }
+  },
+  {
+    "id": "anti",
+    "kind": "prefix",
+    "forms": [
+      "anti"
+    ],
+    "meaning": "against",
+    "from": "Greek",
+    "source": "anti",
+    "examples": [
+      "antibiotic",
+      "antidote",
+      "antifreeze",
+      "antisocial"
+    ],
+    "decode": {
+      "word": "antipathy",
+      "meaning": "A strong feeling of dislike or opposition.",
+      "gloss": "anti (against) + path (feeling)"
+    }
+  },
+  {
+    "id": "auto",
+    "kind": "prefix",
+    "forms": [
+      "auto"
+    ],
+    "meaning": "self",
+    "from": "Greek",
+    "source": "autos",
+    "examples": [
+      "autograph",
+      "automatic",
+      "autonomy",
+      "autobiography"
+    ],
+    "decode": {
+      "word": "autocracy",
+      "meaning": "Government by one person with unlimited power.",
+      "gloss": "auto (self) + cracy (government by)"
+    }
+  },
+  {
+    "id": "bene",
+    "kind": "prefix",
+    "forms": [
+      "bene",
+      "ben"
+    ],
+    "meaning": "good, well",
+    "from": "Latin",
+    "source": "bene",
+    "examples": [
+      "benefit",
+      "benevolent",
+      "beneficial",
+      "benefactor"
+    ],
+    "decode": {
+      "word": "beneficent",
+      "meaning": "Doing good, or showing kindness to others.",
+      "gloss": "bene (well) + fic (make, do) + -ent (having)"
+    }
+  },
+  {
+    "id": "bi",
+    "kind": "prefix",
+    "forms": [
+      "bi"
+    ],
+    "meaning": "two",
+    "from": "Latin",
+    "source": "bis",
+    "examples": [
+      "bicycle",
+      "bilingual",
+      "binary",
+      "bifocal"
+    ],
+    "decode": {
+      "word": "bicameral",
+      "meaning": "Having two chambers, as some parliaments do.",
+      "gloss": "bi (two) + camer (chamber)"
+    }
+  },
+  {
+    "id": "circum",
+    "kind": "prefix",
+    "forms": [
+      "circum"
+    ],
+    "meaning": "around",
+    "from": "Latin",
+    "source": "circum",
+    "examples": [
+      "circumference",
+      "circumstance",
+      "circumvent",
+      "circumnavigate"
+    ],
+    "decode": {
+      "word": "circumscribe",
+      "meaning": "To limit or restrict something within set bounds.",
+      "gloss": "circum (around) + scrib (write)"
+    }
+  },
+  {
+    "id": "con",
+    "kind": "prefix",
+    "forms": [
+      "con",
+      "com",
+      "co",
+      "col",
+      "cor"
+    ],
+    "meaning": "together, with",
+    "from": "Latin",
+    "source": "com",
+    "examples": [
+      "connect",
+      "compose",
+      "cooperate",
+      "collect"
+    ],
+    "decode": {
+      "word": "confluence",
+      "meaning": "The place where two rivers or streams join.",
+      "gloss": "con (together) + flu (flow)"
+    }
+  },
+  {
+    "id": "contra",
+    "kind": "prefix",
+    "forms": [
+      "contra",
+      "contro"
+    ],
+    "meaning": "against",
+    "from": "Latin",
+    "source": "contra",
+    "examples": [
+      "contradict",
+      "contrast",
+      "contrary",
+      "controversy"
+    ],
+    "decode": {
+      "word": "contravene",
+      "meaning": "To break or act against a law or rule.",
+      "gloss": "contra (against) + ven (come)"
+    }
+  },
+  {
+    "id": "de",
+    "kind": "prefix",
+    "forms": [
+      "de"
+    ],
+    "meaning": "down, away, undo",
+    "from": "Latin",
+    "source": "de",
+    "examples": [
+      "decline",
+      "deduce",
+      "defrost",
+      "decrease"
+    ],
+    "decode": {
+      "word": "depose",
+      "meaning": "To remove a ruler or leader from power.",
+      "gloss": "de (down) + pos (put)"
+    }
+  },
+  {
+    "id": "dia",
+    "kind": "prefix",
+    "forms": [
+      "dia"
+    ],
+    "meaning": "through, across",
+    "from": "Greek",
+    "source": "dia",
+    "examples": [
+      "diagonal",
+      "diameter",
+      "dialogue",
+      "diagnosis"
+    ],
+    "decode": {
+      "word": "diaphanous",
+      "meaning": "Light and delicate enough to see through.",
+      "gloss": "dia (through) + phan (show)"
+    }
+  },
+  {
+    "id": "dis",
+    "kind": "prefix",
+    "forms": [
+      "dis",
+      "dif",
+      "di"
+    ],
+    "meaning": "apart, not",
+    "from": "Latin",
+    "source": "dis",
+    "examples": [
+      "disagree",
+      "distrust",
+      "dispel",
+      "divide"
+    ],
+    "decode": {
+      "word": "dispirit",
+      "meaning": "To make someone lose courage, hope or enthusiasm.",
+      "gloss": "dis (apart) + spir (breathe)"
+    }
+  },
+  {
+    "id": "dys",
+    "kind": "prefix",
+    "forms": [
+      "dys"
+    ],
+    "meaning": "bad, difficult",
+    "from": "Greek",
+    "source": "dys",
+    "examples": [
+      "dyslexia",
+      "dysfunction",
+      "dystopia",
+      "dyspepsia"
+    ],
+    "decode": {
+      "word": "dysphonia",
+      "meaning": "A disorder of the voice, such as hoarseness.",
+      "gloss": "dys (bad) + phon (sound) + -ia (condition)"
+    }
+  },
+  {
+    "id": "ex",
+    "kind": "prefix",
+    "forms": [
+      "ex",
+      "e",
+      "ef"
+    ],
+    "meaning": "out",
+    "from": "Latin",
+    "source": "ex",
+    "examples": [
+      "exclude",
+      "extract",
+      "emit",
+      "eject"
+    ],
+    "decode": {
+      "word": "exculpate",
+      "meaning": "To clear someone of blame or guilt.",
+      "gloss": "ex (out) + culp (blame) + -ate (verb ending)"
+    }
+  },
+  {
+    "id": "epi",
+    "kind": "prefix",
+    "forms": [
+      "epi",
+      "ep",
+      "eph"
+    ],
+    "meaning": "upon",
+    "from": "Greek",
+    "source": "epi",
+    "examples": [
+      "epidemic",
+      "epitaph",
+      "epidermis",
+      "epicentre"
+    ],
+    "decode": {
+      "word": "epigraph",
+      "meaning": "An inscription on a building, or a quotation opening a book.",
+      "gloss": "epi (upon) + graph (write)"
+    }
+  },
+  {
+    "id": "eu",
+    "kind": "prefix",
+    "forms": [
+      "eu"
+    ],
+    "meaning": "good, well",
+    "from": "Greek",
+    "source": "eu",
+    "examples": [
+      "eulogy",
+      "euphemism",
+      "euphoria"
+    ],
+    "decode": {
+      "word": "euphonious",
+      "meaning": "Pleasant or smooth to the ear.",
+      "gloss": "eu (good) + phon (sound) + -ous (full of)"
+    }
+  },
+  {
+    "id": "extra",
+    "kind": "prefix",
+    "forms": [
+      "extra"
+    ],
+    "meaning": "beyond",
+    "from": "Latin",
+    "source": "extra",
+    "examples": [
+      "extraordinary",
+      "extravagant",
+      "extraterrestrial",
+      "extracurricular"
+    ],
+    "decode": {
+      "word": "extrasensory",
+      "meaning": "Beyond or outside the five ordinary senses.",
+      "gloss": "extra (beyond) + sens (feel)"
+    }
+  },
+  {
+    "id": "hyper",
+    "kind": "prefix",
+    "forms": [
+      "hyper"
+    ],
+    "meaning": "over, excessive",
+    "from": "Greek",
+    "source": "hyper",
+    "examples": [
+      "hyperbole",
+      "hyperactive",
+      "hypersensitive",
+      "hyperlink"
+    ],
+    "decode": {
+      "word": "hypertrophy",
+      "meaning": "Excessive growth or enlargement of an organ or tissue.",
+      "gloss": "hyper (over) + troph (nourish)"
+    }
+  },
+  {
+    "id": "hypo",
+    "kind": "prefix",
+    "forms": [
+      "hypo"
+    ],
+    "meaning": "under, below",
+    "from": "Greek",
+    "source": "hypo",
+    "examples": [
+      "hypothesis",
+      "hypodermic",
+      "hypothermia",
+      "hypotension"
+    ],
+    "decode": {
+      "word": "hypocaust",
+      "meaning": "An ancient Roman heating system built under the floor.",
+      "gloss": "hypo (under) + caust (burn)"
+    }
+  },
+  {
+    "id": "in",
+    "kind": "prefix",
+    "forms": [
+      "in",
+      "im",
+      "il",
+      "ir"
+    ],
+    "meaning": "not",
+    "from": "Latin",
+    "source": "in",
+    "examples": [
+      "inactive",
+      "impossible",
+      "illegal",
+      "irregular"
+    ],
+    "decode": {
+      "word": "inadvertent",
+      "meaning": "Happening without intention or awareness.",
+      "gloss": "in (not) + ad (toward) + vert (turn) + -ent (having)"
+    }
+  },
+  {
+    "id": "inter",
+    "kind": "prefix",
+    "forms": [
+      "inter"
+    ],
+    "meaning": "between",
+    "from": "Latin",
+    "source": "inter",
+    "examples": [
+      "international",
+      "intervene",
+      "interval",
+      "interrupt"
+    ],
+    "decode": {
+      "word": "intercede",
+      "meaning": "To step in and plead on someone else's behalf.",
+      "gloss": "inter (between) + ced (go)"
+    }
+  },
+  {
+    "id": "intra",
+    "kind": "prefix",
+    "forms": [
+      "intra",
+      "intro"
+    ],
+    "meaning": "within",
+    "from": "Latin",
+    "source": "intra",
+    "examples": [
+      "intravenous",
+      "intranet",
+      "introduce",
+      "introvert"
+    ],
+    "decode": {
+      "word": "intramural",
+      "meaning": "Taking place within a single school or institution.",
+      "gloss": "intra (within) + mur (wall)"
+    }
+  },
+  {
+    "id": "mal",
+    "kind": "prefix",
+    "forms": [
+      "mal"
+    ],
+    "meaning": "bad, badly",
+    "from": "Latin",
+    "source": "malus",
+    "examples": [
+      "malfunction",
+      "malice",
+      "malnutrition",
+      "malevolent"
+    ],
+    "decode": {
+      "word": "malediction",
+      "meaning": "A curse, or words that wish harm on someone.",
+      "gloss": "mal (bad) + dict (say) + -ion (act of)"
+    }
+  },
+  {
+    "id": "micro",
+    "kind": "prefix",
+    "forms": [
+      "micro"
+    ],
+    "meaning": "small",
+    "from": "Greek",
+    "source": "mikros",
+    "examples": [
+      "microscope",
+      "microphone",
+      "microwave",
+      "microbe"
+    ],
+    "decode": {
+      "word": "microcosm",
+      "meaning": "A small world or group that reflects a larger whole.",
+      "gloss": "micro (small) + cosm (world)"
+    }
+  },
+  {
+    "id": "mis",
+    "kind": "prefix",
+    "forms": [
+      "mis"
+    ],
+    "meaning": "wrongly",
+    "from": "Old English",
+    "source": "mis",
+    "examples": [
+      "misunderstand",
+      "misjudge",
+      "misspell",
+      "mislead"
+    ],
+    "decode": {
+      "word": "misnomer",
+      "meaning": "A wrong or unsuitable name for something.",
+      "gloss": "mis (wrongly) + nom (name)"
+    }
+  },
+  {
+    "id": "mono",
+    "kind": "prefix",
+    "forms": [
+      "mono"
+    ],
+    "meaning": "one",
+    "from": "Greek",
+    "source": "monos",
+    "examples": [
+      "monologue",
+      "monopoly",
+      "monochrome",
+      "monotone"
+    ],
+    "decode": {
+      "word": "monograph",
+      "meaning": "A detailed piece of writing on a single subject.",
+      "gloss": "mono (one) + graph (write)"
+    }
+  },
+  {
+    "id": "multi",
+    "kind": "prefix",
+    "forms": [
+      "multi"
+    ],
+    "meaning": "many",
+    "from": "Latin",
+    "source": "multus",
+    "examples": [
+      "multiple",
+      "multitude",
+      "multiply",
+      "multimedia"
+    ],
+    "decode": {
+      "word": "multiform",
+      "meaning": "Having many different forms or shapes.",
+      "gloss": "multi (many) + form (shape)"
+    }
+  },
+  {
+    "id": "neo",
+    "kind": "prefix",
+    "forms": [
+      "neo"
+    ],
+    "meaning": "new",
+    "from": "Greek",
+    "source": "neos",
+    "examples": [
+      "neologism",
+      "neonatal",
+      "neolithic",
+      "neophyte"
+    ],
+    "decode": {
+      "word": "neophobia",
+      "meaning": "An unusual fear or dislike of anything new.",
+      "gloss": "neo (new) + phobia (fear of)"
+    }
+  },
+  {
+    "id": "omni",
+    "kind": "prefix",
+    "forms": [
+      "omni"
+    ],
+    "meaning": "all",
+    "from": "Latin",
+    "source": "omnis",
+    "examples": [
+      "omnipotent",
+      "omnivore",
+      "omnibus",
+      "omniscient"
+    ],
+    "decode": {
+      "word": "omnidirectional",
+      "meaning": "Working in or sending to every direction at once.",
+      "gloss": "omni (all) + direct (straight)"
+    }
+  },
+  {
+    "id": "pan",
+    "kind": "prefix",
+    "forms": [
+      "pan"
+    ],
+    "meaning": "all",
+    "from": "Greek",
+    "source": "pan",
+    "examples": [
+      "panorama",
+      "pandemic",
+      "pantheon",
+      "panacea"
+    ],
+    "decode": {
+      "word": "pantheism",
+      "meaning": "The belief that God is present in everything.",
+      "gloss": "pan (all) + theo (god) + -ism (belief)"
+    }
+  },
+  {
+    "id": "para",
+    "kind": "prefix",
+    "forms": [
+      "para",
+      "par"
+    ],
+    "meaning": "beside, beyond",
+    "from": "Greek",
+    "source": "para",
+    "examples": [
+      "parallel",
+      "paradox",
+      "parasite",
+      "paraphrase"
+    ],
+    "decode": {
+      "word": "parapsychology",
+      "meaning": "The study of mental powers that science cannot explain.",
+      "gloss": "para (beyond) + psych (mind) + -logy (study of)"
+    }
+  },
+  {
+    "id": "per",
+    "kind": "prefix",
+    "forms": [
+      "per"
+    ],
+    "meaning": "through, thoroughly",
+    "from": "Latin",
+    "source": "per",
+    "examples": [
+      "perceive",
+      "permit",
+      "persuade",
+      "perfect"
+    ],
+    "decode": {
+      "word": "perspicacious",
+      "meaning": "Quick to notice and understand things.",
+      "gloss": "per (thoroughly) + spic (look) + -acious (full of)"
+    }
+  },
+  {
+    "id": "peri",
+    "kind": "prefix",
+    "forms": [
+      "peri"
+    ],
+    "meaning": "around",
+    "from": "Greek",
+    "source": "peri",
+    "examples": [
+      "perimeter",
+      "periscope",
+      "period",
+      "periphery"
+    ],
+    "decode": {
+      "word": "periphrasis",
+      "meaning": "A roundabout way of saying something.",
+      "gloss": "peri (around) + phras (speak)"
+    }
+  },
+  {
+    "id": "poly",
+    "kind": "prefix",
+    "forms": [
+      "poly"
+    ],
+    "meaning": "many",
+    "from": "Greek",
+    "source": "polys",
+    "examples": [
+      "polygon",
+      "polyglot",
+      "polyester",
+      "polytechnic"
+    ],
+    "decode": {
+      "word": "polyphony",
+      "meaning": "Music with several separate melodies sounding together.",
+      "gloss": "poly (many) + phon (sound)"
+    }
+  },
+  {
+    "id": "post",
+    "kind": "prefix",
+    "forms": [
+      "post"
+    ],
+    "meaning": "after",
+    "from": "Latin",
+    "source": "post",
+    "examples": [
+      "postpone",
+      "postscript",
+      "postgraduate",
+      "postmortem"
+    ],
+    "decode": {
+      "word": "postprandial",
+      "meaning": "Happening or done after a meal.",
+      "gloss": "post (after) + prandi (meal)"
+    }
+  },
+  {
+    "id": "pre",
+    "kind": "prefix",
+    "forms": [
+      "pre"
+    ],
+    "meaning": "before",
+    "from": "Latin",
+    "source": "prae",
+    "examples": [
+      "predict",
+      "prepare",
+      "prevent",
+      "preview"
+    ],
+    "decode": {
+      "word": "prescient",
+      "meaning": "Able to foresee future events.",
+      "gloss": "pre (before) + sci (know) + -ent (having)"
+    }
+  },
+  {
+    "id": "pro",
+    "kind": "prefix",
+    "forms": [
+      "pro",
+      "pur"
+    ],
+    "meaning": "forward, for",
+    "from": "Latin",
+    "source": "pro",
+    "examples": [
+      "project",
+      "proceed",
+      "promote",
+      "purpose"
+    ],
+    "decode": {
+      "word": "propensity",
+      "meaning": "A natural tendency to behave in a certain way.",
+      "gloss": "pro (forward) + pens (hang, weigh)"
+    }
+  },
+  {
+    "id": "proto",
+    "kind": "prefix",
+    "forms": [
+      "proto"
+    ],
+    "meaning": "first",
+    "from": "Greek",
+    "source": "protos",
+    "examples": [
+      "prototype",
+      "protocol",
+      "proton"
+    ],
+    "decode": {
+      "word": "protoplasm",
+      "meaning": "The living material inside a cell.",
+      "gloss": "proto (first) + plasm (form)"
+    }
+  },
+  {
+    "id": "pseudo",
+    "kind": "prefix",
+    "forms": [
+      "pseudo"
+    ],
+    "meaning": "false",
+    "from": "Greek",
+    "source": "pseudes",
+    "examples": [
+      "pseudonym",
+      "pseudoscience",
+      "pseudoscientific"
+    ],
+    "decode": {
+      "word": "pseudomorph",
+      "meaning": "A mineral with the outward shape of a different mineral.",
+      "gloss": "pseudo (false) + morph (shape)"
+    }
+  },
+  {
+    "id": "re",
+    "kind": "prefix",
+    "forms": [
+      "re"
+    ],
+    "meaning": "again, back",
+    "from": "Latin",
+    "source": "re",
+    "examples": [
+      "return",
+      "repeat",
+      "review",
+      "recover"
+    ],
+    "decode": {
+      "word": "recalcitrant",
+      "meaning": "Stubbornly resisting control, authority or discipline.",
+      "gloss": "re (back) + calcitr (kick)"
+    }
+  },
+  {
+    "id": "retro",
+    "kind": "prefix",
+    "forms": [
+      "retro"
+    ],
+    "meaning": "backward",
+    "from": "Latin",
+    "source": "retro",
+    "examples": [
+      "retrospect",
+      "retroactive",
+      "retrofit",
+      "retrospective"
+    ],
+    "decode": {
+      "word": "retrogress",
+      "meaning": "To go back to an earlier or worse state.",
+      "gloss": "retro (backward) + gress (step)"
+    }
+  },
+  {
+    "id": "se",
+    "kind": "prefix",
+    "forms": [
+      "se"
+    ],
+    "meaning": "apart",
+    "from": "Latin",
+    "source": "se",
+    "examples": [
+      "secede",
+      "seclude",
+      "separate",
+      "select"
+    ],
+    "decode": {
+      "word": "sedition",
+      "meaning": "Speech or action that stirs people to rebel against authority.",
+      "gloss": "se (apart) + it (go)"
+    }
+  },
+  {
+    "id": "semi",
+    "kind": "prefix",
+    "forms": [
+      "semi"
+    ],
+    "meaning": "half",
+    "from": "Latin",
+    "source": "semi",
+    "examples": [
+      "semicircle",
+      "semifinal",
+      "semiconscious",
+      "semidetached"
+    ],
+    "decode": {
+      "word": "semidiurnal",
+      "meaning": "Recurring about every twelve hours, as some tides do.",
+      "gloss": "semi (half) + diurn (day)"
+    }
+  },
+  {
+    "id": "sub",
+    "kind": "prefix",
+    "forms": [
+      "sub",
+      "suc",
+      "suf",
+      "sug",
+      "sum",
+      "sup",
+      "sur",
+      "sus"
+    ],
+    "meaning": "under",
+    "from": "Latin",
+    "source": "sub",
+    "examples": [
+      "submarine",
+      "subway",
+      "suspend",
+      "support"
+    ],
+    "decode": {
+      "word": "subterranean",
+      "meaning": "Underground, lying beneath the surface of the earth.",
+      "gloss": "sub (under) + terr (earth) + -an (of)"
+    }
+  },
+  {
+    "id": "super",
+    "kind": "prefix",
+    "forms": [
+      "super"
+    ],
+    "meaning": "above, over",
+    "from": "Latin",
+    "source": "super",
+    "examples": [
+      "superficial",
+      "supervise",
+      "superhuman",
+      "superimpose"
+    ],
+    "decode": {
+      "word": "supercilious",
+      "meaning": "Showing scornful pride, as if looking down on others.",
+      "gloss": "super (over) + cili (eyebrow)"
+    }
+  },
+  {
+    "id": "syn",
+    "kind": "prefix",
+    "forms": [
+      "syn",
+      "sym",
+      "syl",
+      "sys"
+    ],
+    "meaning": "together",
+    "from": "Greek",
+    "source": "syn",
+    "examples": [
+      "synonym",
+      "symphony",
+      "sympathy",
+      "syllable"
+    ],
+    "decode": {
+      "word": "synchronic",
+      "meaning": "Existing or happening at one point in time.",
+      "gloss": "syn (together) + chron (time) + -ic (of)"
+    }
+  },
+  {
+    "id": "tele",
+    "kind": "prefix",
+    "forms": [
+      "tele"
+    ],
+    "meaning": "far",
+    "from": "Greek",
+    "source": "tele",
+    "examples": [
+      "telephone",
+      "telescope",
+      "television",
+      "telegraph"
+    ],
+    "decode": {
+      "word": "telemetry",
+      "meaning": "Automatic measuring and sending of data from a distance.",
+      "gloss": "tele (far) + metr (measure)"
+    }
+  },
+  {
+    "id": "trans",
+    "kind": "prefix",
+    "forms": [
+      "trans"
+    ],
+    "meaning": "across, beyond",
+    "from": "Latin",
+    "source": "trans",
+    "examples": [
+      "transport",
+      "transfer",
+      "translate",
+      "transatlantic"
+    ],
+    "decode": {
+      "word": "transcend",
+      "meaning": "To go beyond the limits of something, or rise above it.",
+      "gloss": "trans (across, beyond) + scend (climb)"
+    }
+  },
+  {
+    "id": "uni",
+    "kind": "prefix",
+    "forms": [
+      "uni"
+    ],
+    "meaning": "one",
+    "from": "Latin",
+    "source": "unus",
+    "examples": [
+      "uniform",
+      "unite",
+      "unicycle",
+      "universe"
+    ],
+    "decode": {
+      "word": "unilateral",
+      "meaning": "Done or decided by one side only, without agreement from others.",
+      "gloss": "uni (one) + later (side)"
+    }
+  },
+  {
+    "id": "acr",
+    "kind": "root",
+    "forms": [
+      "acr"
+    ],
+    "meaning": "sharp, bitter",
+    "from": "Latin",
+    "source": "acer",
+    "examples": [
+      "acrid",
+      "acrimony",
+      "acrimonious"
+    ],
+    "decode": {
+      "word": "acridity",
+      "meaning": "Sharpness or bitterness of smell, taste or manner.",
+      "gloss": "acrid (sharp, bitter) + ity (state of)"
+    }
+  },
+  {
+    "id": "act",
+    "kind": "root",
+    "forms": [
+      "act",
+      "ag"
+    ],
+    "meaning": "do, drive",
+    "from": "Latin",
+    "source": "agere",
+    "examples": [
+      "action",
+      "active",
+      "react",
+      "agent"
+    ],
+    "decode": {
+      "word": "counteract",
+      "meaning": "To act against something so that its effect is reduced.",
+      "gloss": "counter (against) + act (do)"
+    }
+  },
+  {
+    "id": "alter",
+    "kind": "root",
+    "forms": [
+      "alter"
+    ],
+    "meaning": "other",
+    "from": "Latin",
+    "source": "alter",
+    "examples": [
+      "alternative",
+      "alternate",
+      "alteration"
+    ],
+    "decode": {
+      "word": "alterity",
+      "meaning": "The state of being other or different from oneself.",
+      "gloss": "alter (other) + ity (state of)"
+    }
+  },
+  {
+    "id": "am",
+    "kind": "root",
+    "forms": [
+      "am"
+    ],
+    "meaning": "love",
+    "from": "Latin",
+    "source": "amare",
+    "examples": [
+      "amateur",
+      "amorous",
+      "enamour",
+      "amour"
+    ],
+    "decode": {
+      "word": "paramour",
+      "meaning": "A lover, often one outside a marriage.",
+      "gloss": "par (by) + amour (love)"
+    }
+  },
+  {
+    "id": "anim",
+    "kind": "root",
+    "forms": [
+      "anim"
+    ],
+    "meaning": "mind, life, spirit",
+    "from": "Latin",
+    "source": "animus",
+    "examples": [
+      "animal",
+      "animate",
+      "animosity",
+      "unanimous"
+    ],
+    "decode": {
+      "word": "magnanimous",
+      "meaning": "Generous and forgiving, especially towards a rival.",
+      "gloss": "magn (great) + anim (mind, spirit)"
+    }
+  },
+  {
+    "id": "anthrop",
+    "kind": "root",
+    "forms": [
+      "anthrop"
+    ],
+    "meaning": "human",
+    "from": "Greek",
+    "source": "anthropos",
+    "examples": [
+      "anthropology",
+      "philanthropy",
+      "misanthrope"
+    ],
+    "decode": {
+      "word": "anthropomorphism",
+      "meaning": "Giving human shape or qualities to things that are not human.",
+      "gloss": "anthrop (human) + morph (shape) + ism (practice of)"
+    }
+  },
+  {
+    "id": "arch",
+    "kind": "root",
+    "forms": [
+      "arch"
+    ],
+    "meaning": "chief, rule, first",
+    "from": "Greek",
+    "source": "archein",
+    "examples": [
+      "monarch",
+      "hierarchy",
+      "architect",
+      "archbishop"
+    ],
+    "decode": {
+      "word": "oligarchy",
+      "meaning": "Government by a small, powerful group of people.",
+      "gloss": "olig (few) + arch (rule)"
+    }
+  },
+  {
+    "id": "aud",
+    "kind": "root",
+    "forms": [
+      "aud"
+    ],
+    "meaning": "hear",
+    "from": "Latin",
+    "source": "audire",
+    "examples": [
+      "audience",
+      "audible",
+      "audition",
+      "audio"
+    ],
+    "decode": {
+      "word": "audiophile",
+      "meaning": "Someone who loves high-quality sound reproduction.",
+      "gloss": "aud (hear) + phile (lover of)"
+    }
+  },
+  {
+    "id": "bio",
+    "kind": "root",
+    "forms": [
+      "bio"
+    ],
+    "meaning": "life",
+    "from": "Greek",
+    "source": "bios",
+    "examples": [
+      "biology",
+      "biography",
+      "biodegradable",
+      "antibiotic"
+    ],
+    "decode": {
+      "word": "biosphere",
+      "meaning": "The part of Earth and its air where living things exist.",
+      "gloss": "bio (life) + sphere (globe)"
+    }
+  },
+  {
+    "id": "cap",
+    "kind": "root",
+    "forms": [
+      "cap",
+      "cept",
+      "cip"
+    ],
+    "meaning": "take, seize",
+    "from": "Latin",
+    "source": "capere",
+    "examples": [
+      "capture",
+      "accept",
+      "concept",
+      "anticipate"
+    ],
+    "decode": {
+      "word": "susceptible",
+      "meaning": "Likely to be affected by, or to catch, something.",
+      "gloss": "sus (from sub, under) + cept (take) + ible (can be)"
+    }
+  },
+  {
+    "id": "ced",
+    "kind": "root",
+    "forms": [
+      "ced",
+      "cess"
+    ],
+    "meaning": "go, yield",
+    "from": "Latin",
+    "source": "cedere",
+    "examples": [
+      "precede",
+      "concede",
+      "recede",
+      "process"
+    ],
+    "decode": {
+      "word": "antecedent",
+      "meaning": "Something that came before, such as an earlier event or cause.",
+      "gloss": "ante (before) + ced (go) + ent (one that)"
+    }
+  },
+  {
+    "id": "chron",
+    "kind": "root",
+    "forms": [
+      "chron"
+    ],
+    "meaning": "time",
+    "from": "Greek",
+    "source": "chronos",
+    "examples": [
+      "chronic",
+      "chronicle",
+      "chronology",
+      "synchronise"
+    ],
+    "decode": {
+      "word": "chronometer",
+      "meaning": "An instrument that measures time very precisely.",
+      "gloss": "chron (time) + meter (measure)"
+    }
+  },
+  {
+    "id": "cid",
+    "kind": "root",
+    "forms": [
+      "cid",
+      "cis"
+    ],
+    "meaning": "cut, kill",
+    "from": "Latin",
+    "source": "caedere",
+    "examples": [
+      "decision",
+      "incision",
+      "concise",
+      "decide"
+    ],
+    "decode": {
+      "word": "incisive",
+      "meaning": "Sharp and clear, going straight to the point.",
+      "gloss": "in (into) + cis (cut) + ive (tending to)"
+    }
+  },
+  {
+    "id": "clud",
+    "kind": "root",
+    "forms": [
+      "clud",
+      "clus"
+    ],
+    "meaning": "close",
+    "from": "Latin",
+    "source": "claudere",
+    "examples": [
+      "include",
+      "exclude",
+      "conclude",
+      "seclusion"
+    ],
+    "decode": {
+      "word": "preclude",
+      "meaning": "To prevent something from happening by acting in advance.",
+      "gloss": "pre (before) + clud (close off)"
+    }
+  },
+  {
+    "id": "cogn",
+    "kind": "root",
+    "forms": [
+      "cogn"
+    ],
+    "meaning": "know",
+    "from": "Latin",
+    "source": "cognoscere",
+    "examples": [
+      "recognise",
+      "cognition",
+      "cognitive",
+      "incognito"
+    ],
+    "decode": {
+      "word": "precognition",
+      "meaning": "Supposed knowledge of something before it happens.",
+      "gloss": "pre (before) + cogn (know) + ition (act or state)"
+    }
+  },
+  {
+    "id": "corp",
+    "kind": "root",
+    "forms": [
+      "corp"
+    ],
+    "meaning": "body",
+    "from": "Latin",
+    "source": "corpus",
+    "examples": [
+      "corpse",
+      "corporal",
+      "corporate"
+    ],
+    "decode": {
+      "word": "corpuscle",
+      "meaning": "A tiny particle, or a cell in the blood.",
+      "gloss": "corp (body) + cle (little)"
+    }
+  },
+  {
+    "id": "cred",
+    "kind": "root",
+    "forms": [
+      "cred"
+    ],
+    "meaning": "believe",
+    "from": "Latin",
+    "source": "credere",
+    "examples": [
+      "credit",
+      "credible",
+      "incredible",
+      "credentials"
+    ],
+    "decode": {
+      "word": "credulous",
+      "meaning": "Too ready to believe things without proof.",
+      "gloss": "cred (believe) + ulous (full of)"
+    }
+  },
+  {
+    "id": "crit",
+    "kind": "root",
+    "forms": [
+      "crit"
+    ],
+    "meaning": "judge",
+    "from": "Greek",
+    "source": "krinein",
+    "examples": [
+      "critic",
+      "criticism",
+      "criterion",
+      "critical"
+    ],
+    "decode": {
+      "word": "hypercritical",
+      "meaning": "Finding fault too easily or too harshly.",
+      "gloss": "hyper (over, excessive) + crit (judge) + ical (relating to)"
+    }
+  },
+  {
+    "id": "culp",
+    "kind": "root",
+    "forms": [
+      "culp"
+    ],
+    "meaning": "blame",
+    "from": "Latin",
+    "source": "culpa",
+    "examples": [
+      "culprit",
+      "culpable",
+      "culpability"
+    ],
+    "decode": {
+      "word": "exculpate",
+      "meaning": "To clear someone of blame or guilt.",
+      "gloss": "ex (out) + culp (blame) + ate (make)"
+    }
+  },
+  {
+    "id": "curr",
+    "kind": "root",
+    "forms": [
+      "curr",
+      "curs"
+    ],
+    "meaning": "run",
+    "from": "Latin",
+    "source": "currere",
+    "examples": [
+      "current",
+      "currency",
+      "concurrent",
+      "excursion"
+    ],
+    "decode": {
+      "word": "precursor",
+      "meaning": "Something that comes before and leads to what follows.",
+      "gloss": "pre (before) + curs (run) + or (one who)"
+    }
+  },
+  {
+    "id": "dem",
+    "kind": "root",
+    "forms": [
+      "dem"
+    ],
+    "meaning": "people",
+    "from": "Greek",
+    "source": "demos",
+    "examples": [
+      "democracy",
+      "demographic",
+      "epidemic",
+      "pandemic"
+    ],
+    "decode": {
+      "word": "endemic",
+      "meaning": "Always found in a particular place or among a particular group.",
+      "gloss": "en (in) + dem (people)"
+    }
+  },
+  {
+    "id": "dict",
+    "kind": "root",
+    "forms": [
+      "dict",
+      "dic"
+    ],
+    "meaning": "say",
+    "from": "Latin",
+    "source": "dicere",
+    "examples": [
+      "dictionary",
+      "predict",
+      "contradict",
+      "verdict"
+    ],
+    "decode": {
+      "word": "benediction",
+      "meaning": "A blessing, especially a short prayer at the end of a service.",
+      "gloss": "bene (well) + dict (say) + ion (act of)"
+    }
+  },
+  {
+    "id": "dox",
+    "kind": "root",
+    "forms": [
+      "dox"
+    ],
+    "meaning": "opinion, belief",
+    "from": "Greek",
+    "source": "doxa",
+    "examples": [
+      "orthodox",
+      "paradox",
+      "paradoxical"
+    ],
+    "decode": {
+      "word": "heterodoxy",
+      "meaning": "Beliefs or opinions that differ from the accepted ones.",
+      "gloss": "hetero (other, different) + dox (opinion) + y (state of)"
+    }
+  },
+  {
+    "id": "duc",
+    "kind": "root",
+    "forms": [
+      "duc",
+      "duct"
+    ],
+    "meaning": "lead",
+    "from": "Latin",
+    "source": "ducere",
+    "examples": [
+      "conduct",
+      "produce",
+      "educate",
+      "induce"
+    ],
+    "decode": {
+      "word": "aqueduct",
+      "meaning": "A bridge or channel that carries water over a distance.",
+      "gloss": "aqua (water) + duct (lead)"
+    }
+  },
+  {
+    "id": "equ",
+    "kind": "root",
+    "forms": [
+      "equ"
+    ],
+    "meaning": "equal",
+    "from": "Latin",
+    "source": "aequus",
+    "examples": [
+      "equal",
+      "equality",
+      "equation",
+      "equator"
+    ],
+    "decode": {
+      "word": "equanimity",
+      "meaning": "Calm and even temper, especially under pressure.",
+      "gloss": "equ (equal) + anim (mind) + ity (state of)"
+    }
+  },
+  {
+    "id": "fac",
+    "kind": "root",
+    "forms": [
+      "fac",
+      "fect",
+      "fic"
+    ],
+    "meaning": "make, do",
+    "from": "Latin",
+    "source": "facere",
+    "examples": [
+      "factory",
+      "effect",
+      "perfect",
+      "fiction"
+    ],
+    "decode": {
+      "word": "benefactor",
+      "meaning": "A person who gives help or money to others.",
+      "gloss": "bene (well) + fac (do) + tor (one who)"
+    }
+  },
+  {
+    "id": "fer",
+    "kind": "root",
+    "forms": [
+      "fer"
+    ],
+    "meaning": "carry, bear",
+    "from": "Latin",
+    "source": "ferre",
+    "examples": [
+      "transfer",
+      "offer",
+      "prefer",
+      "refer"
+    ],
+    "decode": {
+      "word": "circumference",
+      "meaning": "The distance around the outer edge of a circle.",
+      "gloss": "circum (around) + fer (carry) + ence (state of)"
+    }
+  },
+  {
+    "id": "fid",
+    "kind": "root",
+    "forms": [
+      "fid"
+    ],
+    "meaning": "trust, faith",
+    "from": "Latin",
+    "source": "fides",
+    "examples": [
+      "confidence",
+      "fidelity",
+      "confide"
+    ],
+    "decode": {
+      "word": "diffident",
+      "meaning": "Shy and lacking confidence in oneself.",
+      "gloss": "dif (apart, from dis) + fid (trust) + ent (having)"
+    }
+  },
+  {
+    "id": "flect",
+    "kind": "root",
+    "forms": [
+      "flect",
+      "flex"
+    ],
+    "meaning": "bend",
+    "from": "Latin",
+    "source": "flectere",
+    "examples": [
+      "flexible",
+      "reflect",
+      "deflect"
+    ],
+    "decode": {
+      "word": "genuflect",
+      "meaning": "To bend the knee, especially in worship.",
+      "gloss": "genu (knee) + flect (bend)"
+    }
+  },
+  {
+    "id": "flu",
+    "kind": "root",
+    "forms": [
+      "flu",
+      "flux"
+    ],
+    "meaning": "flow",
+    "from": "Latin",
+    "source": "fluere",
+    "examples": [
+      "fluid",
+      "influence",
+      "fluent",
+      "fluctuate"
+    ],
+    "decode": {
+      "word": "effluent",
+      "meaning": "Liquid waste that flows out from a factory or sewer.",
+      "gloss": "ef (out, from ex) + flu (flow) + ent (that)"
+    }
+  },
+  {
+    "id": "fract",
+    "kind": "root",
+    "forms": [
+      "fract",
+      "frag"
+    ],
+    "meaning": "break",
+    "from": "Latin",
+    "source": "frangere",
+    "examples": [
+      "fracture",
+      "fraction",
+      "fragile",
+      "fragment"
+    ],
+    "decode": {
+      "word": "infraction",
+      "meaning": "A minor breach of a rule or law.",
+      "gloss": "in (against) + fract (break) + ion (act of)"
+    }
+  },
+  {
+    "id": "gen",
+    "kind": "root",
+    "forms": [
+      "gen"
+    ],
+    "meaning": "birth, kind, origin",
+    "from": "Latin",
+    "source": "genus",
+    "examples": [
+      "generation",
+      "genetic",
+      "genre",
+      "gender"
+    ],
+    "decode": {
+      "word": "congenital",
+      "meaning": "Present from birth, as a condition or defect.",
+      "gloss": "con (with) + gen (birth) + ital (relating to)"
+    }
+  },
+  {
+    "id": "grad",
+    "kind": "root",
+    "forms": [
+      "grad",
+      "gress"
+    ],
+    "meaning": "step, go",
+    "from": "Latin",
+    "source": "gradus",
+    "examples": [
+      "gradual",
+      "graduate",
+      "progress",
+      "regress"
+    ],
+    "decode": {
+      "word": "digress",
+      "meaning": "To wander away from the main subject in speech or writing.",
+      "gloss": "di (apart, from dis) + gress (step, go)"
+    }
+  },
+  {
+    "id": "graph",
+    "kind": "root",
+    "forms": [
+      "graph"
+    ],
+    "meaning": "write",
+    "from": "Greek",
+    "source": "graphein",
+    "examples": [
+      "photograph",
+      "paragraph",
+      "graphic",
+      "autograph"
+    ],
+    "decode": {
+      "word": "calligraphy",
+      "meaning": "Decorative handwriting, treated as an art.",
+      "gloss": "calli (beautiful) + graph (write) + y (art of)"
+    }
+  },
+  {
+    "id": "grat",
+    "kind": "root",
+    "forms": [
+      "grat"
+    ],
+    "meaning": "pleasing, thanks",
+    "from": "Latin",
+    "source": "gratus",
+    "examples": [
+      "grateful",
+      "gratitude",
+      "congratulate"
+    ],
+    "decode": {
+      "word": "ingratiate",
+      "meaning": "To win someone's favour, often in a false or insincere way.",
+      "gloss": "in (into) + grat (pleasing) + iate (make)"
+    }
+  },
+  {
+    "id": "jac",
+    "kind": "root",
+    "forms": [
+      "jac",
+      "ject"
+    ],
+    "meaning": "throw",
+    "from": "Latin",
+    "source": "jacere",
+    "examples": [
+      "project",
+      "object",
+      "reject",
+      "inject"
+    ],
+    "decode": {
+      "word": "interject",
+      "meaning": "To interrupt with a comment during someone else's speech.",
+      "gloss": "inter (between) + ject (throw)"
+    }
+  },
+  {
+    "id": "jud",
+    "kind": "root",
+    "forms": [
+      "jud"
+    ],
+    "meaning": "judge",
+    "from": "Latin",
+    "source": "iudex",
+    "examples": [
+      "judge",
+      "judgement",
+      "judicial",
+      "prejudice"
+    ],
+    "decode": {
+      "word": "judicious",
+      "meaning": "Showing good sense and careful judgement.",
+      "gloss": "jud (judge) + ic (relating to) + ous (full of)"
+    }
+  },
+  {
+    "id": "jur",
+    "kind": "root",
+    "forms": [
+      "jur"
+    ],
+    "meaning": "law, swear",
+    "from": "Latin",
+    "source": "jurare",
+    "examples": [
+      "jury",
+      "juror",
+      "perjury",
+      "injury"
+    ],
+    "decode": {
+      "word": "abjure",
+      "meaning": "To renounce a belief or promise, usually in a formal way.",
+      "gloss": "ab (away) + jur (swear)"
+    }
+  },
+  {
+    "id": "leg",
+    "kind": "root",
+    "forms": [
+      "leg",
+      "lect"
+    ],
+    "meaning": "read, choose",
+    "from": "Latin",
+    "source": "legere",
+    "examples": [
+      "lecture",
+      "select",
+      "elect",
+      "legible"
+    ],
+    "decode": {
+      "word": "eclectic",
+      "meaning": "Taking ideas or styles from many different sources.",
+      "gloss": "ec (out, from ex) + lect (choose) + ic (relating to)"
+    }
+  },
+  {
+    "id": "liber",
+    "kind": "root",
+    "forms": [
+      "liber"
+    ],
+    "meaning": "free",
+    "from": "Latin",
+    "source": "liber",
+    "examples": [
+      "liberty",
+      "liberal",
+      "liberate",
+      "liberation"
+    ],
+    "decode": {
+      "word": "libertine",
+      "meaning": "A person who lives without moral restraint.",
+      "gloss": "liber (free) + tine (belonging to)"
+    }
+  },
+  {
+    "id": "loc",
+    "kind": "root",
+    "forms": [
+      "loc"
+    ],
+    "meaning": "place",
+    "from": "Latin",
+    "source": "locus",
+    "examples": [
+      "local",
+      "location",
+      "locate",
+      "allocate"
+    ],
+    "decode": {
+      "word": "dislocate",
+      "meaning": "To put out of place, or disrupt normal arrangements.",
+      "gloss": "dis (apart) + loc (place) + ate (make)"
+    }
+  },
+  {
+    "id": "log",
+    "kind": "root",
+    "forms": [
+      "log"
+    ],
+    "meaning": "word, reason, study",
+    "from": "Greek",
+    "source": "logos",
+    "examples": [
+      "logic",
+      "dialogue",
+      "catalogue",
+      "monologue"
+    ],
+    "decode": {
+      "word": "epilogue",
+      "meaning": "A closing section added at the end of a book or play.",
+      "gloss": "epi (after, upon) + log (word, speech)"
+    }
+  },
+  {
+    "id": "loqu",
+    "kind": "root",
+    "forms": [
+      "loqu",
+      "locut"
+    ],
+    "meaning": "speak",
+    "from": "Latin",
+    "source": "loqui",
+    "examples": [
+      "eloquent",
+      "loquacious",
+      "soliloquy",
+      "colloquial"
+    ],
+    "decode": {
+      "word": "ventriloquist",
+      "meaning": "A performer who throws their voice so it seems to come from elsewhere.",
+      "gloss": "ventri (belly) + loqu (speak) + ist (one who)"
+    }
+  },
+  {
+    "id": "luc",
+    "kind": "root",
+    "forms": [
+      "luc",
+      "lum"
+    ],
+    "meaning": "light",
+    "from": "Latin",
+    "source": "lucere",
+    "examples": [
+      "lucid",
+      "translucent",
+      "luminous",
+      "illuminate"
+    ],
+    "decode": {
+      "word": "pellucid",
+      "meaning": "Clear and easy to see through, or easy to understand.",
+      "gloss": "per (through) + luc (light)"
+    }
+  },
+  {
+    "id": "magn",
+    "kind": "root",
+    "forms": [
+      "magn"
+    ],
+    "meaning": "great",
+    "from": "Latin",
+    "source": "magnus",
+    "examples": [
+      "magnify",
+      "magnitude",
+      "magnificent",
+      "magnate"
+    ],
+    "decode": {
+      "word": "magniloquent",
+      "meaning": "Speaking or writing in a grand, lofty style.",
+      "gloss": "magn (great) + loqu (speak) + ent (having)"
+    }
+  },
+  {
+    "id": "man",
+    "kind": "root",
+    "forms": [
+      "man",
+      "manu"
+    ],
+    "meaning": "hand",
+    "from": "Latin",
+    "source": "manus",
+    "examples": [
+      "manual",
+      "manufacture",
+      "manicure",
+      "manuscript"
+    ],
+    "decode": {
+      "word": "manumit",
+      "meaning": "To free someone from slavery or bondage.",
+      "gloss": "manu (hand) + mit (send away)"
+    }
+  },
+  {
+    "id": "mand",
+    "kind": "root",
+    "forms": [
+      "mand"
+    ],
+    "meaning": "order, entrust",
+    "from": "Latin",
+    "source": "mandare",
+    "examples": [
+      "command",
+      "demand",
+      "mandate"
+    ],
+    "decode": {
+      "word": "countermand",
+      "meaning": "To cancel an order by giving a contrary one.",
+      "gloss": "counter (against) + mand (order)"
+    }
+  },
+  {
+    "id": "mit",
+    "kind": "root",
+    "forms": [
+      "mit",
+      "miss"
+    ],
+    "meaning": "send",
+    "from": "Latin",
+    "source": "mittere",
+    "examples": [
+      "admit",
+      "permit",
+      "submit",
+      "mission"
+    ],
+    "decode": {
+      "word": "emissary",
+      "meaning": "A person sent on a mission to represent someone else.",
+      "gloss": "e (out) + miss (send) + ary (one who)"
+    }
+  },
+  {
+    "id": "mob",
+    "kind": "root",
+    "forms": [
+      "mob",
+      "mot",
+      "mov"
+    ],
+    "meaning": "move",
+    "from": "Latin",
+    "source": "movere",
+    "examples": [
+      "mobile",
+      "motion",
+      "movement",
+      "emotion"
+    ],
+    "decode": {
+      "word": "locomotor",
+      "meaning": "Relating to the power to move from place to place.",
+      "gloss": "loco (place) + mot (move) + -or (relating to)"
+    }
+  },
+  {
+    "id": "morph",
+    "kind": "root",
+    "forms": [
+      "morph"
+    ],
+    "meaning": "shape",
+    "from": "Greek",
+    "source": "morphe",
+    "examples": [
+      "metamorphosis",
+      "amorphous",
+      "morphology",
+      "anthropomorphic"
+    ],
+    "decode": {
+      "word": "polymorphous",
+      "meaning": "Having or taking many different forms.",
+      "gloss": "poly (many) + morph (shape) + -ous (full of)"
+    }
+  },
+  {
+    "id": "mort",
+    "kind": "root",
+    "forms": [
+      "mort"
+    ],
+    "meaning": "death",
+    "from": "Latin",
+    "source": "mors",
+    "examples": [
+      "mortal",
+      "immortal",
+      "mortality",
+      "postmortem"
+    ],
+    "decode": {
+      "word": "mortiferous",
+      "meaning": "Causing or able to cause death.",
+      "gloss": "mort (death) + fer (bring) + -ous (full of)"
+    }
+  },
+  {
+    "id": "nom",
+    "kind": "root",
+    "forms": [
+      "nom",
+      "nym",
+      "onym"
+    ],
+    "meaning": "name",
+    "from": "Greek",
+    "source": "onoma",
+    "examples": [
+      "synonym",
+      "antonym",
+      "pseudonym",
+      "anonymous"
+    ],
+    "decode": {
+      "word": "eponym",
+      "meaning": "A person whose name is given to a thing, place or idea.",
+      "gloss": "epi (upon) + onym (name)"
+    }
+  },
+  {
+    "id": "nov",
+    "kind": "root",
+    "forms": [
+      "nov"
+    ],
+    "meaning": "new",
+    "from": "Latin",
+    "source": "novus",
+    "examples": [
+      "novel",
+      "innovation",
+      "renovate",
+      "novice"
+    ],
+    "decode": {
+      "word": "supernova",
+      "meaning": "A star that suddenly explodes and becomes very bright.",
+      "gloss": "super (above) + nov (new)"
+    }
+  },
+  {
+    "id": "path",
+    "kind": "root",
+    "forms": [
+      "path"
+    ],
+    "meaning": "feeling, suffering",
+    "from": "Greek",
+    "source": "pathos",
+    "examples": [
+      "sympathy",
+      "empathy",
+      "apathy",
+      "antipathy"
+    ],
+    "decode": {
+      "word": "telepathy",
+      "meaning": "Communication of thoughts between minds without speech.",
+      "gloss": "tele (far) + path (feeling)"
+    }
+  },
+  {
+    "id": "pel",
+    "kind": "root",
+    "forms": [
+      "pel",
+      "puls"
+    ],
+    "meaning": "drive, push",
+    "from": "Latin",
+    "source": "pellere",
+    "examples": [
+      "propel",
+      "repel",
+      "expel",
+      "impulse"
+    ],
+    "decode": {
+      "word": "impel",
+      "meaning": "To urge or force someone to do something.",
+      "gloss": "im (in, into) + pel (drive)"
+    }
+  },
+  {
+    "id": "pend",
+    "kind": "root",
+    "forms": [
+      "pend",
+      "pens"
+    ],
+    "meaning": "hang, weigh",
+    "from": "Latin",
+    "source": "pendere",
+    "examples": [
+      "depend",
+      "suspend",
+      "expensive",
+      "pension"
+    ],
+    "decode": {
+      "word": "pendulous",
+      "meaning": "Hanging loosely and heavily downward.",
+      "gloss": "pend (hang) + -ulous (full of)"
+    }
+  },
+  {
+    "id": "phil",
+    "kind": "root",
+    "forms": [
+      "phil"
+    ],
+    "meaning": "love",
+    "from": "Greek",
+    "source": "philos",
+    "examples": [
+      "philosophy",
+      "philanthropy",
+      "philharmonic",
+      "bibliophile"
+    ],
+    "decode": {
+      "word": "philodendron",
+      "meaning": "A climbing tropical plant often grown indoors.",
+      "gloss": "phil (love) + dendr (tree)"
+    }
+  },
+  {
+    "id": "phon",
+    "kind": "root",
+    "forms": [
+      "phon"
+    ],
+    "meaning": "sound",
+    "from": "Greek",
+    "source": "phone",
+    "examples": [
+      "telephone",
+      "microphone",
+      "symphony",
+      "phonetic"
+    ],
+    "decode": {
+      "word": "phonology",
+      "meaning": "The study of the sound systems of a language.",
+      "gloss": "phon (sound) + -ology (study of)"
+    }
+  },
+  {
+    "id": "plic",
+    "kind": "root",
+    "forms": [
+      "plic"
+    ],
+    "meaning": "fold",
+    "from": "Latin",
+    "source": "plicare",
+    "examples": [
+      "complicate",
+      "explicit",
+      "implicit",
+      "duplicate"
+    ],
+    "decode": {
+      "word": "supplicate",
+      "meaning": "To ask for something humbly and earnestly.",
+      "gloss": "sup (under, from sub) + plic (fold)"
+    }
+  },
+  {
+    "id": "pon",
+    "kind": "root",
+    "forms": [
+      "pon",
+      "pos"
+    ],
+    "meaning": "put, place",
+    "from": "Latin",
+    "source": "ponere",
+    "examples": [
+      "position",
+      "opposite",
+      "component",
+      "postpone"
+    ],
+    "decode": {
+      "word": "proponent",
+      "meaning": "A person who argues for or supports an idea.",
+      "gloss": "pro (forward) + pon (put)"
+    }
+  },
+  {
+    "id": "port",
+    "kind": "root",
+    "forms": [
+      "port"
+    ],
+    "meaning": "carry",
+    "from": "Latin",
+    "source": "portare",
+    "examples": [
+      "transport",
+      "portable",
+      "export",
+      "import"
+    ],
+    "decode": {
+      "word": "purport",
+      "meaning": "To claim, often falsely, to be or do something.",
+      "gloss": "pur (forth, from pro) + port (carry)"
+    }
+  },
+  {
+    "id": "psych",
+    "kind": "root",
+    "forms": [
+      "psych"
+    ],
+    "meaning": "mind, soul",
+    "from": "Greek",
+    "source": "psyche",
+    "examples": [
+      "psychology",
+      "psychiatrist",
+      "psychic",
+      "psychopath"
+    ],
+    "decode": {
+      "word": "psychosomatic",
+      "meaning": "Caused or made worse by the mind, though felt in the body.",
+      "gloss": "psych (mind) + soma (body)"
+    }
+  },
+  {
+    "id": "quer",
+    "kind": "root",
+    "forms": [
+      "quer",
+      "quis",
+      "quest"
+    ],
+    "meaning": "ask, seek",
+    "from": "Latin",
+    "source": "quaerere",
+    "examples": [
+      "query",
+      "question",
+      "request",
+      "inquisitive"
+    ],
+    "decode": {
+      "word": "requisition",
+      "meaning": "A formal written request, often for supplies.",
+      "gloss": "re (again) + quis (seek) + -ition (act of)"
+    }
+  },
+  {
+    "id": "rupt",
+    "kind": "root",
+    "forms": [
+      "rupt"
+    ],
+    "meaning": "break",
+    "from": "Latin",
+    "source": "rumpere",
+    "examples": [
+      "interrupt",
+      "disrupt",
+      "erupt",
+      "abrupt"
+    ],
+    "decode": {
+      "word": "irruption",
+      "meaning": "A sudden, forceful breaking in or invasion.",
+      "gloss": "ir (in) + rupt (break) + -ion (act of)"
+    }
+  },
+  {
+    "id": "sci",
+    "kind": "root",
+    "forms": [
+      "sci"
+    ],
+    "meaning": "know",
+    "from": "Latin",
+    "source": "scire",
+    "examples": [
+      "science",
+      "conscience",
+      "conscious",
+      "omniscient"
+    ],
+    "decode": {
+      "word": "prescient",
+      "meaning": "Knowing or sensing what is going to happen.",
+      "gloss": "pre (before) + sci (know)"
+    }
+  },
+  {
+    "id": "scrib",
+    "kind": "root",
+    "forms": [
+      "scrib",
+      "script"
+    ],
+    "meaning": "write",
+    "from": "Latin",
+    "source": "scribere",
+    "examples": [
+      "describe",
+      "subscribe",
+      "manuscript",
+      "prescription"
+    ],
+    "decode": {
+      "word": "ascribe",
+      "meaning": "To say that something is caused by or belongs to someone.",
+      "gloss": "a (to, from ad) + scrib (write)"
+    }
+  },
+  {
+    "id": "sequ",
+    "kind": "root",
+    "forms": [
+      "sequ",
+      "secut"
+    ],
+    "meaning": "follow",
+    "from": "Latin",
+    "source": "sequi",
+    "examples": [
+      "sequel",
+      "sequence",
+      "consequence",
+      "subsequent"
+    ],
+    "decode": {
+      "word": "obsequious",
+      "meaning": "Too eager to please, bowing and fawning.",
+      "gloss": "ob (toward) + sequ (follow) + -ious (full of)"
+    }
+  },
+  {
+    "id": "sent",
+    "kind": "root",
+    "forms": [
+      "sent",
+      "sens"
+    ],
+    "meaning": "feel",
+    "from": "Latin",
+    "source": "sentire",
+    "examples": [
+      "sentiment",
+      "sensitive",
+      "sensation",
+      "consensus"
+    ],
+    "decode": {
+      "word": "presentiment",
+      "meaning": "A feeling that something, usually bad, is about to happen.",
+      "gloss": "pre (before) + sent (feel) + -iment (state)"
+    }
+  },
+  {
+    "id": "solv",
+    "kind": "root",
+    "forms": [
+      "solv",
+      "solu"
+    ],
+    "meaning": "loosen",
+    "from": "Latin",
+    "source": "solvere",
+    "examples": [
+      "solve",
+      "solution",
+      "dissolve",
+      "resolve"
+    ],
+    "decode": {
+      "word": "absolve",
+      "meaning": "To free someone from blame, guilt or a promise.",
+      "gloss": "ab (away from) + solv (loosen)"
+    }
+  },
+  {
+    "id": "soph",
+    "kind": "root",
+    "forms": [
+      "soph"
+    ],
+    "meaning": "wise",
+    "from": "Greek",
+    "source": "sophia",
+    "examples": [
+      "sophisticated",
+      "sophomore",
+      "sophistry",
+      "sophomoric"
+    ],
+    "decode": {
+      "word": "theosophy",
+      "meaning": "A mystical religion claiming secret knowledge of God.",
+      "gloss": "theo (god) + soph (wisdom) + -y (system of)"
+    }
+  },
+  {
+    "id": "spec",
+    "kind": "root",
+    "forms": [
+      "spec",
+      "spect",
+      "spic"
+    ],
+    "meaning": "look",
+    "from": "Latin",
+    "source": "specere",
+    "examples": [
+      "inspect",
+      "spectator",
+      "perspective",
+      "suspicious"
+    ],
+    "decode": {
+      "word": "circumspect",
+      "meaning": "Careful to consider all risks before acting.",
+      "gloss": "circum (around) + spect (look)"
+    }
+  },
+  {
+    "id": "spir",
+    "kind": "root",
+    "forms": [
+      "spir"
+    ],
+    "meaning": "breathe",
+    "from": "Latin",
+    "source": "spirare",
+    "examples": [
+      "inspire",
+      "aspire",
+      "respiratory",
+      "spirit"
+    ],
+    "decode": {
+      "word": "transpire",
+      "meaning": "To become known, or to happen.",
+      "gloss": "trans (across) + spir (breathe)"
+    }
+  },
+  {
+    "id": "stat",
+    "kind": "root",
+    "forms": [
+      "stat",
+      "sta",
+      "sist"
+    ],
+    "meaning": "stand",
+    "from": "Latin",
+    "source": "stare",
+    "examples": [
+      "status",
+      "station",
+      "resist",
+      "insist"
+    ],
+    "decode": {
+      "word": "ecstatic",
+      "meaning": "Overwhelmed with great joy or excitement.",
+      "gloss": "ec (out) + stat (stand) + -ic (relating to)"
+    }
+  },
+  {
+    "id": "struct",
+    "kind": "root",
+    "forms": [
+      "struct"
+    ],
+    "meaning": "build",
+    "from": "Latin",
+    "source": "struere",
+    "examples": [
+      "construct",
+      "structure",
+      "instruct",
+      "obstruct"
+    ],
+    "decode": {
+      "word": "superstructure",
+      "meaning": "The part of a building above its foundations.",
+      "gloss": "super (above) + struct (build) + -ure (result)"
+    }
+  },
+  {
+    "id": "tact",
+    "kind": "root",
+    "forms": [
+      "tact",
+      "tang"
+    ],
+    "meaning": "touch",
+    "from": "Latin",
+    "source": "tangere",
+    "examples": [
+      "contact",
+      "tactile",
+      "tangible",
+      "intact"
+    ],
+    "decode": {
+      "word": "tangential",
+      "meaning": "Only loosely related, going off the main point.",
+      "gloss": "tang (touch) + -ential (relating to)"
+    }
+  },
+  {
+    "id": "temp",
+    "kind": "root",
+    "forms": [
+      "temp"
+    ],
+    "meaning": "time",
+    "from": "Latin",
+    "source": "tempus",
+    "examples": [
+      "temporary",
+      "contemporary",
+      "temporal",
+      "tempo"
+    ],
+    "decode": {
+      "word": "extemporaneous",
+      "meaning": "Spoken or done without preparation.",
+      "gloss": "ex (out of) + tempor (time) + -aneous (relating to)"
+    }
+  },
+  {
+    "id": "ten",
+    "kind": "root",
+    "forms": [
+      "ten",
+      "tain",
+      "tin"
+    ],
+    "meaning": "hold",
+    "from": "Latin",
+    "source": "tenere",
+    "examples": [
+      "tenant",
+      "retain",
+      "maintain",
+      "continue"
+    ],
+    "decode": {
+      "word": "pertinent",
+      "meaning": "Directly relevant to the matter in hand.",
+      "gloss": "per (through) + tin (hold) + -ent (having)"
+    }
+  },
+  {
+    "id": "tend",
+    "kind": "root",
+    "forms": [
+      "tend",
+      "tens",
+      "tent"
+    ],
+    "meaning": "stretch",
+    "from": "Latin",
+    "source": "tendere",
+    "examples": [
+      "extend",
+      "tension",
+      "intent",
+      "tendency"
+    ],
+    "decode": {
+      "word": "pretentious",
+      "meaning": "Trying to seem more important or clever than one is.",
+      "gloss": "pre (before) + tent (stretch) + -ious (full of)"
+    }
+  },
+  {
+    "id": "terr",
+    "kind": "root",
+    "forms": [
+      "terr"
+    ],
+    "meaning": "earth",
+    "from": "Latin",
+    "source": "terra",
+    "examples": [
+      "territory",
+      "terrain",
+      "terrestrial",
+      "subterranean"
+    ],
+    "decode": {
+      "word": "terraqueous",
+      "meaning": "Made up of both land and water.",
+      "gloss": "terr (earth) + aqu (water) + -ous (full of)"
+    }
+  },
+  {
+    "id": "tort",
+    "kind": "root",
+    "forms": [
+      "tort"
+    ],
+    "meaning": "twist",
+    "from": "Latin",
+    "source": "torquere",
+    "examples": [
+      "torture",
+      "distort",
+      "contort",
+      "retort"
+    ],
+    "decode": {
+      "word": "tortuous",
+      "meaning": "Full of twists and turns, or very complicated.",
+      "gloss": "tort (twist) + -uous (full of)"
+    }
+  },
+  {
+    "id": "tract",
+    "kind": "root",
+    "forms": [
+      "tract"
+    ],
+    "meaning": "pull, drag",
+    "from": "Latin",
+    "source": "trahere",
+    "examples": [
+      "attract",
+      "distract",
+      "tractor",
+      "contract"
+    ],
+    "decode": {
+      "word": "protracted",
+      "meaning": "Drawn out or lasting a long time.",
+      "gloss": "pro (forward) + tract (pull)"
+    }
+  },
+  {
+    "id": "ven",
+    "kind": "root",
+    "forms": [
+      "ven",
+      "vent"
+    ],
+    "meaning": "come",
+    "from": "Latin",
+    "source": "venire",
+    "examples": [
+      "event",
+      "invent",
+      "adventure",
+      "convention"
+    ],
+    "decode": {
+      "word": "contravene",
+      "meaning": "To break or go against a rule or law.",
+      "gloss": "contra (against) + ven (come)"
+    }
+  },
+  {
+    "id": "ver",
+    "kind": "root",
+    "forms": [
+      "ver"
+    ],
+    "meaning": "true",
+    "from": "Latin",
+    "source": "verus",
+    "examples": [
+      "verify",
+      "verdict",
+      "veracity"
+    ],
+    "decode": {
+      "word": "verisimilitude",
+      "meaning": "The appearance of being true or real.",
+      "gloss": "ver (true) + simil (like) + -itude (state of)"
+    }
+  },
+  {
+    "id": "vert",
+    "kind": "root",
+    "forms": [
+      "vert",
+      "vers"
+    ],
+    "meaning": "turn",
+    "from": "Latin",
+    "source": "vertere",
+    "examples": [
+      "reverse",
+      "convert",
+      "divert",
+      "version"
+    ],
+    "decode": {
+      "word": "subvert",
+      "meaning": "To undermine or overthrow an established system.",
+      "gloss": "sub (under) + vert (turn)"
+    }
+  },
+  {
+    "id": "vid",
+    "kind": "root",
+    "forms": [
+      "vid",
+      "vis"
+    ],
+    "meaning": "see",
+    "from": "Latin",
+    "source": "videre",
+    "examples": [
+      "video",
+      "evident",
+      "vision",
+      "visible"
+    ],
+    "decode": {
+      "word": "invidious",
+      "meaning": "Likely to cause resentment or unfair dislike.",
+      "gloss": "in (against) + vid (see) + -ous (full of)"
+    }
+  },
+  {
+    "id": "viv",
+    "kind": "root",
+    "forms": [
+      "viv",
+      "vit"
+    ],
+    "meaning": "life",
+    "from": "Latin",
+    "source": "vivere",
+    "examples": [
+      "vivid",
+      "survive",
+      "revive",
+      "vitality"
+    ],
+    "decode": {
+      "word": "convivial",
+      "meaning": "Friendly, cheerful and fond of company.",
+      "gloss": "con (together) + viv (live) + -ial (relating to)"
+    }
+  },
+  {
+    "id": "voc",
+    "kind": "root",
+    "forms": [
+      "voc",
+      "vok"
+    ],
+    "meaning": "call, voice",
+    "from": "Latin",
+    "source": "vocare",
+    "examples": [
+      "vocal",
+      "vocabulary",
+      "advocate",
+      "provoke"
+    ],
+    "decode": {
+      "word": "equivocal",
+      "meaning": "Open to more than one meaning, so unclear.",
+      "gloss": "equ (equal) + voc (call, voice) + -al (relating to)"
+    }
+  },
+  {
+    "id": "vol",
+    "kind": "root",
+    "forms": [
+      "vol"
+    ],
+    "meaning": "wish, will",
+    "from": "Latin",
+    "source": "velle",
+    "examples": [
+      "volunteer",
+      "voluntary",
+      "benevolent",
+      "malevolent"
+    ],
+    "decode": {
+      "word": "volition",
+      "meaning": "The power or act of choosing for yourself.",
+      "gloss": "vol (will) + -ition (act of)"
+    }
+  },
+  {
+    "id": "able",
+    "kind": "suffix",
+    "forms": [
+      "able",
+      "ible"
+    ],
+    "meaning": "can be",
+    "from": "Latin",
+    "examples": [
+      "comfortable",
+      "possible",
+      "available",
+      "reasonable"
+    ],
+    "decode": {
+      "word": "corrigible",
+      "meaning": "Able to be corrected or reformed.",
+      "gloss": "corrig (correct) + -ible (can be)"
+    }
+  },
+  {
+    "id": "archy",
+    "kind": "suffix",
+    "forms": [
+      "archy"
+    ],
+    "meaning": "rule by",
+    "from": "Greek",
+    "source": "archein",
+    "examples": [
+      "monarchy",
+      "oligarchy",
+      "hierarchy",
+      "patriarchy"
+    ],
+    "decode": {
+      "word": "heptarchy",
+      "meaning": "A system of rule by seven separate rulers.",
+      "gloss": "hepta (seven) + -archy (rule by)"
+    }
+  },
+  {
+    "id": "cide",
+    "kind": "suffix",
+    "forms": [
+      "cide"
+    ],
+    "meaning": "killing",
+    "from": "Latin",
+    "source": "caedere",
+    "examples": [
+      "homicide",
+      "pesticide",
+      "genocide",
+      "herbicide"
+    ],
+    "decode": {
+      "word": "fratricide",
+      "meaning": "The killing of one's own brother.",
+      "gloss": "fratri (brother) + -cide (killing)"
+    }
+  },
+  {
+    "id": "cracy",
+    "kind": "suffix",
+    "forms": [
+      "cracy",
+      "crat"
+    ],
+    "meaning": "government by",
+    "from": "Greek",
+    "source": "kratos",
+    "examples": [
+      "democracy",
+      "bureaucracy",
+      "aristocracy",
+      "autocracy"
+    ],
+    "decode": {
+      "word": "kakistocracy",
+      "meaning": "Government by the least able or least principled people.",
+      "gloss": "kakisto (worst) + -cracy (rule by)"
+    }
+  },
+  {
+    "id": "esque",
+    "kind": "suffix",
+    "forms": [
+      "esque"
+    ],
+    "meaning": "in the style of",
+    "from": "French",
+    "examples": [
+      "picturesque",
+      "grotesque",
+      "statuesque",
+      "burlesque"
+    ],
+    "decode": {
+      "word": "arabesque",
+      "meaning": "A decorative design of flowing lines and leaves.",
+      "gloss": "Arab (Arabian) + -esque (in the style of)"
+    }
+  },
+  {
+    "id": "fy",
+    "kind": "suffix",
+    "forms": [
+      "fy",
+      "ify"
+    ],
+    "meaning": "make",
+    "from": "Latin",
+    "source": "facere",
+    "examples": [
+      "simplify",
+      "clarify",
+      "classify",
+      "justify"
+    ],
+    "decode": {
+      "word": "mollify",
+      "meaning": "To calm someone down or soften their anger.",
+      "gloss": "moll (soft) + -ify (make)"
+    }
+  },
+  {
+    "id": "ism",
+    "kind": "suffix",
+    "forms": [
+      "ism"
+    ],
+    "meaning": "belief, practice",
+    "from": "Greek",
+    "source": "ismos",
+    "examples": [
+      "capitalism",
+      "criticism",
+      "tourism",
+      "realism"
+    ],
+    "decode": {
+      "word": "animism",
+      "meaning": "The belief that objects and natural things have spirits.",
+      "gloss": "anim (spirit) + -ism (belief)"
+    }
+  },
+  {
+    "id": "ity",
+    "kind": "suffix",
+    "forms": [
+      "ity"
+    ],
+    "meaning": "state, quality",
+    "from": "Latin",
+    "examples": [
+      "reality",
+      "community",
+      "security",
+      "ability"
+    ],
+    "decode": {
+      "word": "animosity",
+      "meaning": "Strong hostility or ill will.",
+      "gloss": "anim (spirit) + -osity (full of, state of)"
+    }
+  },
+  {
+    "id": "ize",
+    "kind": "suffix",
+    "forms": [
+      "ize",
+      "ise"
+    ],
+    "meaning": "make, become",
+    "from": "Greek",
+    "source": "izein",
+    "examples": [
+      "organise",
+      "realise",
+      "apologise",
+      "recognise"
+    ],
+    "decode": {
+      "word": "monopolise",
+      "meaning": "To take exclusive control of something.",
+      "gloss": "mono (one) + pol (sell) + -ise (make)"
+    }
+  },
+  {
+    "id": "logy",
+    "kind": "suffix",
+    "forms": [
+      "logy",
+      "ology"
+    ],
+    "meaning": "study of",
+    "from": "Greek",
+    "source": "logos",
+    "examples": [
+      "biology",
+      "geology",
+      "zoology",
+      "theology"
+    ],
+    "decode": {
+      "word": "pathology",
+      "meaning": "The study of diseases and their causes.",
+      "gloss": "path (suffering) + -ology (study of)"
+    }
+  },
+  {
+    "id": "ous",
+    "kind": "suffix",
+    "forms": [
+      "ous",
+      "ious"
+    ],
+    "meaning": "full of",
+    "from": "Latin",
+    "source": "osus",
+    "examples": [
+      "dangerous",
+      "nervous",
+      "curious",
+      "generous"
+    ],
+    "decode": {
+      "word": "supercilious",
+      "meaning": "Showing contempt, looking down on others.",
+      "gloss": "super (above) + cili (eyebrow) + -ious (full of)"
+    }
+  },
+  {
+    "id": "phile",
+    "kind": "suffix",
+    "forms": [
+      "phile"
+    ],
+    "meaning": "lover of",
+    "from": "Greek",
+    "source": "philos",
+    "examples": [
+      "anglophile",
+      "francophile",
+      "bibliophile",
+      "audiophile"
+    ],
+    "decode": {
+      "word": "xenophile",
+      "meaning": "Someone who likes and admires foreign people and things.",
+      "gloss": "xeno (foreign) + -phile (lover of)"
+    }
+  },
+  {
+    "id": "phobia",
+    "kind": "suffix",
+    "forms": [
+      "phobia"
+    ],
+    "meaning": "fear of",
+    "from": "Greek",
+    "source": "phobos",
+    "examples": [
+      "claustrophobia",
+      "agoraphobia",
+      "arachnophobia",
+      "technophobia"
+    ],
+    "decode": {
+      "word": "anglophobia",
+      "meaning": "Strong dislike or fear of England and English things.",
+      "gloss": "Anglo (English) + -phobia (fear of)"
+    }
+  },
+  {
+    "id": "tude",
+    "kind": "suffix",
+    "forms": [
+      "tude"
+    ],
+    "meaning": "state, quality",
+    "from": "Latin",
+    "examples": [
+      "attitude",
+      "gratitude",
+      "solitude",
+      "altitude"
+    ],
+    "decode": {
+      "word": "lassitude",
+      "meaning": "A state of tiredness or lack of energy.",
+      "gloss": "lass (weary) + -tude (state of)"
+    }
+  },
+  {
+    "id": "escent",
+    "kind": "suffix",
+    "forms": [
+      "escent"
+    ],
+    "meaning": "becoming",
+    "from": "Latin",
+    "examples": [
+      "adolescent",
+      "luminescent",
+      "iridescent",
+      "effervescent"
+    ],
+    "decode": {
+      "word": "convalescent",
+      "meaning": "Recovering from illness and getting stronger.",
+      "gloss": "con (together) + val (be strong) + -escent (becoming)"
+    }
+  },
+  {
+    "id": "ory",
+    "kind": "suffix",
+    "forms": [
+      "ory",
+      "ary"
+    ],
+    "meaning": "place for, relating to",
+    "from": "Latin",
+    "examples": [
+      "factory",
+      "laboratory",
+      "dictionary",
+      "library"
+    ],
+    "decode": {
+      "word": "depository",
+      "meaning": "A place where things are stored safely.",
+      "gloss": "de (down) + pos (put) + -ory (place for)"
+    }
+  }
+]

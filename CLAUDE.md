@@ -208,6 +208,18 @@ The owner wants usage spent where it matters:
   word page); tapping any other word captures it to the Inbox with its sentence
   (`sentenceAt`, source `reader`).
 
+## Roots (`src/lib/roots/`, `ui/RootsPractice.svelte`, `ui/RootsExplorer.svelte`)
+
+- ROADMAP S13. `content/roots.json`: 156 roots and affixes (`Root` in `roots/types.ts`,
+  checked by `validateRoots`), bundled into the app (`roots/data.ts`).
+- Each root has its own recognition track: `root_review` events (exercise `M`, what it
+  means, or `D`, decode a word) feed FSRS memory in `state.roots`. `buildRootPractice()`
+  takes due roots first (decode once a root has two reviews, taking turns with M), then
+  up to 4 new ones in `learningOrder()` (prefixes, roots and suffixes in turn).
+- Today shows a card when roots are due; Progress, "Word parts", opens the explorer.
+  `rootsIn()` matches roots in a headword by spelling (forms of 3+ letters; a prefix or
+  suffix must leave 4+ letters) for the word page's "Word parts" and the explorer.
+
 ## Reminders and backups (`server/reminders.ts`, `src/lib/reminders/`)
 
 - Web Push, no packages: `server/webpush.ts` (RFC 8291 encryption, checked against the
@@ -250,6 +262,7 @@ The owner wants usage spent where it matters:
   candidates, edit `scripts/wordbank/curated.txt` or the build, then rebuild.
 - `entries/*.json` are written by content sessions following `content/GUIDE.md`, in the
   format of `src/lib/content/types.ts`. `npm test` runs the entry checker.
+- `content/roots.json` holds the roots module (S13); `academic.json` the U3 pairs.
 - `content/` is excluded from Prettier.
 
 ## Design (`src/app.css`, `src/lib/theme.svelte.ts`)

@@ -223,3 +223,62 @@ export function validateAcademic(
   }
   return issues;
 }
+
+/**
+ * Checks the roots file (content/roots.json, ROADMAP S13): unique ids that are the first
+ * form, plain lowercase forms, 3-5 examples that contain a form in the right place, a
+ * short meaning, and a decode word that contains a form, with a one-sentence meaning.
+ */
+export function validateRoots(roots: readonly unknown[]): Issue[] {
+  const issues: Issue[] = [];
+  const seen = new Set<string>();
+  const KINDS = ['prefix', 'root', 'suffix'];
+  const FROM = ['Latin', 'Greek', 'French', 'Old English'];
+  for (const raw of roots) {
+    const r = raw as Record<string, unknown>;
+    const id = typeof r.id === 'string' ? r.id : '(no id)';
+    const fail = (field: string, message: string) => issues.push({ id: `root:${id}`, field, message });
+    if (!/^[a-z]+$/.test(id)) fail('id', 'lowercase letters only');
+    if (seen.has(id)) fail('id', 'used twice');
+    seen.add(id);
+    if (!KINDS.includes(r.kind as string)) fail('kind', 'prefix, root or suffix');
+    if (!FROM.includes(r.from as string)) fail('from', FROM.join(', '));
+    const forms = Array.isArray(r.forms) ? (r.forms as unknown[]) : [];
+    if (!forms.length || forms[0] !== id) fail('forms', 'a list starting with the id');
+    if (forms.some((f) => typeof f !== 'string' || !/^[a-z]+$/.test(f))) {
+      fail('forms', 'lowercase letters only');
+    }
+    const fits = (word: string) =>
+      forms.some((f) => {
+        const w = word.toLowerCase();
+        const form = f as string;
+        return r.kind === 'prefix'
+          ? w.startsWith(form)
+          : r.kind === 'suffix'
+            ? w.endsWith(form) || w.endsWith(`${form}s`)
+            : w.includes(form);
+      });
+    const meaning = typeof r.meaning === 'string' ? r.meaning : '';
+    if (!meaning || meaning.split(/\s+/).length > 6) fail('meaning', '1 to 6 words');
+    const examples = Array.isArray(r.examples) ? (r.examples as unknown[]) : [];
+    if (examples.length < 3 || examples.length > 5) fail('examples', '3 to 5 words');
+    for (const ex of examples) {
+      if (typeof ex !== 'string' || !fits(ex)) fail('examples', `"${String(ex)}" must contain a form`);
+    }
+    const decode = (r.decode ?? {}) as Record<string, unknown>;
+    const word = typeof decode.word === 'string' ? decode.word : '';
+    if (!word || !fits(word)) fail('decode.word', 'a word that contains a form');
+    if (examples.includes(word)) fail('decode.word', 'must not be one of the examples');
+    const dm = typeof decode.meaning === 'string' ? decode.meaning : '';
+    if (!/^[A-Z]/.test(dm) || !/\.$/.test(dm) || dm.split(/\s+/).length > 16) {
+      fail('decode.meaning', 'one sentence of at most 15 words, ending with a full stop');
+    }
+    if (typeof decode.gloss !== 'string' || !decode.gloss.includes('(')) {
+      fail('decode.gloss', 'the parts with their meanings: "bene (well) + dict (say)"');
+    }
+    const text = JSON.stringify(r);
+    if (/[\u2013\u2014]/.test(text)) fail('text', 'use a normal hyphen, not a long dash');
+    if (/[\u2018\u2019\u201c\u201d]/.test(text)) fail('text', 'straight quotes only');
+  }
+  return issues;
+}

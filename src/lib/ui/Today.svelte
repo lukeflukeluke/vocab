@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { rootsDue } from '../roots/roots';
   import { now as clockNow, tzOffsetMinutes } from '../clock';
   import { orderCandidates } from '../content/candidates';
   import { getBank } from '../content/wordBank';
@@ -22,9 +23,11 @@
     onstart: (session: Session) => void;
     onplacement: () => void;
     oninbox: () => void;
+    onroots: () => void;
   }
 
-  let { onstart, onplacement, oninbox }: Props = $props();
+  let { onstart, onplacement, oninbox, onroots }: Props = $props();
+  const rootsToReview = $derived(rootsDue(vocab.state, clockNow()).length);
 
   const bank = $derived(yourBank(getBank(), vocab.state));
   const toSort = $derived(unsorted(vocab.state).length);
@@ -258,6 +261,14 @@
     <h2>{toSort === 1 ? '1 word' : `${toSort} words`} in your Inbox</h2>
     <p>Sort them and the ones you want to learn come first.</p>
     <button class="btn wide" onclick={oninbox}>Open the Inbox</button>
+  </section>
+{/if}
+
+{#if rootsToReview}
+  <section class="card" data-testid="roots-card">
+    <h2>{rootsToReview === 1 ? '1 root' : `${rootsToReview} roots`} to review</h2>
+    <p>A minute on word parts keeps them ready for decoding new words.</p>
+    <button class="btn wide" data-testid="review-roots" onclick={onroots}>Review roots</button>
   </section>
 {/if}
 

@@ -245,6 +245,15 @@ export interface SeenInWild {
   sentence?: string;
 }
 
+/** A roots practice answer (ROADMAP S13): M, what the root means; D, decode a word. */
+export interface RootReviewed {
+  type: 'root_review';
+  rootId: string;
+  exercise: 'M' | 'D';
+  correct: boolean;
+  rating: Rating;
+}
+
 /** AI feedback on a sentence you wrote (PLAN 12), kept to show in the journal. */
 export interface AiFeedbackGiven {
   type: 'ai_feedback';
@@ -286,7 +295,8 @@ export type EventBody =
   | EntryEnriched
   | ReadingAdded
   | ReadingArchived
-  | SeenInWild;
+  | SeenInWild
+  | RootReviewed;
 
 export type VocabEvent = EventMeta & EventBody;
 
