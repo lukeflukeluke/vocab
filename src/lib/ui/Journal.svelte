@@ -3,6 +3,7 @@
   import { getBank } from '../content/wordBank';
   import { yourBank } from '../content/yourBank';
   import { journal, reviewRequest } from '../session/writing';
+  import { feedbackKey } from '../state/state';
   import { vocab } from '../state/store.svelte';
 
   // The sentence journal (PLAN 9): every sentence you wrote and accepted, newest first,
@@ -28,6 +29,8 @@
       (l) => l.text.toLowerCase().includes(q) || headword(l.entryId).toLowerCase().includes(q),
     );
   });
+  const tipFor = (l: { entryId: string; text: string }) =>
+    vocab.state.feedback[feedbackKey(l.entryId, l.text)]?.tip ?? '';
   const WEEK = 7 * 86_400_000;
   const thisWeek = $derived(lines.filter((l) => clockNow() - l.t < WEEK));
 
@@ -81,6 +84,9 @@
             ></span
           >
           <p>{l.text}</p>
+          {#if tipFor(l)}
+            <p class="tip" data-testid="journal-tip"><strong>AI tip:</strong> {tipFor(l)}</p>
+          {/if}
         </li>
       {:else}
         <li class="none">No sentences match "{query}".</li>
@@ -186,6 +192,12 @@
   .lines p {
     font-family: var(--serif);
     font-size: 1.08rem;
+  }
+
+  .lines p.tip {
+    font-family: inherit;
+    font-size: 0.9rem;
+    color: var(--muted);
   }
 
   .none,

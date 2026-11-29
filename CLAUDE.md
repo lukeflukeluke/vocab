@@ -10,7 +10,8 @@ server (Cloudflare Pages Functions with D1) relays events between devices.
 - Build order and progress: `docs/ROADMAP.md`
 - What each session did: `docs/LOG.md`
 - Hosting: `docs/SETUP-CLOUDFLARE.md`; sync database: `docs/SETUP-SYNC.md`; capture:
-  `docs/SETUP-CAPTURE.md`; reminders and backups: `docs/SETUP-REMINDERS.md`
+  `docs/SETUP-CAPTURE.md`; reminders and backups: `docs/SETUP-REMINDERS.md`; AI help:
+  `docs/SETUP-AI.md`
 
 ## Session routine
 
@@ -209,6 +210,24 @@ The owner wants usage spent where it matters:
 - The service worker loads `public/push-sw.js` (`workbox.importScripts`) to show pushes.
 - A new version shows a "Reload" banner on the main tabs, and reloads by itself when the
   app comes back from the background (not mid-session, not with text typed).
+
+## AI help (`server/ai.ts`, `src/lib/ai/`)
+
+- Optional (PLAN 12). `/api/ai/{status,grade,entry}` call the Anthropic API through
+  `@anthropic-ai/sdk` with the secret `ANTHROPIC_API_KEY` (model `AI_MODEL`, default
+  `claude-opus-5-5`; structured JSON output; server-side refusal fallback). Without the
+  key they answer `{error: 'off'}` and the app works as before.
+- Spending limits are on the server, for everyone together, in D1 `ai_usage` (per UTC
+  day): `AI_MONTHLY_CAP_USD` (default 3) and `AI_DAILY_LIMIT` (default 40). A call only
+  runs if its worst-case cost still fits under the cap. grade and entry need a sync key
+  whose account has synced; status needs any valid key.
+- Tests pass a fake `Ask` to `handleAi`; e2e tests pass one to `serve()` (`e2e/server.ts`).
+- The app: `settings.ai` (Settings, AI help, needs sync). The writing step's "Ask AI for
+  feedback" records `ai_feedback` (shown as a tip in the journal; a "good" verdict ticks
+  the self-checks). Sorting a captured word the bank lacks to Learn asks for a full entry
+  in the background, and made entries get "Fill in this word with AI" on the word page.
+  `enrichedEntry()` checks the answer before it is saved as `entry_enriched` (first wins;
+  your own sentences stay).
 
 ## Word bank (`content/`)
 

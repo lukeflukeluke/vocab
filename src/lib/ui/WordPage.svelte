@@ -1,5 +1,7 @@
 <script lang="ts">
+  import { aiOn, enrich } from '../ai/ai';
   import type { BankEntry } from '../content/bank';
+  import { vocab } from '../state/store.svelte';
   import { exampleFor } from '../session/prompts';
   import { splitAtWord } from '../session/exercises';
   import Sentence from './Sentence.svelte';
@@ -27,6 +29,19 @@
   };
 
   const ipa = $derived(entry.ipa?.uk ?? entry.ipa?.us);
+
+  // A word you made an entry for (captured, not in the bank) can be filled in by AI.
+  const made = $derived(vocab.state.entries[entry.id]);
+  const canFill = $derived(Boolean(made && !made.byAi && aiOn(vocab.state)));
+  let filling = $state(false);
+  let fillError = $state<string | null>(null);
+
+  async function fill() {
+    if (!made) return;
+    filling = true;
+    fillError = await enrich(made, vocab.state.words[made.id]?.contexts[0]);
+    filling = false;
+  }
   // A captured word met without a sentence has only itself as its "example".
   const examples = $derived(
     promptIds.map((id) => exampleFor(entry, id)).filter((x) => x.text !== entry.headword),
@@ -74,6 +89,15 @@
   </header>
 
   <p class="definition">{entry.definition}</p>
+
+  {#if canFill}
+    <div class="fill">
+      <button class="btn quiet" data-testid="ai-fill" disabled={filling} onclick={fill}>
+        {filling ? 'Writing the entry...' : 'Fill in this word with AI'}
+      </button>
+      {#if fillError}<p class="fill-error" role="status">{fillError}</p>{/if}
+    </div>
+  {/if}
 
   {#if mnemonic}
     <p class="hook" data-testid="hook"><span>Your hook</span> {mnemonic}</p>
@@ -202,6 +226,18 @@
     background: var(--bg);
     border: 1px solid var(--border);
     font-size: 0.8rem;
+  }
+
+  .fill {
+    display: grid;
+    gap: 4px;
+    justify-items: start;
+  }
+
+  .fill-error {
+    margin: 0;
+    color: var(--bad);
+    font-size: 0.9rem;
   }
 
   .definition {

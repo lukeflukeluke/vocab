@@ -5,6 +5,7 @@
 // Changing an existing payload shape breaks replay of old events. Add a new event type
 // instead, and keep the reducer able to read every type ever written.
 
+import type { Feedback } from '../ai/types';
 import type { Entry } from '../content/types';
 
 export type Track = 'recognition' | 'production';
@@ -36,6 +37,8 @@ export interface Settings {
   busyEnd: string | null;
   /** Your subjects ("history", "economics"), for essay writing prompts (PLAN 3.6). */
   subjects?: string[];
+  /** AI help on (PLAN 12): sentence feedback and entries for captured words. */
+  ai?: boolean;
 }
 
 export interface EventMeta {
@@ -212,6 +215,23 @@ export interface EntryCreated {
   entry: Entry;
 }
 
+/** AI feedback on a sentence you wrote (PLAN 12), kept to show in the journal. */
+export interface AiFeedbackGiven {
+  type: 'ai_feedback';
+  entryId: string;
+  text: string;
+  feedback: Feedback;
+}
+
+/**
+ * A fuller entry written by AI for a word you made an entry for (PLAN 12). It replaces
+ * the made entry with the same id; the first one wins.
+ */
+export interface EntryEnriched {
+  type: 'entry_enriched';
+  entry: Entry;
+}
+
 export interface SettingsChanged {
   type: 'settings_changed';
   patch: Partial<Settings>;
@@ -231,7 +251,9 @@ export type EventBody =
   | LeechSeen
   | WordParked
   | UseTodaySet
-  | UseLogged;
+  | UseLogged
+  | AiFeedbackGiven
+  | EntryEnriched;
 
 export type VocabEvent = EventMeta & EventBody;
 

@@ -80,6 +80,8 @@ export interface Entry {
   tags: string[];
   /** Set when the headword is deliberately not in content/candidates.json. */
   offList?: boolean;
+  /** Written by AI on the device's request, for a word you captured (PLAN 12). */
+  byAi?: boolean;
   /** "Make it academic" (U3), joined from content/academic.json at build time. */
   academic?: AcademicPair;
 }
