@@ -24,6 +24,10 @@ export interface State {
   captures: Record<string, Capture>;
   /** Entries made on the device for captured words not in the bank, keyed by id. */
   entries: Record<string, Entry>;
+  /** "Use it today" (U2): the words set for each study day (the first set recorded wins). */
+  useToday: Record<number, string[]>;
+  /** Check-in answers, keyed "day:entryId": true if you used the word. */
+  useLog: Record<string, boolean>;
   /** Number of events replayed. */
   eventCount: number;
   /** Time of the latest event replayed, or 0 for an empty log. */
@@ -103,6 +107,8 @@ export function emptyState(): State {
     placements: [],
     captures: {},
     entries: {},
+    useToday: {},
+    useLog: {},
     eventCount: 0,
     latestEventTime: 0,
   };

@@ -1,6 +1,9 @@
 <script lang="ts">
   import { getBank } from '../content/wordBank';
   import { yourBank } from '../content/yourBank';
+  import { now as clockNow, tzOffsetMinutes } from '../clock';
+  import { studyDay } from '../scheduler/day';
+  import { pickUseToday } from '../session/useToday';
   import { vocab } from '../state/store.svelte';
   import type { SessionSummary } from '../session/runner';
 
@@ -22,6 +25,11 @@
   );
   /** Positions of the little gems that float up behind the score. */
   const SPARKS = [8, 22, 37, 55, 68, 82, 93];
+  // "Use today: laconic, mitigate" (PLAN 7, end of session).
+  const day = studyDay(clockNow(), tzOffsetMinutes());
+  const useToday = $derived(
+    words(vocab.state.useToday[day] ?? pickUseToday(vocab.state, day, tzOffsetMinutes())),
+  );
 
   function onkeydown(event: KeyboardEvent) {
     if (event.key === 'Enter') {
@@ -74,6 +82,19 @@
         {words(summary.known)
           .map((e) => e.headword)
           .join(', ')}
+      </p>
+    </section>
+  {/if}
+
+  {#if useToday.length}
+    <section data-testid="summary-use-today">
+      <h2>Use today</h2>
+      <p>
+        Try to use
+        {#each useToday as e, i (e.id)}<strong>{e.headword}</strong>{i < useToday.length - 1
+            ? ' and '
+            : ''}{/each}
+        for real today: in a conversation, a message or your writing.
       </p>
     </section>
   {/if}

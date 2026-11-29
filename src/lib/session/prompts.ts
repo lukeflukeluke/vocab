@@ -12,7 +12,11 @@ export type PromptKind = 'example' | 'cloze';
 export const PROMPT_GAP = 3;
 
 export function promptIds(entry: Entry, kind: PromptKind): string[] {
-  if (kind === 'cloze') return entry.cloze.map((_, i) => `cz${i}`);
+  if (kind === 'cloze') {
+    // Your own sentences first: the most memorable contexts there are (PLAN 5).
+    const ids = entry.cloze.map((c, i) => ({ id: `cz${i}`, mine: c.mine === true }));
+    return [...ids.filter((c) => c.mine), ...ids.filter((c) => !c.mine)].map((c) => c.id);
+  }
   // Example 0 is the "guess first" sentence, so reviews use it last.
   const ids = entry.examples.map((_, i) => `ex${i}`);
   return [...ids.slice(1), ...ids.slice(0, 1)];

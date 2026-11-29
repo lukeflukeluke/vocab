@@ -11,11 +11,11 @@ import {
   promptHistory,
   type PromptKind,
 } from './prompts';
-import type { ExerciseId, ExerciseStep, Role, Step } from './steps';
+import type { ExerciseId, ExerciseStep, Role, Step, WriteStep } from './steps';
+import { writingTask } from './writing';
 
 // Turns today's plan into a session (PLAN 7): about 10 reviews, then each new word with
 // about 5 reviews after it, the rest of the reviews, and a last check on each new word.
-// Writing tasks (U1) come in S10, so they are left out for now.
 
 /** Reviews before the first new word. */
 export const OPENING_REVIEWS = 10;
@@ -141,6 +141,12 @@ export class StepMaker {
       undefined,
       step.partner,
     );
+  }
+
+  /** A writing task (U1 or U3) for a word ready to move up to Use. */
+  write(entryId: string, exercise: 'U1' | 'U3', prompt: string): WriteStep {
+    const key = this.#key(exercise, entryId);
+    return { kind: 'write', key, entryId, block: key, exercise, prompt };
   }
 
   /**
@@ -380,6 +386,15 @@ export function buildSession(input: BuildInput): Built {
     steps.push(...reviews.splice(0, REVIEWS_BETWEEN));
   }
   steps.push(...reviews);
+
+  // Writing tasks for words ready to move up to Use (PLAN 7, step 6).
+  for (const entryId of plan.writing) {
+    const entry = bank.byId.get(entryId);
+    const word = state.words[entryId];
+    if (!entry || !word) continue;
+    const task = writingTask(entry, word, state.settings.subjects ?? [], `${plan.day}:${entryId}`);
+    steps.push(maker.write(entryId, task.exercise, task.prompt));
+  }
 
   // A last recognition check on each word met today (PLAN 4, step 5).
   const met = [...unfinished.map((u) => u.entryId), ...newWords];

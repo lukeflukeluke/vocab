@@ -48,7 +48,9 @@ function answerFor(step: StepInfo): string {
 
 /** Answers the current step correctly by tapping. */
 async function answerRight(page: Page, step: StepInfo) {
-  if (step.kind === 'page' || step.kind === 'leech') {
+  if (step.kind === 'U1' || step.kind === 'U3') {
+    await page.getByTestId('skip-writing').click();
+  } else if (step.kind === 'page' || step.kind === 'leech') {
     await page.getByTestId('continue').click();
   } else if (step.kind === 'P2') {
     await page.locator('[data-answer]').fill(entries.get(step.entryId)!.headword);
@@ -430,4 +432,93 @@ test('two words you mix up get a contrast drill', async ({ page }) => {
   const drill = seen.find((s) => s.kind === 'P4');
   expect(drill).toBeDefined();
   expect(drill!.promptId).toMatch(/^vs:(laconic|tacit)#adj$/);
+});
+
+/** A word met 30 days ago whose production track is now well remembered (about 21 days). */
+const wellKnown = (entryId: string) =>
+  history(
+    [entryId],
+    [
+      { entryId, daysAgo: 27 },
+      { entryId, daysAgo: 25, body: { track: 'production', exercise: 'P1' } },
+      { entryId, daysAgo: 18, body: { track: 'production', exercise: 'P1' } },
+    ],
+  );
+
+test('a well-remembered word asks for a sentence, which goes to your journal', async ({ page }) => {
+  await seed(page, wellKnown('tenuous#adj'));
+  await expect(page.getByTestId('today-plan')).toContainText('1 sentence to write');
+  await page.getByTestId('start').click();
+
+  const mine = 'The link between the two results was tenuous at best.';
+  let wrote = false;
+  for (let i = 0; i < 80 && !(await page.getByTestId('summary').isVisible()); i++) {
+    const step = await stepInfo(page);
+    if (step.kind !== 'U1' && step.kind !== 'U3') {
+      await answerRight(page, step);
+      continue;
+    }
+    expect(step.entryId).toBe('tenuous#adj');
+    // A sentence without the word cannot be checked.
+    await page.getByTestId('sentence').fill('The link between the results was weak.');
+    await expect(page.getByTestId('check-sentence')).toBeDisabled();
+    await page.getByTestId('sentence').fill(mine);
+    await page.getByTestId('check-sentence').click();
+    const accept = page.getByTestId('accept-sentence');
+    await expect(accept).toBeDisabled();
+    const checks = page.getByTestId('self-check');
+    for (let c = 0; c < (await checks.count()); c++) await checks.nth(c).check();
+    await accept.click();
+    await page.getByTestId('continue').click();
+    wrote = true;
+  }
+  expect(wrote).toBe(true);
+  await page.getByTestId('done').click();
+
+  // The word is now at Use: Today suggests using it for real.
+  await expect(page.getByTestId('use-today')).toContainText('tenuous');
+
+  await page.getByTestId('tab-progress').click();
+  await page.getByTestId('open-journal').click();
+  await expect(page.getByTestId('journal-line')).toHaveCount(1);
+  await expect(page.getByTestId('journal-line')).toContainText(mine);
+  await page.getByTestId('journal-search').fill('nothing like it');
+  await expect(page.getByTestId('journal-line')).toHaveCount(0);
+});
+
+test("the next day asks whether you used yesterday's words", async ({ page }) => {
+  const events: Record<string, unknown>[] = wellKnown('tenuous#adj');
+  const now = Date.now();
+  const day = 86_400_000;
+  const yesterday = await page.evaluate(
+    ([t, d]) => Math.floor((t - new Date(t).getTimezoneOffset() * 60_000 - 4 * 3_600_000) / d) - 1,
+    [now, day],
+  );
+  events.push(
+    {
+      id: 'hist-9001',
+      t: now - 2 * day,
+      device: 'seed',
+      v: 1,
+      type: 'sentence_written',
+      entryId: 'tenuous#adj',
+      exercise: 'U1',
+      text: 'Their claim to the land was tenuous.',
+      accepted: true,
+    },
+    {
+      id: 'hist-9002',
+      t: now - day,
+      device: 'seed',
+      v: 1,
+      type: 'use_today_set',
+      day: yesterday,
+      entryIds: ['tenuous#adj'],
+    },
+  );
+  await seed(page, events);
+  const checkIn = page.getByTestId('use-check-in');
+  await expect(checkIn).toContainText('tenuous');
+  await page.getByTestId('used-yes').click();
+  await expect(checkIn).toBeHidden();
 });

@@ -93,6 +93,16 @@ function applyInPlace(state: State, event: VocabEvent): void {
       if (word) state.words[event.entryId] = { ...word, parkedUntil: event.until };
       return;
     }
+    case 'use_today_set': {
+      if (!state.useToday[event.day]) {
+        state.useToday = { ...state.useToday, [event.day]: event.entryIds };
+      }
+      return;
+    }
+    case 'use_logged': {
+      state.useLog = { ...state.useLog, [`${event.day}:${event.entryId}`]: event.used };
+      return;
+    }
     case 'word_captured': {
       state.captures = {
         ...state.captures,

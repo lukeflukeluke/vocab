@@ -13,6 +13,7 @@
   import { syncer } from './lib/sync/sync.svelte';
   import CaptureLanding from './lib/ui/CaptureLanding.svelte';
   import Inbox from './lib/ui/Inbox.svelte';
+  import Journal from './lib/ui/Journal.svelte';
   import Onboarding from './lib/ui/Onboarding.svelte';
   import PlacementFlow from './lib/ui/PlacementFlow.svelte';
   import Progress from './lib/ui/Progress.svelte';
@@ -29,7 +30,8 @@
     | { name: 'tabs' }
     | { name: 'session'; session: Session }
     | { name: 'summary'; summary: SessionSummary }
-    | { name: 'placement' };
+    | { name: 'placement' }
+    | { name: 'journal' };
 
   let view = $state<View>({ name: 'tabs' });
   let tab = $state<Tab>('today');
@@ -162,6 +164,9 @@
       view = { name: 'summary', summary: summarize(session) };
     }}
   />
+{:else if view.name === 'journal'}
+  <TopBar />
+  <Journal onclose={() => home('progress')} />
 {:else if view.name === 'placement'}
   <PlacementFlow continueLabel="Done" oncontinue={() => home('progress')} oncancel={() => home()} />
 {:else if view.name === 'summary'}
@@ -195,7 +200,10 @@
     {:else if tab === 'inbox'}
       <Inbox onsetup={() => home('settings')} />
     {:else if tab === 'progress'}
-      <Progress onplacement={() => (view = { name: 'placement' })} />
+      <Progress
+        onplacement={() => (view = { name: 'placement' })}
+        onjournal={() => (view = { name: 'journal' })}
+      />
     {:else}
       <Settings {offlineReady} {persistent} />
     {/if}

@@ -8,10 +8,10 @@
 //
 // Exits with 1 if any entry fails a check.
 
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Entry } from '../src/lib/content/types';
-import { validateEntries } from '../src/lib/content/validate';
+import { validateAcademic, validateEntries } from '../src/lib/content/validate';
 
 const root = new URL('../content/', import.meta.url).pathname;
 const entriesDir = join(root, 'entries');
@@ -46,11 +46,20 @@ const onlyIds = onlyFile
     )
   : null;
 
-const issues = validateEntries(entries, candidates).filter(
-  (issue) => !onlyIds || onlyIds.has(issue.id),
-);
+// "Make it academic" pairs (U3), kept beside the entries.
+const academicFile = join(root, 'academic.json');
+const academic = existsSync(academicFile)
+  ? (JSON.parse(readFileSync(academicFile, 'utf8')) as Record<string, object>)
+  : {};
+
+const issues = [
+  ...validateEntries(entries, candidates),
+  ...validateAcademic(academic, entries),
+].filter((issue) => !onlyIds || onlyIds.has(issue.id));
 for (const issue of issues) console.error(`${issue.id}  ${issue.field}: ${issue.message}`);
-console.log(`${entries.length} entries in ${files.length} files, ${issues.length} problems`);
+console.log(
+  `${entries.length} entries in ${files.length} files, ${Object.keys(academic).length} academic pairs, ${issues.length} problems`,
+);
 
 const previewAt = process.argv.indexOf('--preview');
 if (previewAt !== -1) {

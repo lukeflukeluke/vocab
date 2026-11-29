@@ -21,7 +21,7 @@ const bank = sampleBank();
 const [first, second, third] = bank.candidates as [string, string, string];
 
 function session(newWords: string[]): Session {
-  const plan = { reviews: [], newWords } as unknown as DayPlan;
+  const plan = { reviews: [], writing: [], newWords } as unknown as DayPlan;
   const state = replay([]);
   return startSession(buildSession({ plan, state, bank, now: at(0), tzOffsetMinutes: 0 }), at(0));
 }

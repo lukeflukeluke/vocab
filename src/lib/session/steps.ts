@@ -65,4 +65,15 @@ export interface LeechStep extends StepBase {
   promptIds: string[];
 }
 
-export type Step = GuessStep | PageStep | ExerciseStep | LeechStep;
+/**
+ * A writing task (PLAN 5, Usage): U1, write your own sentence from a prompt, or U3, make a
+ * casual sentence academic. You check it yourself against a list and model sentences.
+ */
+export interface WriteStep extends StepBase {
+  kind: 'write';
+  exercise: 'U1' | 'U3';
+  /** U1: what to write about. U3: the casual sentence to rewrite. */
+  prompt: string;
+}
+
+export type Step = GuessStep | PageStep | ExerciseStep | LeechStep | WriteStep;

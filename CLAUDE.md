@@ -112,6 +112,18 @@ The owner wants usage spent where it matters:
   with IPA, band and spellings from `candidates.json` at build time. `virtual:word-bank`
   is its URL; `loadBank()` fetches it at start and `getBank()` returns it afterwards. The
   service worker caches it (limit 30 MB). Unit tests use `src/lib/testing/bank.ts`.
+- Writing (PLAN 5, 12; `writing.ts`, `ui/steps/Write.svelte`): once production stability
+  reaches 10 days (`writingReady`), a session ends its reviews with a write step: U1 (an
+  essay prompt on one of your subjects, `settings.subjects`, or a personal one) or U3
+  "Make it academic" (pairs in `content/academic.json`, joined at build time), taking
+  turns. You tick a self-check list against model sentences and accept or try again;
+  each verdict is a `sentence_written`. Accepted sentences come back as blanks
+  (`mine` cloze, first in line), fill the journal (`ui/Journal.svelte`, "Copy for
+  review") and move the word to Use. It asks again after a lapse, or 60 days on below
+  Owned. Skipping records an empty unaccepted attempt.
+- "Use it today" (U2, `useToday.ts`): two Use/Owned words a day, fixed for the day by
+  `use_today_set` the first time Today shows them; the next day (for up to 3 days) a
+  check-in records `use_logged` per word.
 - `today.ts`: today's plan and session. New words come from `orderCandidates()`
   (`src/lib/content/candidates.ts`, PLAN 3.4): priority plus frontier fit from the
   latest placement test, minus interference with words met in the last 7 days, with

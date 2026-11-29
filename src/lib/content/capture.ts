@@ -167,7 +167,7 @@ export function entryFromSense(sense: CapturedSense): Entry {
       ? [{ text: context, form: used, setting: 'captured' }]
       : [{ text: headword, form: headword, setting: 'captured' }],
     cloze: [
-      ...(used ? [{ text: splitWith(context, used), answer: used.toLowerCase() }] : []),
+      ...(used ? [{ text: splitWith(context, used), answer: used.toLowerCase(), mine: true }] : []),
       { text: `A word for "${gloss.charAt(0).toLowerCase()}${gloss.slice(1)}": ___`, answer: headword },
     ],
     misuse: [],
@@ -206,7 +206,7 @@ export function withCapturedSentences<E extends Entry>(entry: E, contexts: reado
     if (!used) continue;
     known.add(context);
     examples.push({ text: context, form: used, setting: 'captured' });
-    cloze.push({ text: splitWith(context, used), answer: used.toLowerCase() });
+    cloze.push({ text: splitWith(context, used), answer: used.toLowerCase(), mine: true });
   }
   return examples.length === entry.examples.length ? entry : { ...entry, examples, cloze };
 }

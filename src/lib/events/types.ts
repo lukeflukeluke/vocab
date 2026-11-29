@@ -34,6 +34,8 @@ export interface Settings {
    */
   busyStart: string | null;
   busyEnd: string | null;
+  /** Your subjects ("history", "economics"), for essay writing prompts (PLAN 3.6). */
+  subjects?: string[];
 }
 
 export interface EventMeta {
@@ -152,6 +154,23 @@ export interface WordParked {
   until: number;
 }
 
+/** "Use it today" (U2): the words picked for a study day, the first time Today shows them. */
+export interface UseTodaySet {
+  type: 'use_today_set';
+  /** Study day (days since 1970-01-01, local, 4am start). */
+  day: number;
+  entryIds: string[];
+}
+
+/** The next day's check-in: did you use the word? */
+export interface UseLogged {
+  type: 'use_logged';
+  entryId: string;
+  /** The study day the word was set for. */
+  day: number;
+  used: boolean;
+}
+
 /** Where a captured word came from (PLAN 13.5). */
 export type CaptureSource = 'app' | 'shortcut' | 'bookmarklet';
 
@@ -210,7 +229,9 @@ export type EventBody =
   | CaptureSorted
   | EntryCreated
   | LeechSeen
-  | WordParked;
+  | WordParked
+  | UseTodaySet
+  | UseLogged;
 
 export type VocabEvent = EventMeta & EventBody;
 

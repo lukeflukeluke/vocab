@@ -275,7 +275,7 @@ Claude builds:
 - The leech flow for words that won't stick.
 - The variety rules, and choosing the exercise type from stability.
 
-### [ ] S10: Writing and using words (academic)
+### [x] S10: Writing and using words (academic)
 Claude builds:
 - U1 writing tasks with essay prompts based on your subjects.
 - U3 "Make it academic".

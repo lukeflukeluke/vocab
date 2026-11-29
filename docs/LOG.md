@@ -4,6 +4,47 @@ Newest first. Every session adds an entry at the top.
 
 ---
 
+## 2026-11-29 · S10: Writing and using words
+
+**Done**
+- **Writing tasks.** Once a word's production stability reaches 10 days, the session
+  ends its reviews with a writing step. U1 asks for your own sentence, usually one you
+  could put in an essay on one of your subjects (Settings, "Your subjects"), sometimes a
+  personal prompt by part of speech. U3 "Make it academic" shows a casual sentence to
+  rewrite in essay register with the word; the two take turns where a pair exists.
+- **The free check** (PLAN 12): the sentence needs 4+ words and a form of the word,
+  then three self-check boxes and three model sentences (the U3 model answer first).
+  Accept, or "Not quite" for one more go. "Skip for today" records an empty attempt.
+- **Journal**: Progress, "Your sentences". Search, and "Copy for review", which copies
+  the last week's sentences with a request to paste into a Claude chat.
+- **Your sentences as blanks**: accepted sentences join the word's examples and blanks,
+  and your own blanks are tried first.
+- **Use it today** (U2): two words at Use or Owned on Today and in the summary; the next
+  day a check-in asks "did you use these for real?" (yes or no per word).
+- **Content**: `content/academic.json` with a U3 pair for all 345 entries (Haiku
+  writers), checked by the validator (lengths, no word in the casual sentence, the word
+  in the model). GUIDE step 6 covers pairs for new batches.
+- New events: `use_today_set`, `use_logged`. New optional fields: `Cloze.mine`,
+  `Entry.academic`, `Settings.subjects`.
+
+**Decisions**
+- A word asks for a new sentence after a production lapse since its last accepted one,
+  or 60 days on if it is still below Owned, so Use stays earned.
+- The words for "Use it today" are recorded the first time Today shows them, so both
+  devices show and later ask about the same pair.
+- Today's minutes now come from the plan's own estimate, which includes writing.
+
+**Notes for later sessions**
+- S11 adds AI feedback as an optional step after the self-check; the self-check stays
+  the default and the fallback.
+
+**Owner to-dos**
+- Set your subjects in Settings ("Your subjects"), for example "history, politics".
+
+**What's next**: C3, then S11.
+
+---
+
 ## 2026-11-29 · Fix: better placement test words
 
 The owner noticed that many placement test words were mediocre.

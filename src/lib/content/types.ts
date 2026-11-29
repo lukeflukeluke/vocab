@@ -19,6 +19,17 @@ export interface Cloze {
   text: string;
   /** The form that fills the gap. */
   answer: string;
+  /** One of your own sentences (captured or written), added on the device. */
+  mine?: boolean;
+}
+
+/**
+ * "Make it academic" (U3): a casual sentence to rewrite in essay register with the word,
+ * and a model answer. Written in content sessions, kept in content/academic.json.
+ */
+export interface AcademicPair {
+  casual: string;
+  model: string;
 }
 
 export interface Misuse {
@@ -69,4 +80,6 @@ export interface Entry {
   tags: string[];
   /** Set when the headword is deliberately not in content/candidates.json. */
   offList?: boolean;
+  /** "Make it academic" (U3), joined from content/academic.json at build time. */
+  academic?: AcademicPair;
 }

@@ -8,11 +8,11 @@
 // `virtual:dictionary` does the same for the compact dictionary (content/dictionary/, one
 // file per first letter), used to look up captured words: it exports { a: url, ... }.
 
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Plugin } from 'vite';
 import { joinBank, type CandidateRow } from '../src/lib/content/bank';
-import type { Entry } from '../src/lib/content/types';
+import type { AcademicPair, Entry } from '../src/lib/content/types';
 
 const ID = 'virtual:word-bank';
 const RESOLVED = '\0' + ID;
@@ -32,7 +32,16 @@ export function loadWordBank(contentDir: string) {
   const candidatesFile = join(contentDir, 'candidates.json');
   const rows = (JSON.parse(readFileSync(candidatesFile, 'utf8')) as { candidates: CandidateRow[] })
     .candidates;
-  return { bank: joinBank(entries, rows), files: [...files, candidatesFile] };
+  // "Make it academic" pairs (U3), kept apart from the entries: { "posit#v": {...} }.
+  const academicFile = join(contentDir, 'academic.json');
+  const academic = existsSync(academicFile)
+    ? (JSON.parse(readFileSync(academicFile, 'utf8')) as Record<string, AcademicPair>)
+    : {};
+  const joined = entries.map((e) => (academic[e.id] ? { ...e, academic: academic[e.id] } : e));
+  return {
+    bank: joinBank(joined, rows),
+    files: [...files, candidatesFile, ...(existsSync(academicFile) ? [academicFile] : [])],
+  };
 }
 
 export function wordBank(contentDir: string): Plugin {

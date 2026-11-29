@@ -56,7 +56,15 @@ looks and teaches the same way. The fields are defined in `src/lib/content/types
 5. **Make a readable preview** for the owner:
    `npm run validate:content -- --preview NNN-batch.json`. Paste 10-15 random entries
    from it into the pull request description, so the owner can skim them.
-6. Finish with the session routine in `CLAUDE.md` (tests, LOG entry, ROADMAP tick, pull
+6. **Write the "Make it academic" pairs** (U3, from S10) into `content/academic.json`,
+   one per new entry, keyed by entry id: `{"casual": "...", "model": "..."}`.
+   - `casual` is something a student might say: chatty, 6 to 30 words, about study,
+     school, university or public life. It must not use the word, any of its forms or
+     family words (the learner has to bring the word in).
+   - `model` is the same idea in essay register, using the word (or a form) once.
+   - Plain ASCII quotes, no long dashes, British spelling. The checker enforces the rest.
+   - Haiku helpers do this well in parts of about 90 entries; the checker catches slips.
+7. Finish with the session routine in `CLAUDE.md` (tests, LOG entry, ROADMAP tick, pull
    request).
 
 ---

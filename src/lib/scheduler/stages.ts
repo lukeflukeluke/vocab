@@ -30,15 +30,32 @@ export function hasAcceptedSentence(word: UserWord): boolean {
   return word.sentences.some((sentence) => sentence.accepted);
 }
 
-/** True when the word should get a writing task (U1) to move up to Use. */
-export function writingReady(word: UserWord): boolean {
+/** Days after which a word at Use gets another writing task (U1 or U3, taking turns). */
+export const WRITING_REFRESH_DAYS = 60;
+
+/**
+ * True when the word should get a writing task (PLAN 5, Usage): on reaching Use (no
+ * accepted sentence yet), again after a production lapse since your last accepted
+ * sentence, and every 60 days while it sits at Use. With `now` left out, only the first.
+ */
+export function writingReady(word: UserWord, now?: number): boolean {
   const production = word.memory.production;
-  return (
-    word.status === 'active' &&
-    production !== null &&
-    production.stability >= WRITING_READY_STABILITY &&
-    !hasAcceptedSentence(word)
-  );
+  if (
+    word.status !== 'active' ||
+    production === null ||
+    production.stability < WRITING_READY_STABILITY
+  ) {
+    return false;
+  }
+  const accepted = word.sentences.filter((s) => s.accepted);
+  if (!accepted.length) return true;
+  const lastAccepted = accepted.at(-1)!.t;
+  const lapsedSince = word.reviews.production.some((r) => !r.correct && r.t > lastAccepted);
+  if (lapsedSince) return true;
+  // Owned words have proved themselves; the refresher is for words still at Use.
+  if (now === undefined || production.stability >= OWNED_STABILITY) return false;
+  const lastTry = word.sentences.at(-1)!.t;
+  return now - lastTry >= WRITING_REFRESH_DAYS * 86_400_000;
 }
 
 /**

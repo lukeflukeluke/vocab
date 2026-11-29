@@ -97,7 +97,7 @@ test('no reminder on a day with nothing left to do', async ({ page, context }) =
   const today = new Date().toISOString().slice(0, 10);
   await page.getByTestId('busy-start').fill(today);
   await page.getByTestId('busy-end').fill(today);
-  await page.getByRole('button', { name: 'Save' }).click();
+  await page.getByTestId('save-busy').click();
   const done = page.waitForRequest('**/api/push/done');
   await page.getByTestId('tab-today').click();
   await expect(page.getByTestId('today-done')).toBeVisible();

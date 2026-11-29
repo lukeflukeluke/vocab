@@ -36,6 +36,7 @@
   import Choice from './steps/Choice.svelte';
   import Contrast from './steps/Contrast.svelte';
   import Leech from './steps/Leech.svelte';
+  import Write from './steps/Write.svelte';
   import Recall from './steps/Recall.svelte';
   import Typed from './steps/Typed.svelte';
   import WordPage from './WordPage.svelte';
@@ -274,10 +275,12 @@
       <main
         class="stage"
         data-testid="step"
-        data-kind={step.kind === 'exercise' ? step.exercise : step.kind}
+        data-kind={step.kind === 'exercise' || step.kind === 'write' ? step.exercise : step.kind}
         data-role={step.kind === 'exercise' ? step.role : step.kind}
         data-entry-id={step.entryId}
-        data-prompt-id={step.kind === 'page' || step.kind === 'leech' ? '' : step.promptId}
+        data-prompt-id={step.kind === 'page' || step.kind === 'leech' || step.kind === 'write'
+          ? ''
+          : step.promptId}
       >
         {#if step.kind === 'guess'}
           {@const example = exampleFor(entry, step.promptId)}
@@ -315,6 +318,24 @@
             </button>
             <p class="keys"><kbd>Enter</kbd> continue · <kbd>P</kbd> pronounce</p>
           </div>
+        {:else if step.kind === 'write'}
+          <p class="tag new">Use it</p>
+          <Write
+            {entry}
+            exercise={step.exercise}
+            prompt={step.prompt}
+            onsave={(text, accepted) => {
+              ensureAdded(entry.id);
+              record({
+                type: 'sentence_written',
+                entryId: entry.id,
+                exercise: step.exercise,
+                text,
+                accepted,
+              });
+            }}
+            oncontinue={() => next(step.key)}
+          />
         {:else if step.kind === 'leech'}
           <Leech
             {entry}

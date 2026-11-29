@@ -73,3 +73,26 @@ describe('writingReady', () => {
     expect(writingReady(word([...climbing([3, 10]), sentence('w', 11)]))).toBe(false);
   });
 });
+
+describe('writingReady, later tasks', () => {
+  const word = (events: VocabEvent[]) => replay(events).words['w']!;
+  const accepted = [...climbing([3, 10]), sentence('w', 11)];
+
+  it('asks again after a production lapse since the last accepted sentence', () => {
+    const lapsed = word([...accepted, reviewed('w', 'production', at(30), 1)]);
+    // A lapse drops stability, so the task waits until the word climbs back to 10 days.
+    expect(writingReady(lapsed)).toBe(false);
+    const regained = {
+      ...lapsed,
+      memory: { ...lapsed.memory, production: { ...lapsed.memory.production!, stability: 12 } },
+    };
+    expect(writingReady(regained)).toBe(true);
+    expect(writingReady(word(accepted))).toBe(false);
+  });
+
+  it('asks for a refresher 60 days after the last attempt, only when given the time', () => {
+    expect(writingReady(word(accepted), at(40))).toBe(false);
+    expect(writingReady(word(accepted), at(72))).toBe(true);
+    expect(writingReady(word(accepted))).toBe(false);
+  });
+});
