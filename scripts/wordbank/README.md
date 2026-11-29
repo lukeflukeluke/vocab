@@ -37,7 +37,13 @@ python3 -m venv .venv
   regression (`scoring.py`) learns what editorial words look like (kind of meaning, word
   endings, formality measured as Wikipedia vs film-subtitle frequency, frequency) and
   ranks the other frontier words (zipf 1.9 to 3.9) to fill the list.
-- **Placement words** are ordinary dictionary words (in the pronunciation dictionary, 5+
+- **Placement words** are ranked, not drawn at random. Each band's pool is scored by a
+  heuristic (abstract meaning, a moderately formal register, a bonus for academic words,
+  a penalty for see-through words such as "fatherhood" and two-word compounds such as
+  "getaway"); the best 110 per band (written to `data/placement-shortlist.tsv`) were
+  rated 1 to 5 as test words in `placement-ratings.txt`, and the best 64 are kept, best
+  first. The app asks each band's words in that order. To re-rate, edit that file and
+  rebuild. They are ordinary dictionary words (in the pronunciation dictionary, 5+
   letters, not specialist or sensitive), each with a definition that does not give the
   word away (no form of the word, no part of a compound, no close relative), so the
   test's meaning checks test knowledge, not spelling. If the first sense's definition

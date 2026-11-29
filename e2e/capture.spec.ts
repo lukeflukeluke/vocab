@@ -173,7 +173,8 @@ test('the PC bookmarklet saves the selected word and its sentence', async ({
   const popup = context.waitForEvent('page');
   await reading.evaluate(decodeURIComponent(href.slice('javascript:'.length)));
   const capture = await popup;
-  expect(capture.url().startsWith(baseURL!)).toBe(true);
+  // The window may start on about:blank before it navigates.
+  await capture.waitForURL((url) => url.href.startsWith(baseURL!));
   await expect(capture.getByTestId('capture-status')).toHaveText('In your Inbox.');
 
   await page.reload();

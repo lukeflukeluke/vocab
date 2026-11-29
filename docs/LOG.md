@@ -4,6 +4,37 @@ Newest first. Every session adds an entry at the top.
 
 ---
 
+## 2026-11-29 · Fix: better placement test words
+
+The owner noticed that many placement test words were mediocre.
+
+**Done**
+- The placement pool is now ranked instead of drawn at random. A heuristic scores every
+  eligible word in each frequency band (abstract meaning, moderately formal register,
+  a bonus for academic words, a penalty for see-through words like "fatherhood",
+  "downward", "memorisation" and two-word compounds like "getaway"). The top 110 per
+  band (1,760 words) were rated 1 to 5 as test words by four Haiku helpers
+  (`scripts/wordbank/placement-ratings.txt`), and the best 64 per band are kept, best
+  first.
+- The test asks each band's best unused word instead of a random one, so first tests
+  get the best words and monthly retests move down the list.
+- Bands now open with words like strategy, premise, criterion, pragmatism, nihilism,
+  solipsism, insouciant; sound words, slang, field names (cardiology, pomology) and
+  spelling variants are rated down.
+
+**Decisions**
+- Frequency bands are unchanged, so the scoring model and past results stay valid.
+- Academic words may be slightly less known than average words of the same
+  frequency, which could pull the size estimate down a little. It already leans low on
+  purpose; the band-level simulation cannot measure word choice, so this is noted rather
+  than tested.
+
+**Notes for later sessions**
+- The build now needs `data/raw` (fetch.py) as before; a rebuild reproduces the
+  committed content exactly.
+
+---
+
 ## 2026-10-14 · S9: More exercises and smarter corrections
 
 **Done**
