@@ -36,6 +36,21 @@ Why a Shortcut and not a link: on iPhone, a link opens Safari, which keeps separ
 storage from the home-screen app. The Shortcut sends the word to the sync server, which
 adds it to your history, and both devices pick it up on their next sync.
 
+## iPhone: the "Read in Wordhoard" Shortcut (about 2 minutes)
+
+This one sends a whole article to the reading list (Inbox, **Read with Wordhoard**), where
+the words you are learning light up and new bank words are marked.
+
+1. In Shortcuts, press and hold **Add to Wordhoard**, tap **Duplicate**, and rename the
+   copy **Read in Wordhoard**.
+2. Change the address in **Get Contents of URL** to the one shown in Settings, Capture
+   words (it ends in `/api/read`). Everything else stays the same.
+3. In Safari, open an article (Reader view gives cleaner text), select the text (Select
+   All), tap **Share**, then **Read in Wordhoard**. Sharing the page itself sends only its
+   link, and the Shortcut says so.
+
+Very long texts keep their first part (about 12,000 characters, a long article).
+
 ## PC: the +Hoard bookmark (about 1 minute)
 
 1. Open the installed app (or `vocab-build.pages.dev` in the same browser), go to

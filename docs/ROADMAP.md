@@ -308,7 +308,7 @@ Done when: you get AI feedback on a sentence you wrote.
 
 ## Week 4 onwards: Growth (Phase 4)
 
-### [ ] S12: Reading companion
+### [x] S12: Reading companion
 Paste text, or send it from your iPhone with a second Shortcut ("Read in Vocab"). The
 app highlights words you are learning and frontier words you don't know yet; tap one to
 capture it with its sentence. Includes "seen in the wild" logging and handling of word

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { newSyncKey, formatKey } from '../src/lib/sync/key';
-import { handleCapture } from './capture';
+import { handleCapture, handleRead } from './capture';
 import { sqliteDb } from './sqlite';
 import { accountOf, sync } from './sync';
 
@@ -85,5 +85,53 @@ describe('POST /api/capture', () => {
     expect((await handleCapture(post('   ', 'text/plain'), db, 1)).status).toBe(400);
     expect((await handleCapture(post('x', 'text/plain'), undefined, 1)).status).toBe(503);
     expect(await inbox(db)).toEqual([]);
+  });
+});
+
+describe('POST /api/read', () => {
+  it('adds a shared article to the reading list on every device', async () => {
+    const db = sqliteDb();
+    const res = await handleRead(
+      post(
+        JSON.stringify({
+          text: ' The thesis was tenuous. ',
+          title: 'An essay',
+          url: 'https://e.x/a',
+        }),
+        'application/json',
+      ),
+      db,
+      2000,
+      () => 'read-1',
+    );
+    expect(res.status).toBe(200);
+    expect(await res.text()).toContain('reading list');
+    expect(await inbox(db)).toEqual([
+      {
+        id: 'read-1',
+        t: 2000,
+        device: 'server',
+        v: 1,
+        type: 'reading_added',
+        text: 'The thesis was tenuous.',
+        source: 'shortcut',
+        title: 'An essay',
+        url: 'https://e.x/a',
+      },
+    ]);
+  });
+
+  it('keeps the first part of a very long text, and needs text and a key', async () => {
+    const db = sqliteDb();
+    const long = 'Words and more words. '.repeat(2000);
+    const res = await handleRead(post(long, 'text/plain'), db, 1, () => 'r');
+    expect(await res.text()).toContain('the first part');
+    const [event] = await inbox(db);
+    expect(JSON.stringify(event).length).toBeLessThan(20_000);
+    expect((await handleRead(post('', 'text/plain'), db, 1)).status).toBe(400);
+    const link = await handleRead(post('https://example.com/a', 'text/plain'), db, 1);
+    expect(link.status).toBe(400);
+    expect(await link.text()).toContain('only the link');
+    expect((await handleRead(post('x', 'text/plain', 'Bearer nope'), db, 1)).status).toBe(401);
   });
 });
