@@ -4,6 +4,31 @@ Newest first. Every session adds an entry at the top.
 
 ---
 
+## 2026-11-29 · C3: Content batch 3
+
+**Done**
+- 177 new entries (`content/entries/003-batch.json`), candidate positions 337 to 516,
+  bringing the bank to 522. Three words were skipped as family members of entries
+  already written: complicit (complicity), derision (deride), protract (protracted).
+- Written in five parts by Haiku writers, each reviewed by a Sonnet reviewer that fixed
+  blanks where another word fitted, off-sense examples, misuse sentences that were
+  actually correct English, weak "vs" boxes and doubtful origins (about 125 entries
+  changed). Two entries that mixed senses were narrowed: forlorn (sad and lonely) and
+  desolate (a bleak, empty place).
+- "Make it academic" pairs for all 177, so every entry in the bank now has one (522).
+
+**Decisions**
+- Haiku writers with Sonnet reviewers (the owner asked for mostly Haiku); the reviewers
+  caught most issues, so this pairing is worth keeping for C4 and C5.
+
+**Notes for later sessions**
+- Some blanks still admit a close synonym where the word has no cleaner clue
+  (postulate/posit, plebiscite/referendum, parlance/jargon). Watch these in feedback.
+
+**What's next**: S11, AI sentence feedback.
+
+---
+
 ## 2026-11-29 · S10: Writing and using words
 
 **Done**
