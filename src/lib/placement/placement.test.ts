@@ -61,6 +61,15 @@ describe('AdaptiveTest', () => {
     expect(new Set(fakes.map((f) => f[0])).size).toBeGreaterThan(2);
   });
 
+  it("asks each band's best-rated words first", () => {
+    const { test } = take(10);
+    for (const band of pool.bands) {
+      const asked = test.answers.filter((a) => a.band === band.band).map((a) => a.word);
+      const listed = pool.words.filter((w) => w.band === band.band).map((w) => w.word);
+      expect(asked).toEqual(listed.slice(0, asked.length));
+    }
+  });
+
   it('starts easy, then climbs while you know the words', () => {
     const strong = take(16).bandsAsked;
     expect(strong.slice(0, 3)).toEqual([3, 5, 7]);

@@ -27,6 +27,20 @@ from scoring import learned_scores, read_curated, spelling_pair  # noqa: E402
 from sources import RAW, ROOT, WORD_RE, log_ratio, per_million, read_counts, read_ipa, wordnet  # noqa: E402
 
 CONTENT = ROOT / "content"
+HERE = Path(__file__).resolve().parent
+
+
+def read_ratings(path: Path) -> dict[str, float]:
+    """Hand ratings, one "word score" per line (score 1 to 5); # starts a comment."""
+    if not path.exists():
+        return {}
+    out: dict[str, float] = {}
+    for line in path.read_text().splitlines():
+        line = line.split("#", 1)[0].strip()
+        if line:
+            word, score = line.split()
+            out[word] = float(score)
+    return out
 
 POS_SHORT = {"n": "n", "v": "v", "a": "adj", "s": "adj", "r": "adv"}
 
@@ -124,6 +138,15 @@ SENSES_PER_WORD = 3
 BAND_COUNT = 16
 BAND_RANKS = (1000, 60000)
 PLACEMENT_PER_BAND = 64
+# Each band's best words by the heuristic, which are rated by hand; the best 64 are kept.
+PLACEMENT_SHORTLIST = 110
+# The rating (1 to 5) a shortlisted word without a hand rating counts as.
+UNRATED = 2.5
+# Endings that make a word see-through when what is left is a much commoner word.
+SEE_THROUGH_SUFFIXES = (
+    "hood", "wards", "ward", "ness", "ment", "ful", "less", "ship", "like", "wise", "ly",
+    "er", "ers", "ing", "ings", "ed", "able", "ish", "ism", "ist", "ity", "ation", "ive",
+)  # fmt: skip
 FAKE_WORDS = 250
 
 # Placement words skip concrete specialist kinds (birds, plants, chemicals) and anything
@@ -529,7 +552,37 @@ def main() -> None:
             None,
         )  # fmt: skip
 
-    rng = random.Random(2026)
+    # Not every word of a band is a good test word. "fatherhood" and "downward" can be
+    # worked out from a commoner word, "slurp" and "clomp" are sounds, "getaway" is two
+    # everyday words. A heuristic ranks each band's pool (abstract meaning, a moderately
+    # formal register, nothing see-through); the best of it was then rated 1 to 5 by
+    # hand (placement-ratings.txt), and the test asks the best-rated words first.
+    rank_of = {w.word: w.rank for w in by_freq}
+    common = {w.word for w in by_freq[:6000] if len(w.word) >= 3}
+
+    def see_through(w: Word) -> bool:
+        for suffix in SEE_THROUGH_SUFFIXES:
+            base = w.word[: -len(suffix)]
+            if w.word.endswith(suffix) and len(base) >= 3:
+                for b in (base, base + "e", base[:-1] if base.endswith(base[-1] * 2) else base):
+                    if b in rank_of and rank_of[b] * 3 < w.rank:
+                        return True
+        # Two everyday words run together: "getaway", "warehouse", "overnight".
+        return any(
+            w.word[:i] in common and w.word[i:] in common for i in range(3, len(w.word) - 2)
+        )
+
+    def placement_quality(w: Word) -> float:
+        formality = math.exp(-(((w.register - REGISTER_PEAK) / REGISTER_WIDTH) ** 2))
+        return (
+            w.senses[0].weight
+            + 0.6 * formality
+            + (0.3 if w.tag or w.academic > 0.5 else 0.0)
+            - (1.5 if see_through(w) else 0.0)
+        )
+
+    ratings = read_ratings(HERE / "placement-ratings.txt")
+    shortlist_rows = []
     placement_words = []
     for band in bands:
         pool = [
@@ -540,10 +593,23 @@ def main() -> None:
             and w.senses[0].lexname not in PLACEMENT_SKIP_KINDS
             and not SENSITIVE_GLOSS.search(" ".join(s.gloss for s in w.senses))
         ]  # fmt: skip
-        for w in sorted(rng.sample(pool, min(PLACEMENT_PER_BAND, len(pool))), key=lambda w: w.rank):
+        quality = {w.word: placement_quality(w) for w in pool}
+        shortlist = sorted(pool, key=lambda w: (-quality[w.word], w.rank))[:PLACEMENT_SHORTLIST]
+        for w in shortlist:
+            sense = test_sense(w)
+            assert sense is not None
+            shortlist_rows.append(f"{band['band']}\t{w.word}\t{sense.pos}\t{tidy(sense.gloss)}")
+        # Hand ratings decide; the heuristic breaks ties and orders unrated words.
+        best = sorted(
+            shortlist,
+            key=lambda w: (-ratings.get(w.word, UNRATED), -quality[w.word], w.rank),
+        )[:PLACEMENT_PER_BAND]
+        for w in best:
             sense = test_sense(w)
             assert sense is not None
             placement_words.append({"word": w.word, "band": w.band, "pos": sense.pos, "gloss": tidy(sense.gloss)})
+    # For rating by hand: the shortlist of every band, as band, word, part of speech, gloss.
+    (RAW.parent / "placement-shortlist.tsv").write_text("\n".join(shortlist_rows) + "\n")
 
     def is_real(s: str) -> bool:
         return (

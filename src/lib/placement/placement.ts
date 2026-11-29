@@ -218,7 +218,9 @@ export class AdaptiveTest {
     if (!bands.length) return { kind: 'done' };
     const warm = WARM_UP[this.#asked];
     const band = warm !== undefined && bands.includes(warm) ? warm : bestBand(this.answers, bands);
-    const word = shuffle(available(band), this.random)[0]!;
+    // Each band lists its words best first (rated by hand when the pool is built), so a
+    // test asks the best words it has not asked before, and retests move down the list.
+    const word = available(band)[0]!;
     return { kind: 'word', word: word.word, band };
   }
 
