@@ -213,8 +213,9 @@ The owner wants usage spent where it matters:
 
 ## AI help (`server/ai.ts`, `src/lib/ai/`)
 
-- Optional (PLAN 12). `/api/ai/{status,grade,entry}` call the Anthropic API through
-  `@anthropic-ai/sdk` with the secret `ANTHROPIC_API_KEY` (model `AI_MODEL`, default
+- Optional (PLAN 12). `/api/ai/{status,grade,entry}` call the Messages API over plain
+  HTTP (the SDK's Node-only imports break the Pages bundle) with the secret
+  `ANTHROPIC_API_KEY` (model `AI_MODEL`, default
   `claude-opus-5-5`; structured JSON output; server-side refusal fallback). Without the
   key they answer `{error: 'off'}` and the app works as before.
 - Spending limits are on the server, for everyone together, in D1 `ai_usage` (per UTC

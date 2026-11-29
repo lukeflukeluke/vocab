@@ -9,8 +9,10 @@ Newest first. Every session adds an entry at the top.
 **Done**
 - **Server** (`server/ai.ts`, `functions/api/ai/[action].ts`): `/api/ai/status`, `grade`
   and `entry`.
-  - Calls the Anthropic API with the official SDK and structured JSON output, with the
-    server-side refusal fallback on.
+  - Calls the Messages API over plain HTTP with structured JSON output, with the
+    server-side refusal fallback on. The SDK was tried first, but its credential helpers
+    import Node modules, which a Pages Function cannot bundle without the `nodejs_compat`
+    flag; a failed bundle would take the whole site down.
   - The key is the Cloudflare secret `ANTHROPIC_API_KEY`; the model is `AI_MODEL`
     (default Claude Opus 5.5).
   - A monthly cap in dollars (`AI_MONTHLY_CAP_USD`, default $3) and a daily call limit

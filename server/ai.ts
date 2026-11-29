@@ -12,7 +12,6 @@
 // Each needs "Authorization: Bearer <sync key>"; grade and entry also need the account to
 // have synced, so a stranger cannot spend the budget with a made-up key.
 
-import Anthropic from '@anthropic-ai/sdk';
 import { plain } from '../src/lib/ai/text';
 import type { AiUsage, Feedback } from '../src/lib/ai/types';
 import { isValidKey, normalizeKey } from '../src/lib/sync/key';
@@ -71,46 +70,74 @@ export type AskResult =
 
 export type Ask = (request: AskRequest) => Promise<AskResult>;
 
-export function anthropicAsk(apiKey: string): Ask {
-  const client = new Anthropic({ apiKey, maxRetries: 1, timeout: 60_000 });
+const API_URL = 'https://api.anthropic.com/v1/messages';
+
+interface MessagesResponse {
+  model: string;
+  stop_reason: string | null;
+  content: { type: string; text?: string }[];
+  usage: { input_tokens: number; output_tokens: number };
+}
+
+/**
+ * The real model call: the Messages API over plain HTTP. (The SDK's credential helpers
+ * import Node modules, which a Pages Function cannot bundle without the nodejs_compat
+ * flag, and a failed bundle would take the whole site down.) Structured output keeps the
+ * answer to the schema; if the model declines, the API retries on a fallback it picks.
+ */
+export function anthropicAsk(apiKey: string, fetcher: typeof fetch = fetch): Ask {
   return async (req) => {
-    try {
-      const response = await client.beta.messages.create({
-        model: req.model,
-        max_tokens: req.maxTokens,
-        system: req.system,
-        messages: [{ role: 'user', content: req.user }],
-        output_config: {
-          effort: req.effort,
-          format: { type: 'json_schema', schema: req.schema },
-        },
-        // If the model declines, the API retries on a fallback model it picks.
-        betas: ['server-side-fallback-2026-07-01'],
-        fallbacks: 'default',
-      });
-      const inputTokens = response.usage.input_tokens;
-      const outputTokens = response.usage.output_tokens;
-      if (response.stop_reason === 'refusal') {
-        return { ok: false, reason: 'refused', inputTokens, outputTokens };
-      }
-      const text = response.content.find((b) => b.type === 'text');
-      if (response.stop_reason !== 'end_turn' || !text || text.type !== 'text') {
-        return { ok: false, reason: 'failed', inputTokens, outputTokens };
-      }
-      return {
-        ok: true,
-        json: JSON.parse(text.text),
-        model: response.model,
-        inputTokens,
-        outputTokens,
-      };
-    } catch (error) {
-      if (error instanceof Anthropic.APIError) {
-        console.error(`AI call failed: ${error.status} ${error.message}`);
-      } else {
+    const body = JSON.stringify({
+      model: req.model,
+      max_tokens: req.maxTokens,
+      system: req.system,
+      messages: [{ role: 'user', content: req.user }],
+      output_config: { effort: req.effort, format: { type: 'json_schema', schema: req.schema } },
+      fallbacks: 'default',
+    });
+    const headers = {
+      'Content-Type': 'application/json',
+      'x-api-key': apiKey,
+      'anthropic-version': '2026-10-21',
+      'anthropic-beta': 'server-side-fallback-2026-07-01',
+    };
+    const none = { inputTokens: 0, outputTokens: 0 };
+    let res: Response | null = null;
+    // One retry for overload and rate limits, which pass quickly.
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        res = await fetcher(API_URL, {
+          method: 'POST',
+          headers,
+          body,
+          signal: AbortSignal.timeout(60_000),
+        });
+      } catch (error) {
         console.error('AI call failed', error);
+        return { ok: false, reason: 'failed', ...none };
       }
-      return { ok: false, reason: 'failed', inputTokens: 0, outputTokens: 0 };
+      if (res.ok || !(res.status === 429 || res.status >= 500) || attempt === 1) break;
+      await new Promise((resolve) => setTimeout(resolve, 1500));
+    }
+    if (!res || !res.ok) {
+      const detail = res ? (await res.text()).slice(0, 300) : '';
+      console.error(`AI call failed: ${res?.status} ${detail}`);
+      return { ok: false, reason: 'failed', ...none };
+    }
+    const response = (await res.json()) as MessagesResponse;
+    const inputTokens = response.usage?.input_tokens ?? 0;
+    const outputTokens = response.usage?.output_tokens ?? 0;
+    if (response.stop_reason === 'refusal') {
+      return { ok: false, reason: 'refused', inputTokens, outputTokens };
+    }
+    const text = response.content?.find((b) => b.type === 'text')?.text;
+    if (response.stop_reason !== 'end_turn' || !text) {
+      return { ok: false, reason: 'failed', inputTokens, outputTokens };
+    }
+    try {
+      return { ok: true, json: JSON.parse(text), model: response.model, inputTokens, outputTokens };
+    } catch {
+      return { ok: false, reason: 'failed', inputTokens, outputTokens };
     }
   };
 }

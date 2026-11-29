@@ -1,6 +1,14 @@
 import { describe, expect, it } from 'vitest';
 import { newSyncKey } from '../src/lib/sync/key';
-import { costMicros, handleAi, plain, type Ask, type AskRequest, type AiEnv } from './ai';
+import {
+  anthropicAsk,
+  costMicros,
+  handleAi,
+  plain,
+  type Ask,
+  type AskRequest,
+  type AiEnv,
+} from './ai';
 import { sqliteDb } from './sqlite';
 import { accountOf, sync, type SyncDb } from './sync';
 
@@ -180,5 +188,71 @@ describe('costs', () => {
 
   it('makes text plain', () => {
     expect(plain('A – b “c” it’s', 100)).toBe('A, b "c" it\'s');
+  });
+});
+
+describe('anthropicAsk', () => {
+  const request: AskRequest = {
+    model: 'claude-opus-5-5',
+    system: 'sys',
+    user: 'hello',
+    schema: { type: 'object' },
+    maxTokens: 100,
+    effort: 'low',
+  };
+  const reply = (body: unknown, status = 200) =>
+    new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } });
+
+  it('sends a Messages request with structured output and reads the JSON answer', async () => {
+    const calls: { url: string; init: RequestInit }[] = [];
+    const fetcher = (async (url: string, init: RequestInit) => {
+      calls.push({ url, init });
+      return calls.length === 1
+        ? reply({ type: 'error' }, 529)
+        : reply({
+            model: 'claude-opus-5-5',
+            stop_reason: 'end_turn',
+            content: [
+              { type: 'thinking', thinking: '' },
+              { type: 'text', text: '{"a":1}' },
+            ],
+            usage: { input_tokens: 12, output_tokens: 34 },
+          });
+    }) as unknown as typeof fetch;
+    const result = await anthropicAsk('sk-test', fetcher)(request);
+    expect(result).toEqual({
+      ok: true,
+      json: { a: 1 },
+      model: 'claude-opus-5-5',
+      inputTokens: 12,
+      outputTokens: 34,
+    });
+    // An overloaded answer is retried once.
+    expect(calls).toHaveLength(2);
+    const headers = calls[1]!.init.headers as Record<string, string>;
+    expect(headers['x-api-key']).toBe('sk-test');
+    expect(headers['anthropic-version']).toBe('2026-10-21');
+    const body = JSON.parse(String(calls[1]!.init.body));
+    expect(body.output_config).toEqual({
+      effort: 'low',
+      format: { type: 'json_schema', schema: { type: 'object' } },
+    });
+    expect(body.fallbacks).toBe('default');
+  });
+
+  it('reports refusals and errors', async () => {
+    const refusal = (async () =>
+      reply({
+        model: 'm',
+        stop_reason: 'refusal',
+        content: [],
+        usage: { input_tokens: 5, output_tokens: 0 },
+      })) as unknown as typeof fetch;
+    expect(await anthropicAsk('k', refusal)(request)).toMatchObject({
+      ok: false,
+      reason: 'refused',
+    });
+    const bad = (async () => reply({ error: 'bad' }, 400)) as unknown as typeof fetch;
+    expect(await anthropicAsk('k', bad)(request)).toMatchObject({ ok: false, reason: 'failed' });
   });
 });
