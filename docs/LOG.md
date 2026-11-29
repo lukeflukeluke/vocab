@@ -4,6 +4,51 @@ Newest first. Every session adds an entry at the top.
 
 ---
 
+## 2026-11-29 · S11: AI sentence feedback
+
+**Done**
+- **Server** (`server/ai.ts`, `functions/api/ai/[action].ts`): `/api/ai/status`, `grade`
+  and `entry`.
+  - Calls the Messages API over plain HTTP with structured JSON output, with the
+    server-side refusal fallback on. The SDK was tried first, but its credential helpers
+    import Node modules, which a Pages Function cannot bundle without the `nodejs_compat`
+    flag; a failed bundle would take the whole site down.
+  - The key is the Cloudflare secret `ANTHROPIC_API_KEY`; the model is `AI_MODEL`
+    (default Claude Opus 5.5).
+  - A monthly cap in dollars (`AI_MONTHLY_CAP_USD`, default $3) and a daily call limit
+    (`AI_DAILY_LIMIT`, default 40), counted in D1 `ai_usage`. A call only runs if its
+    worst case still fits under the cap.
+- **Writing step**: "Ask AI for feedback" after "Check it".
+  - Shows meaning, grammar and natural, each with a tick and a note, plus a tip and a
+    better version.
+  - A "good" verdict ticks the self-check list; you still decide.
+  - Feedback is saved (`ai_feedback`) and its tip shows in the journal.
+- **Captured words**: sorting a word the bank lacks to Learn asks for a full entry in the
+  background, and the word page has "Fill in this word with AI" for made entries.
+  `enrichedEntry()` keeps only examples that use the word, blanks with a gap and a real
+  form, and so on, and your own sentence stays first (`entry_enriched`, first one wins).
+- **Settings**: an "AI help" card with an on/off switch and this month's spend.
+- **`docs/SETUP-AI.md`**: the owner's steps.
+- **e2e**: `e2e/steps.ts` now holds the shared answering helpers.
+
+**Decisions**
+- The default model is Opus 5.5, the best; the owner can pick a cheaper one with
+  `AI_MODEL`.
+  - Rough cost: 1-2 cents per feedback and about 5 cents per entry, so 5 sentences a day
+    comes near the $3 cap.
+  - Settings shows the real spend, so the owner can adjust.
+- Grade and entry need a sync key whose account has synced, so a made-up key cannot spend
+  the budget. The worst a stranger with a real key could do is use up the month's cap.
+- Limits are shared by everyone, because the key is the owner's.
+
+**Owner to-dos**
+- Follow `docs/SETUP-AI.md`: make an API key, add it to Cloudflare as a secret, redeploy,
+  then switch on AI help in Settings.
+
+**What's next**: S12, the reading companion.
+
+---
+
 ## 2026-11-29 · C3: Content batch 3
 
 **Done**

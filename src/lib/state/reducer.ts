@@ -1,7 +1,7 @@
 import { sortEvents } from '../events/order';
 import type { ReviewDone, VocabEvent } from '../events/types';
 import { DAY_MS, dueTime, remember } from '../scheduler/memory';
-import { emptyState, type ReviewRecord, type State, type UserWord } from './state';
+import { emptyState, feedbackKey, type ReviewRecord, type State, type UserWord } from './state';
 
 /**
  * Applies one event to a state, changing `state` and `state.words` in place. Nested
@@ -96,6 +96,21 @@ function applyInPlace(state: State, event: VocabEvent): void {
     case 'use_today_set': {
       if (!state.useToday[event.day]) {
         state.useToday = { ...state.useToday, [event.day]: event.entryIds };
+      }
+      return;
+    }
+    case 'ai_feedback': {
+      state.feedback = {
+        ...state.feedback,
+        [feedbackKey(event.entryId, event.text)]: event.feedback,
+      };
+      return;
+    }
+    case 'entry_enriched': {
+      // Only an entry you made, and only once (two devices may both ask).
+      const base = state.entries[event.entry.id];
+      if (base && !base.byAi) {
+        state.entries = { ...state.entries, [base.id]: { ...event.entry, byAi: true } };
       }
       return;
     }

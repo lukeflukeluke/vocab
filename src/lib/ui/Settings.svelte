@@ -5,6 +5,7 @@
   import { vocab } from '../state/store.svelte';
   import { syncer } from '../sync/sync.svelte';
   import MinutesPicker from './MinutesPicker.svelte';
+  import AiCard from './AiCard.svelte';
   import AppearanceCard from './AppearanceCard.svelte';
   import CaptureCard from './CaptureCard.svelte';
   import ReminderCard from './ReminderCard.svelte';
@@ -219,6 +220,8 @@
 <SyncCard />
 <ReminderCard />
 <CaptureCard />
+
+<AiCard />
 
 <section class="card">
   <h2>Backup</h2>

@@ -334,6 +334,8 @@
                 accepted,
               });
             }}
+            onfeedback={(text, feedback) =>
+              record({ type: 'ai_feedback', entryId: entry.id, text, feedback })}
             oncontinue={() => next(step.key)}
           />
         {:else if step.kind === 'leech'}

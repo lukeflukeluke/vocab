@@ -287,7 +287,7 @@ Claude builds:
 
 You: tell Claude your subjects, or set them in the app.
 
-### [ ] S11: AI sentence feedback
+### [x] S11: AI sentence feedback
 Claude builds:
 - A grading endpoint on the Worker that gives structured feedback (meaning, grammar,
   natural phrasing, a tip and an improved version).

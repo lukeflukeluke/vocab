@@ -1,3 +1,4 @@
+import type { Feedback } from '../ai/types';
 import type { Entry } from '../content/types';
 import type {
   CaptureSorted,
@@ -28,6 +29,8 @@ export interface State {
   useToday: Record<number, string[]>;
   /** Check-in answers, keyed "day:entryId": true if you used the word. */
   useLog: Record<string, boolean>;
+  /** AI feedback on your sentences, keyed by feedbackKey(entryId, text). */
+  feedback: Record<string, Feedback>;
   /** Number of events replayed. */
   eventCount: number;
   /** Time of the latest event replayed, or 0 for an empty log. */
@@ -109,7 +112,13 @@ export function emptyState(): State {
     entries: {},
     useToday: {},
     useLog: {},
+    feedback: {},
     eventCount: 0,
     latestEventTime: 0,
   };
+}
+
+/** The key for a sentence's AI feedback in `State.feedback`. */
+export function feedbackKey(entryId: string, text: string): string {
+  return `${entryId}\n${text.trim()}`;
 }

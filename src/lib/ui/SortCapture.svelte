@@ -1,5 +1,6 @@
 <script lang="ts">
   import { entryFromSense, formIn, lemmaCandidates, wordsOf } from '../content/capture';
+  import { aiOn, enrich } from '../ai/ai';
   import { lookUp, type Found, type Meaning } from '../content/dictionary';
   import type { EntryPos } from '../content/types';
   import { getBank } from '../content/wordBank';
@@ -107,8 +108,15 @@
     saving = true;
     error = null;
     try {
-      const events = sortCapture(vocab.state, bank, capture, decision, chosen());
+      const pick = chosen();
+      const events = sortCapture(vocab.state, bank, capture, decision, pick);
       for (const body of events) await vocab.record(body);
+      // A word the bank does not have: with AI help on, have it write the full entry in the
+      // background (it replaces the short one when it arrives).
+      const made = events.find((e) => e.type === 'entry_created');
+      if (decision === 'learn' && made?.type === 'entry_created' && aiOn(vocab.state)) {
+        void enrich(made.entry, capture.context);
+      }
       void syncer.syncNow();
       onclose();
     } catch (err) {

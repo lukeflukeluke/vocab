@@ -1,6 +1,9 @@
 <script lang="ts">
   import type { BankEntry } from '../../content/bank';
+  import { aiOn, askFeedback } from '../../ai/ai';
+  import type { Feedback } from '../../ai/types';
   import { modelSentences, SELF_CHECKS, wordUsed } from '../../session/writing';
+  import { vocab } from '../../state/store.svelte';
 
   // A writing task (PLAN 5, Usage): U1 writes your own sentence from a prompt, U3 makes a
   // casual sentence academic. Then the free check (PLAN 12): tick the self-check list
@@ -12,10 +15,12 @@
     prompt: string;
     /** Called for each verdict: your sentence and whether you accepted it. */
     onsave: (text: string, accepted: boolean) => void;
+    /** Called with AI feedback on your sentence, when you asked for it. */
+    onfeedback?: (text: string, feedback: Feedback) => void;
     oncontinue: () => void;
   }
 
-  let { entry, exercise, prompt, onsave, oncontinue }: Props = $props();
+  let { entry, exercise, prompt, onsave, onfeedback, oncontinue }: Props = $props();
 
   let text = $state('');
   let phase = $state<'writing' | 'checking' | 'done'>('writing');
@@ -27,12 +32,49 @@
   const used = $derived(wordUsed(text, entry));
   const models = $derived(modelSentences(entry, exercise));
   const allTicked = $derived(ticks.every(Boolean));
+  const ai = $derived(aiOn(vocab.state));
+
+  let feedback = $state<Feedback | null>(null);
+  let asking = $state(false);
+  let aiError = $state<string | null>(null);
 
   function check() {
     if (words < 4 || !used) return;
     ticks = SELF_CHECKS.map(() => false);
+    feedback = null;
+    aiError = null;
     phase = 'checking';
   }
+
+  async function ask() {
+    asking = true;
+    aiError = null;
+    const sentence = text.trim();
+    const answer = await askFeedback({
+      headword: entry.headword,
+      pos: entry.pos,
+      definition: entry.definition,
+      exercise,
+      prompt,
+      ...(exercise === 'U3' && { casual: prompt }),
+      text: sentence,
+    });
+    asking = false;
+    if (!answer.ok) {
+      aiError = answer.message;
+      return;
+    }
+    feedback = answer.result;
+    onfeedback?.(sentence, answer.result);
+    // The AI's three points are the same as the self-check list.
+    if (answer.result.verdict === 'good') ticks = SELF_CHECKS.map(() => true);
+  }
+
+  const POINTS = [
+    ['meaning', 'Meaning'],
+    ['grammar', 'Grammar'],
+    ['natural', 'Sounds natural'],
+  ] as const;
 
   function verdict(ok: boolean) {
     onsave(text.trim(), ok);
@@ -101,6 +143,33 @@
         </label>
       {/each}
     </fieldset>
+    {#if ai}
+      {#if feedback}
+        <section class="ai" data-testid="ai-feedback" data-verdict={feedback.verdict}>
+          <p class="eyebrow">AI feedback</p>
+          <ul class="points">
+            {#each POINTS as [key, label] (key)}
+              <li class:ok={feedback[key].ok}>
+                <span class="mark" aria-hidden="true">{feedback[key].ok ? '✓' : '✗'}</span>
+                <span><strong>{label}.</strong> {feedback[key].note}</span>
+              </li>
+            {/each}
+          </ul>
+          {#if feedback.tip}<p class="tip"><strong>Tip:</strong> {feedback.tip}</p>{/if}
+          {#if feedback.improved && feedback.improved !== text.trim()}
+            <div class="improved">
+              <p class="eyebrow">Better</p>
+              <p class="better">{feedback.improved}</p>
+            </div>
+          {/if}
+        </section>
+      {:else}
+        <button class="btn wide" data-testid="ask-ai" disabled={asking} onclick={ask}>
+          {asking ? 'Asking...' : 'Ask AI for feedback'}
+        </button>
+        {#if aiError}<p class="bad small" role="status">{aiError}</p>{/if}
+      {/if}
+    {/if}
     <section class="models" aria-label="Model sentences">
       <p class="eyebrow">Compare with</p>
       <ul>
@@ -248,6 +317,56 @@
     margin: 0;
     padding-left: 1.1em;
     font-family: var(--serif);
+  }
+
+  .ai {
+    display: grid;
+    gap: 8px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    animation: rise 0.3s ease-out;
+  }
+
+  .points {
+    display: grid;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .points li {
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+  }
+
+  .mark {
+    flex: none;
+    width: 1.1em;
+    color: var(--bad);
+    font-weight: 700;
+  }
+
+  .points li.ok .mark {
+    color: var(--good);
+  }
+
+  .tip {
+    font-size: 0.95rem;
+  }
+
+  .improved {
+    display: grid;
+    gap: 2px;
+  }
+
+  .better {
+    font-family: var(--serif);
+    font-size: 1.05rem;
   }
 
   .result {
