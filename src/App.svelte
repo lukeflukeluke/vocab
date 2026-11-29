@@ -13,6 +13,8 @@
   import { syncer } from './lib/sync/sync.svelte';
   import CaptureLanding from './lib/ui/CaptureLanding.svelte';
   import Inbox from './lib/ui/Inbox.svelte';
+  import Reader from './lib/ui/Reader.svelte';
+  import ReadingList from './lib/ui/ReadingList.svelte';
   import Journal from './lib/ui/Journal.svelte';
   import Onboarding from './lib/ui/Onboarding.svelte';
   import PlacementFlow from './lib/ui/PlacementFlow.svelte';
@@ -31,7 +33,9 @@
     | { name: 'session'; session: Session }
     | { name: 'summary'; summary: SessionSummary }
     | { name: 'placement' }
-    | { name: 'journal' };
+    | { name: 'journal' }
+    | { name: 'reading' }
+    | { name: 'reader'; id: string };
 
   let view = $state<View>({ name: 'tabs' });
   let tab = $state<Tab>('today');
@@ -167,6 +171,12 @@
 {:else if view.name === 'journal'}
   <TopBar />
   <Journal onclose={() => home('progress')} />
+{:else if view.name === 'reading'}
+  <TopBar />
+  <ReadingList onopen={(id) => (view = { name: 'reader', id })} onclose={() => home('inbox')} />
+{:else if view.name === 'reader'}
+  <TopBar />
+  <Reader id={view.id} onclose={() => (view = { name: 'reading' })} />
 {:else if view.name === 'placement'}
   <PlacementFlow continueLabel="Done" oncontinue={() => home('progress')} oncancel={() => home()} />
 {:else if view.name === 'summary'}
@@ -198,7 +208,7 @@
         </section>
       {/if}
     {:else if tab === 'inbox'}
-      <Inbox onsetup={() => home('settings')} />
+      <Inbox onsetup={() => home('settings')} onread={() => (view = { name: 'reading' })} />
     {:else if tab === 'progress'}
       <Progress
         onplacement={() => (view = { name: 'placement' })}

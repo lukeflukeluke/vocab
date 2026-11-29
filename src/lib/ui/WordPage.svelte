@@ -31,6 +31,7 @@
   const ipa = $derived(entry.ipa?.uk ?? entry.ipa?.us);
 
   // A word you made an entry for (captured, not in the bank) can be filled in by AI.
+  const seenCount = $derived(vocab.state.seen[entry.id] ?? 0);
   const made = $derived(vocab.state.entries[entry.id]);
   const canFill = $derived(Boolean(made && !made.byAi && aiOn(vocab.state)));
   let filling = $state(false);
@@ -97,6 +98,12 @@
       </button>
       {#if fillError}<p class="fill-error" role="status">{fillError}</p>{/if}
     </div>
+  {/if}
+
+  {#if seenCount}
+    <p class="seen" data-testid="seen-count">
+      Seen in the wild {seenCount === 1 ? 'once' : `${seenCount} times`}
+    </p>
   {/if}
 
   {#if mnemonic}
@@ -226,6 +233,13 @@
     background: var(--bg);
     border: 1px solid var(--border);
     font-size: 0.8rem;
+  }
+
+  .seen {
+    margin: 0;
+    color: var(--accent-text);
+    font-size: 0.9rem;
+    font-weight: 600;
   }
 
   .fill {

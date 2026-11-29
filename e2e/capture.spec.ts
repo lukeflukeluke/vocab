@@ -27,7 +27,7 @@ test('a word from the bank, with your sentence, comes first in the next session'
   await page.locator('[data-testid="meaning"][data-entry-id="laconic#adj"]').check();
   await page.getByTestId('sort-learn').click();
   await expect(page.getByTestId('inbox-empty')).toBeVisible();
-  await expect(page.getByText('Learning')).toBeVisible();
+  await expect(page.getByText('Learning', { exact: true })).toBeVisible();
 
   // It is introduced first, guessed from your own sentence.
   await page.getByTestId('tab-today').click();
@@ -71,7 +71,7 @@ test('a word in no dictionary can be learned with a meaning you write', async ({
   await expect(page.getByTestId('sort-learn')).toBeDisabled();
   await page.getByTestId('own-meaning').fill('a confused jumble');
   await page.getByTestId('sort-learn').click();
-  await expect(page.getByText('Learning')).toBeVisible();
+  await expect(page.getByText('Learning', { exact: true })).toBeVisible();
   await page.getByTestId('tab-today').click();
   await page.getByTestId('start').click();
   await expect(page.getByTestId('step')).toContainText('The menu was a gallimaufry of styles.');

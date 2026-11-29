@@ -175,7 +175,7 @@ export interface UseLogged {
 }
 
 /** Where a captured word came from (PLAN 13.5). */
-export type CaptureSource = 'app' | 'shortcut' | 'bookmarklet';
+export type CaptureSource = 'app' | 'shortcut' | 'bookmarklet' | 'reader';
 
 /**
  * A word met in the wild, waiting in the Inbox to be sorted (PLAN 3.3). The iOS Shortcut's
@@ -213,6 +213,36 @@ export interface CaptureSorted {
 export interface EntryCreated {
   type: 'entry_created';
   entry: Entry;
+}
+
+/** The longest text kept for reading (characters); longer texts are cut (fitReading). */
+export const MAX_READING_CHARS = 12_000;
+
+/**
+ * A text to read in the reading companion (PLAN 9): pasted in the app, or sent from the
+ * iPhone "Read in Wordhoard" Shortcut (written by the server, device "server"). The
+ * event's id is the reading's id.
+ */
+export interface ReadingAdded {
+  type: 'reading_added';
+  text: string;
+  source: 'app' | 'shortcut';
+  title?: string;
+  url?: string;
+}
+
+/** A reading put away (it leaves the list; the text stays in the log). */
+export interface ReadingArchived {
+  type: 'reading_archived';
+  readingId: string;
+}
+
+/** You met a word you are learning in real reading ("seen in the wild", PLAN 9). */
+export interface SeenInWild {
+  type: 'seen_in_wild';
+  entryId: string;
+  readingId?: string;
+  sentence?: string;
 }
 
 /** AI feedback on a sentence you wrote (PLAN 12), kept to show in the journal. */
@@ -253,7 +283,10 @@ export type EventBody =
   | UseTodaySet
   | UseLogged
   | AiFeedbackGiven
-  | EntryEnriched;
+  | EntryEnriched
+  | ReadingAdded
+  | ReadingArchived
+  | SeenInWild;
 
 export type VocabEvent = EventMeta & EventBody;
 

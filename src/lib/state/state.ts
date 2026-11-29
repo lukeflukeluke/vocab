@@ -31,6 +31,10 @@ export interface State {
   useLog: Record<string, boolean>;
   /** AI feedback on your sentences, keyed by feedbackKey(entryId, text). */
   feedback: Record<string, Feedback>;
+  /** Texts for the reading companion, by id. */
+  readings: Record<string, Reading>;
+  /** Times each word was seen in the wild (PLAN 9), by entry id. */
+  seen: Record<string, number>;
   /** Number of events replayed. */
   eventCount: number;
   /** Time of the latest event replayed, or 0 for an empty log. */
@@ -88,6 +92,16 @@ export interface Capture {
   sorted?: { t: number; decision: CaptureSorted['decision']; entryId?: string };
 }
 
+export interface Reading {
+  id: string;
+  t: number;
+  text: string;
+  source: 'app' | 'shortcut';
+  title?: string;
+  url?: string;
+  archived?: boolean;
+}
+
 export interface SentenceRecord {
   t: number;
   exercise: string;
@@ -113,6 +127,8 @@ export function emptyState(): State {
     useToday: {},
     useLog: {},
     feedback: {},
+    readings: {},
+    seen: {},
     eventCount: 0,
     latestEventTime: 0,
   };

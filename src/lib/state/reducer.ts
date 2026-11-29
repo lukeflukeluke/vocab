@@ -114,6 +114,31 @@ function applyInPlace(state: State, event: VocabEvent): void {
       }
       return;
     }
+    case 'reading_added': {
+      state.readings = {
+        ...state.readings,
+        [event.id]: {
+          id: event.id,
+          t: event.t,
+          text: event.text,
+          source: event.source,
+          ...(event.title !== undefined && { title: event.title }),
+          ...(event.url !== undefined && { url: event.url }),
+        },
+      };
+      return;
+    }
+    case 'reading_archived': {
+      const reading = state.readings[event.readingId];
+      if (reading) {
+        state.readings = { ...state.readings, [reading.id]: { ...reading, archived: true } };
+      }
+      return;
+    }
+    case 'seen_in_wild': {
+      state.seen = { ...state.seen, [event.entryId]: (state.seen[event.entryId] ?? 0) + 1 };
+      return;
+    }
     case 'use_logged': {
       state.useLog = { ...state.useLog, [`${event.day}:${event.entryId}`]: event.used };
       return;

@@ -195,6 +195,19 @@ The owner wants usage spent where it matters:
   when needed, cached by the service worker). `lookUp()` in `content/dictionary.ts`
   guesses dictionary forms (`lemmaCandidates`: "posited" to "posit").
 
+## Reading companion (`src/lib/reading/`, `ui/ReadingList.svelte`, `ui/Reader.svelte`)
+
+- PLAN 9. Inbox, "Read with Wordhoard": paste a text, or the iPhone "Read in Wordhoard"
+  Shortcut posts it to `/api/read` (`handleRead` in `server/capture.ts`, the second event
+  the server writes). Both are `reading_added` events (the event id is the reading id),
+  cut by `fitReading()` to fit one sync event; `reading_archived` hides one.
+- `markText()` splits the text into tokens and marks each word through `formIndex()`
+  (every form of every `yourBank` entry, plus `lemmaCandidates`): `learning` (a sense you
+  have active) or `new` (a bank word you do not have, not in a band your placement says
+  you know). Tapping a learning word records `seen_in_wild` (`state.seen`, shown on the
+  word page); tapping any other word captures it to the Inbox with its sentence
+  (`sentenceAt`, source `reader`).
+
 ## Reminders and backups (`server/reminders.ts`, `src/lib/reminders/`)
 
 - Web Push, no packages: `server/webpush.ts` (RFC 8291 encryption, checked against the

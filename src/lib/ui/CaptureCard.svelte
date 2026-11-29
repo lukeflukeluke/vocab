@@ -8,6 +8,7 @@
 
   const origin = location.origin;
   const captureUrl = `${origin}/api/capture`;
+  const readUrl = `${origin}/api/read`;
   const code = bookmarklet(origin);
   let copied = $state<string | null>(null);
   let dragHint = $state(false);
@@ -82,6 +83,24 @@
         To use it: select a word (or a whole sentence) in Safari or any app, tap
         <strong>Share</strong>, then <strong>Add to Wordhoard</strong>. You can also run it from the
         Shortcuts app and type a word.
+      </p>
+    </details>
+    <details>
+      <summary>A second Shortcut: "Read in Wordhoard"</summary>
+      <p class="small">
+        Sends a whole article to your reading list (Inbox, Read with Wordhoard), where your words
+        are marked. Duplicate "Add to Wordhoard" (press and hold it, <strong>Duplicate</strong>),
+        rename it <strong>Read in Wordhoard</strong>, and change the address to:
+      </p>
+      <span class="copy">
+        <code data-testid="read-url">{readUrl}</code>
+        <button class="btn small-btn" onclick={() => copy('read', readUrl)}>
+          {copied === 'read' ? 'Copied' : 'Copy'}
+        </button>
+      </span>
+      <p class="small">
+        In Safari, open an article, tap <strong>Share</strong>, then
+        <strong>Read in Wordhoard</strong>. Reader view first gives cleaner text.
       </p>
     </details>
   {/if}

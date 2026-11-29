@@ -4,6 +4,41 @@ Newest first. Every session adds an entry at the top.
 
 ---
 
+## 2026-11-29 · S12: Reading companion
+
+**Done**
+- **Inbox, "Read with Wordhoard"**: paste an article (with an optional title) or open one
+  from the reading list.
+- **The reader** shows the text in the reading font.
+  - Words you are learning are highlighted in gold. New bank words at your level get a
+    dotted underline.
+  - A count at the top gives how many of each.
+  - Word forms count ("posited" finds posit, "corroborates" finds corroborate).
+- **Tapping a word** opens a sheet with its definition.
+  - A word you are learning: "I spotted it here" logs it as seen in the wild
+    (`seen_in_wild`), and the word page shows the count.
+  - Any other word, bank or not: "Add to my Inbox" captures it with its sentence (source
+    "From your reading").
+- **iPhone**: a second Shortcut, "Read in Wordhoard", posts the article text to
+  `/api/read`. The server writes a `reading_added` event, as captures do. Settings and
+  `docs/SETUP-CAPTURE.md` explain the setup, and sharing only a link gets a helpful reply.
+- "Done with this" archives a reading.
+
+**Decisions**
+- A reading is an event, so it syncs and is backed up. Texts are cut to about 12,000
+  characters (`fitReading`) so one event stays under the sync server's limit, even with
+  quotes and line breaks.
+- New words exclude bands the latest placement says you know (95% or more), so common
+  words are not flagged.
+- Phrases (multi-word headwords) are not matched in the reader yet.
+
+**Owner to-dos**
+- Optional: make the "Read in Wordhoard" Shortcut (Settings, Capture words).
+
+**What's next**: S13, roots.
+
+---
+
 ## 2026-11-29 · S11: AI sentence feedback
 
 **Done**

@@ -12,9 +12,13 @@
   interface Props {
     /** Opens Settings, where the Shortcut and bookmarklet are set up. */
     onsetup: () => void;
+    /** Opens the reading companion. */
+    onread: () => void;
   }
 
-  let { onsetup }: Props = $props();
+  let { onsetup, onread }: Props = $props();
+
+  const toRead = $derived(Object.values(vocab.state.readings).filter((r) => !r.archived).length);
 
   let word = $state('');
   let context = $state('');
@@ -55,7 +59,12 @@
   }
 
   const DECIDED = { learn: 'Learning', known: 'Known', ignore: 'Ignored' } as const;
-  const SOURCE = { app: 'Added here', shortcut: 'From iPhone', bookmarklet: 'From PC' } as const;
+  const SOURCE = {
+    app: 'Added here',
+    shortcut: 'From iPhone',
+    bookmarklet: 'From PC',
+    reader: 'From your reading',
+  } as const;
 </script>
 
 {#if open && !open.sorted}
@@ -118,6 +127,16 @@
       </p>
       <button class="btn quiet setup" onclick={onsetup}>Set up capture on iPhone and PC</button>
     {/if}
+  </section>
+
+  <section class="card read" aria-labelledby="read-heading">
+    <h2 id="read-heading">Read with Wordhoard</h2>
+    <p class="muted">
+      Paste an article and see the words you are learning, and new ones worth adding, as you read.
+    </p>
+    <button class="btn" data-testid="open-reading" onclick={onread}>
+      {toRead ? `Your reading (${toRead})` : 'Read something'}
+    </button>
   </section>
 
   {#if recent.length}
@@ -254,5 +273,11 @@
   .setup {
     justify-self: start;
     padding-left: 0;
+  }
+
+  .read {
+    display: grid;
+    gap: 8px;
+    justify-items: start;
   }
 </style>
