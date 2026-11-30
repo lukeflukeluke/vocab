@@ -1316,18 +1316,18 @@
         "answer": "meritocracy"
       },
       {
-        "text": "Rather than inherit the crown, a ___ is a state in which leaders are chosen for their ability, not their birth.",
+        "text": "In a ___, leaders are chosen for their ability and achievements rather than inheriting power through their birth or wealth.",
         "answer": "meritocracy"
       }
     ],
     "misuse": [
       {
-        "text": "The meritocracy at the party was delicious, and everyone agreed the cake was excellent.",
-        "why": "Meritocracy is a social system based on ability; it does not describe food or a party."
+        "text": "The firm calls itself a meritocracy because the founder's children run every department.",
+        "why": "Jobs passed down in a family are inherited privilege, the opposite of a meritocracy, where posts go by ability."
       },
       {
-        "text": "The meritocracy of the village meant that the oldest family always ran the council.",
-        "why": "This describes inherited privilege, the opposite of a meritocracy, in which power goes by ability."
+        "text": "Her meritocracy at chess won her a place in the national team.",
+        "why": "Meritocracy is a system that rewards ability, not a person's skill; \"merit\" or \"talent\" fits here."
       }
     ],
     "partners": [
@@ -2590,12 +2590,12 @@
     ],
     "misuse": [
       {
-        "text": "She showed her patronage by criticising the artist's work in front of the whole gallery.",
-        "why": "Patronage is support, usually money or backing; criticising someone's work in public is the opposite."
+        "text": "The young artist offered the wealthy banker her patronage, hoping he would buy a painting.",
+        "why": "Patronage is support given by a backer to an artist or cause; here the roles are reversed, since the banker would be the patron."
       },
       {
-        "text": "He used his patronage to win the spelling bee.",
-        "why": "Patronage is financial or other support given to a cause or person, not a skill that wins a contest."
+        "text": "His patronage tone annoyed the new staff, who felt talked down to.",
+        "why": "This is the sense of \"patronising\" (talking down to people); patronage is support given by a backer."
       }
     ],
     "partners": [
@@ -3293,12 +3293,12 @@
     ],
     "misuse": [
       {
-        "text": "The languid runner sprinted to the finish line in record time.",
-        "why": "Languid means slow and lacking energy; a record-breaking sprint is energetic."
+        "text": "The languid sprinter burst from the blocks and won the race by a clear metre.",
+        "why": "Languid means slow and lacking energy; a sprinter who bursts out and wins is energetic."
       },
       {
-        "text": "The languid alarm rang loudly and woke the entire street.",
-        "why": "Languid describes slow, relaxed movement or manner; a loud alarm is the opposite."
+        "text": "She languid on the sofa all afternoon, too tired to read.",
+        "why": "Languid is an adjective; the verb for lying about without energy is \"languish\" or \"lounge\"."
       }
     ],
     "partners": [
