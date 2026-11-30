@@ -449,6 +449,127 @@
     ]
   },
   {
+    "id": "expedite#v",
+    "headword": "expedite",
+    "pos": "v",
+    "sense": "speed up the progress of something",
+    "forms": [
+      "expedites",
+      "expedited",
+      "expediting"
+    ],
+    "definition": "To make a process or action happen more quickly than usual.",
+    "register": "formal",
+    "nuance": "Expedite means speeding up a process, such as a decision, a delivery or an application, usually by removing delays. It is more formal than speed up and is common in business, government and legal writing. Learners sometimes confuse it with expedient, which means useful or convenient for a purpose; expedite is about speed.",
+    "everyday": "speed up",
+    "examples": [
+      {
+        "text": "The hospital asked the ministry to expedite the delivery of vaccines, because the outbreak was spreading fast.",
+        "form": "expedite",
+        "setting": "news"
+      },
+      {
+        "text": "Journal editors expedited publication of the urgent findings, though the peer review process was kept intact.",
+        "form": "expedited",
+        "setting": "academic"
+      },
+      {
+        "text": "Could you expedite the paperwork? I need the form before the office closes at five.",
+        "form": "expedite",
+        "setting": "conversation"
+      },
+      {
+        "text": "The council expedited applications for disabled parking permits, cutting the wait from six weeks to two.",
+        "form": "expedited",
+        "setting": "formal"
+      },
+      {
+        "text": "Expediting the crossing, the captain ordered every sail raised and the crew to row through the calm night.",
+        "form": "expediting",
+        "setting": "fiction"
+      },
+      {
+        "text": "Expedite the review of the evidence, and the court can reach its verdict before the summer recess.",
+        "form": "expedite",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "Because the flood had cut the main road, the aid agency asked the army to ___ its supply convoys through the hills.",
+        "answer": "expedite"
+      },
+      {
+        "text": "The court agreed to ___ the hearing, since the witness was leaving the country within a week.",
+        "answer": "expedite"
+      },
+      {
+        "text": "Rather than waiting for the committee, the chairman chose to ___ the decision by signing it himself that afternoon.",
+        "answer": "expedite"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The lawyer expedited the case by adding three extra weeks of delay.",
+        "why": "Expedite means to speed up, so adding delay is the opposite of what the word describes."
+      },
+      {
+        "text": "The shop will expedite its prices, raising them every hour so customers stay alert.",
+        "why": "Expedite is about speed in a process. Changing prices often is not a process being sped up."
+      }
+    ],
+    "partners": [
+      "expedite a decision",
+      "expedite delivery",
+      "expedite payment",
+      "expedite the process"
+    ],
+    "phrases": [
+      "Measures to expedite...",
+      "To expedite the process, the department..."
+    ],
+    "family": [
+      "expedition",
+      "expeditious",
+      "expeditiously"
+    ],
+    "synonyms": [
+      {
+        "word": "hasten",
+        "vs": "Hasten means to do or go sooner, often with urgency; expedite is more formal and is about removing obstacles in a process."
+      },
+      {
+        "word": "accelerate",
+        "vs": "Accelerate is usually about speed of movement or growth; expedite is about getting a task or process done sooner."
+      },
+      {
+        "word": "fast-track",
+        "vs": "Fast-track is informal and suggests moving a case to the front of a queue; expedite is the wider formal word."
+      }
+    ],
+    "antonyms": [
+      "delay",
+      "obstruct",
+      "stall"
+    ],
+    "confusables": [
+      {
+        "word": "expedient",
+        "note": "Expedient means useful or convenient for a purpose, often ignoring principle. Expedite means to speed up."
+      }
+    ],
+    "roots": [
+      {
+        "part": "expedire",
+        "meaning": "to free from hindrance, to make ready (Latin)"
+      }
+    ],
+    "siblings": [],
+    "tags": [
+      "change"
+    ]
+  },
+  {
     "id": "cosmopolitan#adj",
     "headword": "cosmopolitan",
     "pos": "adj",
@@ -801,6 +922,127 @@
     "tags": [
       "feeling",
       "argument"
+    ]
+  },
+  {
+    "id": "affluent#adj",
+    "headword": "affluent",
+    "pos": "adj",
+    "sense": "having a great deal of money or possessions",
+    "forms": [],
+    "definition": "Having a great deal of money or valuable possessions.",
+    "register": "formal",
+    "nuance": "Affluent describes people, areas and households with plenty of money and possessions. It is more neutral than rich, which can sound informal, and it is common in social and economic writing about areas and groups as well as individuals. It describes wealth in general and does not say whether the wealth was earned.",
+    "everyday": "well off",
+    "examples": [
+      {
+        "text": "The affluent suburbs on the hill have better schools, parks and transport links than the valley towns below.",
+        "form": "affluent",
+        "setting": "news"
+      },
+      {
+        "text": "Studies show that affluent households spend a smaller share of their income on food than poorer households do.",
+        "form": "affluent",
+        "setting": "academic"
+      },
+      {
+        "text": "Her parents are pretty affluent, so she has never had to worry about the rent.",
+        "form": "affluent",
+        "setting": "conversation"
+      },
+      {
+        "text": "The council offers reduced fees to residents in the less affluent wards of the city.",
+        "form": "affluent",
+        "setting": "formal"
+      },
+      {
+        "text": "The affluent banker's house had marble floors and a garden where peacocks walked between the roses.",
+        "form": "affluent",
+        "setting": "fiction"
+      },
+      {
+        "text": "Economists disagree about whether affluent societies are happier than those with less material wealth.",
+        "form": "affluent",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "Unlike the crowded estates nearby, the ___ streets of the old town had wide gardens, quiet lanes and large family houses.",
+        "answer": "affluent"
+      },
+      {
+        "text": "Only the ___ families could afford private tutors, holidays abroad and a second car.",
+        "answer": "affluent"
+      },
+      {
+        "text": "The charity wanted to help the poor, not the ___ donors who already gave to every good cause in town.",
+        "answer": "affluent"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The affluent soup was thin and cold, so the guests left most of it in their bowls.",
+        "why": "Affluent describes people or places with plenty of money, not food."
+      },
+      {
+        "text": "Her affluent apology was so sincere that everyone forgave her at once.",
+        "why": "Affluent means wealthy, so it cannot describe an apology."
+      }
+    ],
+    "partners": [
+      "affluent families",
+      "affluent suburbs",
+      "affluent areas",
+      "affluent society"
+    ],
+    "phrases": [
+      "In affluent societies, ...",
+      "The gap between affluent and..."
+    ],
+    "family": [
+      "affluence",
+      "affluently"
+    ],
+    "synonyms": [
+      {
+        "word": "wealthy",
+        "vs": "Wealthy is the everyday word and can describe a person or nation; affluent stresses a comfortable life with plenty of goods."
+      },
+      {
+        "word": "prosperous",
+        "vs": "Prosperous describes success and growth over time; affluent describes having a lot of money and possessions now."
+      },
+      {
+        "word": "moneyed",
+        "vs": "Moneyed is informal and can sound old-fashioned; affluent is more formal and common in social writing."
+      }
+    ],
+    "antonyms": [
+      "poor",
+      "impoverished",
+      "destitute"
+    ],
+    "confusables": [
+      {
+        "word": "effluent",
+        "note": "Effluent is liquid waste from a factory or sewage works. Affluent means wealthy. The two sound alike."
+      }
+    ],
+    "roots": [
+      {
+        "part": "fluere",
+        "meaning": "to flow (Latin)"
+      }
+    ],
+    "siblings": [
+      "fluent",
+      "fluid",
+      "influence"
+    ],
+    "origin": "From Latin affluere, 'to flow towards', so 'flowing in abundance'.",
+    "tags": [
+      "degree"
     ]
   },
   {
@@ -1731,6 +1973,111 @@
     "origin": "From Latin contritio, 'a crushing or grinding', from conterere, to crush.",
     "tags": [
       "feeling"
+    ]
+  },
+  {
+    "id": "extrinsic#adj",
+    "headword": "extrinsic",
+    "pos": "adj",
+    "sense": "coming from outside, not part of a thing's nature",
+    "forms": [],
+    "definition": "Not essential to a thing, and coming from outside it rather than from within.",
+    "register": "formal",
+    "nuance": "Extrinsic describes factors, motives or rewards that come from outside a thing or person, such as pay for work or evidence external to a text. It is usually contrasted with intrinsic, which describes what belongs to the thing itself. Academic writing uses it in psychology, philosophy and law, so keep the contrast in mind.",
+    "everyday": "from outside",
+    "examples": [
+      {
+        "text": "Students who study only for grades often respond to extrinsic rewards, but their interest in the subject fades quickly.",
+        "form": "extrinsic",
+        "setting": "academic"
+      },
+      {
+        "text": "The court accepted the extrinsic evidence of the letters, although the judge doubted their authenticity.",
+        "form": "extrinsic",
+        "setting": "formal"
+      },
+      {
+        "text": "My motivation is extrinsic: I need the money, not the work itself.",
+        "form": "extrinsic",
+        "setting": "conversation"
+      },
+      {
+        "text": "Analysts said the rise in prices was driven by extrinsic shocks, such as a drought overseas, rather than by local demand.",
+        "form": "extrinsic",
+        "setting": "news"
+      },
+      {
+        "text": "The guidance warns reviewers to set aside extrinsic factors, such as the author's reputation, when judging the work.",
+        "form": "extrinsic",
+        "setting": "formal"
+      },
+      {
+        "text": "The gold on the icon was extrinsic, a decoration added by a donor long after the painting was finished.",
+        "form": "extrinsic",
+        "setting": "fiction"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "Money, prizes and praise are ___ rewards: they come from outside the task rather than from enjoying the work itself.",
+        "answer": "extrinsic"
+      },
+      {
+        "text": "The philosopher separated the ___ value of a tool, which depends on how it is used, from its inner worth.",
+        "answer": "extrinsic"
+      },
+      {
+        "text": "Rather than judging the music itself, the critic was distracted by ___ factors, such as the hall's fame and the audience's dress.",
+        "answer": "extrinsic"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The extrinsic rewards of the job were its interesting problems and the chance to work with good friends.",
+        "why": "Rewards that come from the work itself are intrinsic. Extrinsic rewards come from outside, such as pay."
+      },
+      {
+        "text": "The extrinsic mountains stood at the edge of the town, far from any road.",
+        "why": "Extrinsic describes where a factor comes from, not a physical location."
+      }
+    ],
+    "partners": [
+      "extrinsic motivation",
+      "extrinsic rewards",
+      "extrinsic factors",
+      "extrinsic evidence"
+    ],
+    "phrases": [
+      "Extrinsic motivation, such as...",
+      "Unlike intrinsic..., extrinsic..."
+    ],
+    "family": [
+      "extrinsically"
+    ],
+    "synonyms": [
+      {
+        "word": "external",
+        "vs": "External is the general word for outside; extrinsic adds the sense of something not part of a thing's nature or value."
+      },
+      {
+        "word": "extraneous",
+        "vs": "Extraneous suggests irrelevant or unnecessary material; extrinsic describes something from outside the thing, which may still matter."
+      }
+    ],
+    "antonyms": [
+      "intrinsic",
+      "inherent"
+    ],
+    "confusables": [],
+    "roots": [
+      {
+        "part": "extrinsecus",
+        "meaning": "from outside (Latin)"
+      }
+    ],
+    "siblings": [],
+    "tags": [
+      "reasoning"
     ]
   },
   {
@@ -2909,6 +3256,129 @@
     "origin": "From Latin suffragium, meaning a vote or support.",
     "tags": [
       "society"
+    ]
+  },
+  {
+    "id": "disdain#n",
+    "headword": "disdain",
+    "pos": "n",
+    "sense": "a feeling that someone or something is beneath respect",
+    "forms": [],
+    "definition": "A feeling that someone or something is unworthy of respect or attention, shown through scorn.",
+    "register": "formal",
+    "nuance": "Disdain is a cold, proud contempt: a feeling that someone is beneath respect, usually shown in a look, a tone or a refusal to engage. It is stronger than dislike and more controlled than anger. Academic and literary writing uses it to describe attitudes between classes, groups or thinkers, so use it only when the contempt is clear.",
+    "everyday": "looking down on",
+    "examples": [
+      {
+        "text": "The critic's disdain for the new musical was obvious from the way he sighed and turned away from the stage.",
+        "form": "disdain",
+        "setting": "news"
+      },
+      {
+        "text": "Early reformers wrote with disdain about uneducated farmers, whose customs they dismissed as superstition.",
+        "form": "disdain",
+        "setting": "academic"
+      },
+      {
+        "text": "She looked at my shoes with such disdain that I wanted to hide them under the table.",
+        "form": "disdain",
+        "setting": "conversation"
+      },
+      {
+        "text": "The committee's report expressed disdain for the proposal, which it said had been drafted without any consultation.",
+        "form": "disdain",
+        "setting": "formal"
+      },
+      {
+        "text": "Lady Ashford received the young poet with a faint disdain, as if his coat were the least of his offences.",
+        "form": "disdain",
+        "setting": "fiction"
+      },
+      {
+        "text": "Scholars who write about popular history with disdain often miss the reasons ordinary people valued it.",
+        "form": "disdain",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The old lord greeted the tenants with cold ___, speaking to them as though they were beneath notice.",
+        "answer": "disdain"
+      },
+      {
+        "text": "Instead of answering the criticism, the director showed only ___ and turned to speak to someone else.",
+        "answer": "disdain"
+      },
+      {
+        "text": "The rival scientists treated each other's work with open ___, refusing to cite a single article from the other side.",
+        "answer": "disdain"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The child's disdain for the vegetables made the whole family laugh, since she ate them with such delight.",
+        "why": "Disdain is contempt, so it cannot describe enjoying something."
+      },
+      {
+        "text": "The disdain of the river was so strong that it flooded the valley.",
+        "why": "Disdain is a feeling of contempt held by people. A river cannot feel it, and flooding is not a feeling."
+      }
+    ],
+    "partners": [
+      "open disdain",
+      "withering disdain",
+      "utter disdain",
+      "treat with disdain"
+    ],
+    "phrases": [
+      "Treated with disdain by...",
+      "The author's disdain for..."
+    ],
+    "family": [
+      "disdainful",
+      "disdainfully"
+    ],
+    "synonyms": [
+      {
+        "word": "contempt",
+        "vs": "Contempt is the general word for looking down on someone; disdain often adds a cool, proud aloofness."
+      },
+      {
+        "word": "scorn",
+        "vs": "Scorn is more openly expressed and often mocking; disdain can be silent, shown mainly in an attitude or a look."
+      },
+      {
+        "word": "condescension",
+        "vs": "Condescension is patronising kindness from a position of superiority; disdain is open rejection of someone's worth."
+      }
+    ],
+    "antonyms": [
+      "respect",
+      "admiration",
+      "esteem"
+    ],
+    "confusables": [
+      {
+        "word": "disparage",
+        "note": "To disparage is to speak of something as worthless. Disdain is the feeling behind a look or tone of contempt."
+      }
+    ],
+    "roots": [
+      {
+        "part": "dis-",
+        "meaning": "not, apart (Latin)"
+      },
+      {
+        "part": "dignus",
+        "meaning": "worthy (Latin)"
+      }
+    ],
+    "siblings": [
+      "dignity",
+      "dignify"
+    ],
+    "tags": [
+      "feeling"
     ]
   },
   {

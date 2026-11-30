@@ -53,7 +53,7 @@
         "answer": "conjecture"
       },
       {
-        "text": "Rather than offering evidence, the critic relied on ___ and rumour, which is why the editor rejected the article.",
+        "text": "The theorem is still an unproved ___: mathematicians strongly suspect it is true, but nobody has found a proof.",
         "answer": "conjecture"
       }
     ],
@@ -63,8 +63,8 @@
         "why": "A conjecture is a guess made without proof; careful, checked work is the opposite."
       },
       {
-        "text": "The minister's conjecture of the budget was published, with exact figures for every department.",
-        "why": "Conjecture is a guess; an exact published figure is data, not a conjecture."
+        "text": "The scientists presented their conjecture as established fact, because the experiment had confirmed every detail.",
+        "why": "A conjecture is an unproved guess; once experiments confirm a claim it is a finding or a result, not a conjecture."
       }
     ],
     "partners": [
@@ -163,11 +163,11 @@
     ],
     "cloze": [
       {
-        "text": "Each morning, the ___ on the news channel speak confidently about every election, whatever the polls show.",
+        "text": "Each morning, the ___ on the news channel, who are paid for opinions rather than research, speak confidently about every election.",
         "answer": "pundits"
       },
       {
-        "text": "The television ___ was quick to announce the result, although the official count had not yet been published.",
+        "text": "The television ___, who is paid to give opinions, was quick to forecast the result, although the official count had not yet been published.",
         "answer": "pundit"
       },
       {
@@ -181,8 +181,8 @@
         "why": "A pundit gives quick public opinions; patient archive research describes a scholar, not a pundit."
       },
       {
-        "text": "The archive's pundit dated the manuscript to 1420 after testing the ink and the paper.",
-        "why": "A pundit is a public commentator, not an expert who tests evidence in a laboratory."
+        "text": "She is a leading pundit in organic chemistry, and her careful experiments fill the laboratory notebooks.",
+        "why": "A pundit gives public opinions, often on the news; a scientist who does experiments is a researcher, not a pundit."
       }
     ],
     "partners": [
@@ -232,7 +232,7 @@
     "forms": [
       "diasporas"
     ],
-    "definition": "A population of people who have spread away from their original homeland, or the spreading itself.",
+    "definition": "A people who have spread out from their original homeland and now live in many other places.",
     "register": "formal",
     "nuance": "Diaspora describes a group of people who settled far from their homeland but keep a shared identity, memory or ties to it. It is used in history, politics and migration studies, and it is neutral to positive in academic writing. A common trap is using it for any group of migrants, when the word implies a lasting connection to a homeland.",
     "everyday": "scattered communities",
@@ -347,7 +347,7 @@
       "averted",
       "averting"
     ],
-    "definition": "To prevent something bad or unwanted from happening, or to turn something away.",
+    "definition": "To prevent something bad or unwanted from happening, often just in time.",
     "register": "formal",
     "nuance": "Avert is used about disasters, crises, strikes or conflicts that are stopped before they happen. It is formal and suggests that someone acted in time. The sense of turning your eyes or head away is more literal and rarely needed in academic writing.",
     "everyday": "head off",
@@ -363,7 +363,7 @@
         "setting": "academic"
       },
       {
-        "text": "If we leave now we might avert the worst of the traffic, so grab your coat.",
+        "text": "If we book now, we might avert the disappointment of finding the tickets sold out, so grab your phone.",
         "form": "avert",
         "setting": "conversation"
       },
@@ -385,15 +385,15 @@
     ],
     "cloze": [
       {
-        "text": "A last-minute loan from the central bank was enough to ___ a full-scale banking crisis that week.",
+        "text": "A last-minute loan from the central bank narrowly managed to ___ a full-scale banking crisis that week.",
         "answer": "avert"
       },
       {
-        "text": "The doctors acted within hours, so they were able to ___ the infection from spreading to the other ward.",
+        "text": "The doctors acted within hours, narrowly managing to ___ an epidemic that would have closed the whole hospital.",
         "answer": "avert"
       },
       {
-        "text": "The emergency sirens sounded in time, and the quick evacuation helped to ___ a much worse tragedy.",
+        "text": "The sirens sounded in time, and the quick evacuation helped to ___ a tragedy that had seemed almost certain.",
         "answer": "avert"
       }
     ],
@@ -519,7 +519,7 @@
         "answer": "harangue"
       },
       {
-        "text": "The judge's lecture was less a reasoned ruling than a ___, full of scolding and very little reasoning.",
+        "text": "The judge's lecture was less a reasoned ruling than a ___, a long and forceful scolding with very little reasoning.",
         "answer": "harangue"
       }
     ],
@@ -529,8 +529,8 @@
         "why": "A harangue is long, loud and angry; calm, brief advice is not a harangue."
       },
       {
-        "text": "The town's harangue of the new bridge was so warm that everyone sent letters of thanks.",
-        "why": "Harangue means an angry speech; it cannot mean warm praise."
+        "text": "The guest of honour ended with a warm harangue thanking everybody for the lovely gift.",
+        "why": "A harangue is a long, forceful and often angry speech that lectures people; warm thanks are not a harangue."
       }
     ],
     "partners": [
@@ -737,7 +737,7 @@
         "answer": "listless"
       },
       {
-        "text": "A ___ response to the flood warnings meant that few people left their homes until the water had risen.",
+        "text": "In the heat of the afternoon, the children lay ___ on the grass, too tired and bored even to play or talk.",
         "answer": "listless"
       }
     ],
@@ -812,7 +812,7 @@
     "pos": "adj",
     "sense": "threatening the survival of something",
     "forms": [],
-    "definition": "Concerning whether something can survive at all, or the deepest questions about the meaning of life.",
+    "definition": "Threatening or concerning whether something can continue to exist at all.",
     "register": "formal",
     "nuance": "Existential is used in two main ways: an existential threat is one that could destroy a group, a nation or a species, and an existential question is about the meaning of existence itself, a philosophical topic. The threat sense is common in politics and security writing. Reserve it for threats to survival, not for any serious problem.",
     "everyday": "life-or-death",
@@ -838,12 +838,12 @@
         "setting": "formal"
       },
       {
-        "text": "Waking in the empty house, she faced an existential question: who was she, now that everyone had gone?",
+        "text": "For the failing newspaper, the loss of its last big advertiser was an existential problem, not a passing embarrassment.",
         "form": "existential",
         "setting": "fiction"
       },
       {
-        "text": "Her essay treats freedom as an existential question, one that each person must answer for herself.",
+        "text": "Her essay treats the loss of funding as an existential question for the museum: it must find a new donor or close.",
         "form": "existential",
         "setting": "academic"
       }
@@ -854,7 +854,7 @@
         "answer": "existential"
       },
       {
-        "text": "The novel's hero faces an ___ dilemma: if nothing has meaning, why should she bother to go on living?",
+        "text": "The airline's debts are an ___ danger: unless it is rescued soon, the company will not exist next year.",
         "answer": "existential"
       },
       {
@@ -975,11 +975,11 @@
     ],
     "cloze": [
       {
-        "text": "Because the river's level ___ with the rains, the farmers never knew when the lower fields would flood.",
+        "text": "Because the river's level ___, rising and falling with the rains, the farmers never knew when the lower fields would flood.",
         "answer": "fluctuates"
       },
       {
-        "text": "Share prices ___ from hour to hour, so a fixed guess about tomorrow's value would be unwise.",
+        "text": "Share prices ___ up and down from hour to hour, so a fixed guess about tomorrow's value would be unwise.",
         "answer": "fluctuate"
       },
       {
@@ -1113,8 +1113,8 @@
         "why": "Stifle means to hold back or suppress; producing good work is the opposite."
       },
       {
-        "text": "We stifled the leftover pasta into a bowl before dinner, and everyone agreed it was tasty.",
-        "why": "Stifle means to hold back or smother; it does not mean to serve or prepare food."
+        "text": "I stifled my homework last night and handed it in on time.",
+        "why": "Stifle means to hold back or smother something; it does not mean to finish or complete work."
       }
     ],
     "partners": [
@@ -1153,7 +1153,6 @@
     "confusables": [],
     "roots": [],
     "siblings": [],
-    "origin": "From Old French estouffer, to smother or suffocate.",
     "tags": [
       "change"
     ]
@@ -1327,7 +1326,7 @@
     ],
     "cloze": [
       {
-        "text": "The theory was accepted for decades, ___ the mounting evidence that it could not explain the new results.",
+        "text": "The contract states that, ___ any earlier agreement between the parties, this clause shall govern the sale.",
         "answer": "notwithstanding"
       },
       {
@@ -1335,18 +1334,18 @@
         "answer": "notwithstanding"
       },
       {
-        "text": "Her argument is weak in places; ___, its central claim survives every objection the critics raise.",
+        "text": "The scheme went ahead, the residents' objections ___, and the first houses were built within a year.",
         "answer": "notwithstanding"
       }
     ],
     "misuse": [
       {
-        "text": "The shop was closed notwithstanding, so we bought the bread from the bakery next door.",
-        "why": "Notwithstanding means in spite of, so it introduces a contrast, not a result."
+        "text": "Notwithstanding he was tired, he finished the report before midnight.",
+        "why": "Notwithstanding is a preposition and needs a noun phrase, as in notwithstanding his tiredness, or the form notwithstanding that he was tired."
       },
       {
-        "text": "Her notwithstanding of the rules made her friends think she was reckless.",
-        "why": "Notwithstanding is a preposition meaning in spite of; it cannot be used as a noun."
+        "text": "The match was cancelled notwithstanding the rain, so everyone went home dry.",
+        "why": "Notwithstanding means in spite of, so the match would go ahead despite the rain; cancelling because of rain needs because of."
       }
     ],
     "partners": [
@@ -1393,7 +1392,7 @@
     "siblings": [
       "withstand"
     ],
-    "origin": "Formed in English from the phrase not withstanding, literally not standing against, as in withstand.",
+    "origin": "Formed in Middle English from not and withstanding, so it literally means not standing against.",
     "tags": [
       "connecting"
     ]
@@ -1410,7 +1409,7 @@
     "everyday": "malicious lies",
     "examples": [
       {
-        "text": "The politician sued the radio host for slander after he claimed on air that she had taken bribes.",
+        "text": "The politician sued the councillor for slander after he claimed at a public meeting that she had taken bribes.",
         "form": "slander",
         "setting": "news"
       },
@@ -1425,7 +1424,7 @@
         "setting": "conversation"
       },
       {
-        "text": "The policy defines online abuse as slander when it is false, spoken or posted, and intended to harm a person.",
+        "text": "The handbook explains that false remarks spoken about a colleague in a meeting count as slander, while false written ones count as libel.",
         "form": "slander",
         "setting": "formal"
       },
@@ -1442,11 +1441,11 @@
     ],
     "cloze": [
       {
-        "text": "The journalist was sued for ___ after claiming on air, falsely, that the mayor had embezzled public funds.",
+        "text": "The councillor was sued for ___ after saying aloud, falsely and at a public meeting, that the mayor had embezzled public funds.",
         "answer": "slander"
       },
       {
-        "text": "Repeating the ___ that she had cheated was cruel, since nobody had shown any proof of it.",
+        "text": "She took legal advice about the ___ that had ruined her good name, since the false claims had only been spoken, never written.",
         "answer": "slander"
       },
       {
@@ -1456,12 +1455,12 @@
     ],
     "misuse": [
       {
-        "text": "The critics used slander to describe the film, which was praised for its acting and its fine script.",
-        "why": "Slander is a false statement that harms someone's reputation; a fair review of a film is not slander."
+        "text": "The newspaper was sued for slander after printing false claims about the minister.",
+        "why": "Slander is a spoken false statement; false claims in print are libel."
       },
       {
-        "text": "The slander of the cliff was so steep that climbers needed ropes to reach the top.",
-        "why": "Slander means a false, harmful statement; it is not a word for a steep slope."
+        "text": "Telling the police, truthfully, that she had broken the window was slander.",
+        "why": "Slander must be false and damaging; an accurate statement is not slander."
       }
     ],
     "partners": [
@@ -1560,7 +1559,7 @@
         "answer": "sublime"
       },
       {
-        "text": "After years of practice, the pianist's playing reached a level that critics called truly ___.",
+        "text": "After years of practice, the pianist's playing became so beautiful that it seemed to lift the whole audience out of itself: truly ___.",
         "answer": "sublime"
       },
       {
@@ -1676,7 +1675,7 @@
     ],
     "cloze": [
       {
-        "text": "The editor refused to ___ the researcher's integrity, since there was no evidence of any fraud at all.",
+        "text": "The editor refused to publicly ___ the researcher's integrity, since there was no evidence of any fraud at all.",
         "answer": "impugn"
       },
       {
@@ -1690,12 +1689,12 @@
     ],
     "misuse": [
       {
-        "text": "The painters impugned the wall with a fresh coat of cream, which made the room look bright.",
-        "why": "Impugn means to attack someone's honesty or motives; painting a wall is not an attack on anything."
+        "text": "The two doctors impugned about the best treatment for an hour.",
+        "why": "Impugn needs an object: you impugn a person's honesty or motives. It does not mean to argue or disagree."
       },
       {
-        "text": "The students impugned their history teacher with praise and gifts at the end of term.",
-        "why": "Impugn means attacking someone; praising a teacher is the opposite."
+        "text": "Our coach impugned us to train harder before the final.",
+        "why": "Impugn means to attack someone's honesty or motives; urging people to do something is a different word, such as impel or urge."
       }
     ],
     "partners": [
@@ -1819,8 +1818,8 @@
         "why": "Impede means to hinder; a bridge that speeds boats up does the opposite."
       },
       {
-        "text": "The chef impeded the soup with extra salt and herbs, which made it tastier.",
-        "why": "Impede means to hinder or obstruct, not to flavour or improve something."
+        "text": "The new rules impede many students to find part-time work.",
+        "why": "After impede the pattern is impede someone from doing something, not impede someone to do it."
       }
     ],
     "partners": [
@@ -1920,9 +1919,9 @@
         "setting": "fiction"
       },
       {
-        "text": "Applicants should submit a treatise of no more than 12,000 words, with a bibliography and an abstract.",
+        "text": "The library's oldest treatise on navigation, written in 1580, is kept in a locked cabinet away from the light.",
         "form": "treatise",
-        "setting": "formal"
+        "setting": "academic"
       }
     ],
     "cloze": [
@@ -1931,7 +1930,7 @@
         "answer": "treatise"
       },
       {
-        "text": "Copernicus's great ___ describes the universe with the sun at the centre, in careful mathematical detail.",
+        "text": "Hobbes set out his whole theory of government in one formal ___, long, systematic and carefully argued from start to finish.",
         "answer": "treatise"
       },
       {
@@ -2037,7 +2036,7 @@
         "setting": "fiction"
       },
       {
-        "text": "The company's effervescent sales team has increased revenue by a fifth this year.",
+        "text": "The company's effervescent new receptionist greets every visitor by name and has made the lobby feel friendlier.",
         "form": "effervescent",
         "setting": "formal"
       }
@@ -2052,14 +2051,14 @@
         "answer": "effervescent"
       },
       {
-        "text": "The naturally ___ spring water bubbled out of the rock, carrying carbon dioxide from deep underground.",
+        "text": "At seventy, the retired teacher was still ___, laughing easily and greeting every pupil with sparkle and endless enthusiasm.",
         "answer": "effervescent"
       }
     ],
     "misuse": [
       {
-        "text": "The effervescent cliffs were grey and silent, as still as a painting in a museum.",
-        "why": "Effervescent describes lively, bubbling things or people; still, silent cliffs are the opposite."
+        "text": "The effervescent funeral was slow and solemn, and nobody spoke above a whisper.",
+        "why": "Effervescent means lively and full of spirit; a slow, solemn funeral is the opposite."
       },
       {
         "text": "The effervescent teacher gave the same lecture for years, each word as dull as the last.",
@@ -2163,7 +2162,7 @@
     ],
     "cloze": [
       {
-        "text": "Asked seriously about the death toll, the minister gave a ___ reply that made the press gallery gasp.",
+        "text": "Asked seriously about the death toll, the minister made a joke of it with a ___ reply that made the press gallery gasp.",
         "answer": "facetious"
       },
       {
@@ -2177,8 +2176,8 @@
     ],
     "misuse": [
       {
-        "text": "The facetious chef's soup was so rich and flavourful that guests asked for the recipe.",
-        "why": "Facetious describes an inappropriate joking tone, not skill or flavour."
+        "text": "The facetious comedian made the whole audience laugh with a brilliant, well-judged show.",
+        "why": "Facetious is critical: it means joking at the wrong moment or about something serious, not good humour."
       },
       {
         "text": "The facetious grandmother told one serious story about the war, and the whole room fell silent.",
@@ -2297,8 +2296,8 @@
         "why": "Incorrigible means impossible to reform; students who accept correction are the opposite."
       },
       {
-        "text": "The incorrigible bridge was built in just one year and opened on time.",
-        "why": "Incorrigible describes people or habits that cannot be corrected, not a building or a project."
+        "text": "My incorrigible grandmother is far too ill to leave the hospital.",
+        "why": "Incorrigible means impossible to reform or correct in behaviour; it does not mean impossible to cure."
       }
     ],
     "partners": [
@@ -2411,14 +2410,14 @@
         "answer": "rancor"
       },
       {
-        "text": "Despite the ___ between them, the rival captains shook hands at the end of the match, which surprised everyone.",
+        "text": "Despite the long, bitter ___ between them, the rival captains shook hands at the end of the match, which surprised everyone.",
         "answer": "rancor"
       }
     ],
     "misuse": [
       {
-        "text": "The rancor of the lovely summer garden made everyone want to stay outside all day.",
-        "why": "Rancor is bitter hostility, not a pleasant feeling or a place."
+        "text": "After a short quarrel at lunch, she felt rancor towards him for about five minutes.",
+        "why": "Rancor is deep, bitter hostility that lasts for a long time, not a brief flash of annoyance."
       },
       {
         "text": "After the wedding, the couple showed their rancor by sending each other warm, loving cards.",
@@ -2483,7 +2482,7 @@
     "pos": "adj",
     "sense": "doubtful, or not to be trusted",
     "forms": [],
-    "definition": "Not to be trusted; suspicious, uncertain or probably not good or genuine.",
+    "definition": "Not to be trusted; suspicious or probably not honest, genuine or reliable.",
     "register": "formal",
     "nuance": "Dubious describes claims, sources, deals or people whose reliability is in question, so it is a mild to strong criticism. It can also describe a person who is unconvinced, as in dubious about a plan. In academic writing, dubious is a polite way to say a source is unreliable without accusing anyone of lying.",
     "everyday": "not trustworthy",
@@ -2525,7 +2524,7 @@
         "answer": "dubious"
       },
       {
-        "text": "Ministers were ___ about the plan's costings, since they had been produced by the very department that proposed it.",
+        "text": "The company's ___ accounts, full of figures that nobody could explain, made the auditors suspect fraud.",
         "answer": "dubious"
       },
       {
@@ -2535,8 +2534,8 @@
     ],
     "misuse": [
       {
-        "text": "The dubious shoes were brand new, polished and perfectly fitted to my feet.",
-        "why": "Dubious describes a claim or person that cannot be trusted; new, well-fitting shoes are not dubious."
+        "text": "The dubious weather was cold and wet for the whole week.",
+        "why": "Dubious means not to be trusted or probably not genuine; it does not mean unpleasant."
       },
       {
         "text": "The dubious doctor wrote a clear prescription and gave his patient the right advice.",
@@ -2639,11 +2638,11 @@
         "answer": "mindful"
       },
       {
-        "text": "She was always ___ of the costs of the plan and reminded the committee of them at every meeting.",
+        "text": "She was always ___ of the costs of the plan, never forgetting them when decisions were made, and reminded the committee at every meeting.",
         "answer": "mindful"
       },
       {
-        "text": "Good teachers stay ___ of each student's needs, adjusting the pace of the lesson as they go.",
+        "text": "Good teachers stay ___ of each student's needs, bearing them in mind as they adjust the pace of the lesson.",
         "answer": "mindful"
       }
     ],
@@ -2653,8 +2652,8 @@
         "why": "Mindful means paying attention and taking things into account; ignoring a red light is the opposite."
       },
       {
-        "text": "The mindful biscuit was dry, crumbly and far too sweet to enjoy.",
-        "why": "Mindful describes a person's awareness, not an object or a food."
+        "text": "Would you be mindful if I opened the window?",
+        "why": "Mindful means aware of and taking something into account; to ask whether someone objects, use mind: Would you mind if...?"
       }
     ],
     "partners": [
@@ -2763,7 +2762,7 @@
         "answer": "remorse"
       },
       {
-        "text": "Her ___ was obvious in every word she spoke about the accident, and she begged the family to forgive her.",
+        "text": "Her ___ was obvious in every word she spoke about the accident, since she felt guilty for the wrong she had done and begged the family to forgive her.",
         "answer": "remorse"
       }
     ],
@@ -2773,8 +2772,8 @@
         "why": "Remorse is regret for having done wrong; winning a prize is not something to regret in that way."
       },
       {
-        "text": "The remorse of the weather was a cold, rainy week that spoiled our picnic.",
-        "why": "Remorse describes an inner feeling of regret for a wrong, not the weather."
+        "text": "I feel remorse because my favourite team lost the match yesterday.",
+        "why": "Remorse is guilt about a wrong you have done yourself, not disappointment about something outside your control."
       }
     ],
     "partners": [
@@ -2877,7 +2876,7 @@
     ],
     "cloze": [
       {
-        "text": "Many people believe that bats are blind, but that is a common ___, since bats see about as well as most animals.",
+        "text": "Many people believe that bats are blind, but that is a common ___ based on a half-remembered fact, since bats see about as well as most animals.",
         "answer": "misconception"
       },
       {
@@ -2885,7 +2884,7 @@
         "answer": "misconception"
       },
       {
-        "text": "Her ___ that the sun travels round the Earth was the wrong idea she had been taught at school.",
+        "text": "Her ___ that the sun travels round the Earth came from a simple mix-up of what she saw in the sky each day.",
         "answer": "misconception"
       }
     ],
@@ -2895,8 +2894,8 @@
         "why": "A misconception is a wrong idea; checked and confirmed findings are the opposite of a misconception."
       },
       {
-        "text": "The misconception of the recipe was that it required far too few eggs for the cake.",
-        "why": "Misconception means a wrong idea; it does not describe a set of instructions."
+        "text": "I am sorry for the misconception; I forgot to bring your book.",
+        "why": "A misconception is a wrong belief, not an accidental mistake or a mishap."
       }
     ],
     "partners": [
@@ -3004,7 +3003,7 @@
     ],
     "cloze": [
       {
-        "text": "The vote on the new road was so bitter that it ___ the town into two rival camps for a decade.",
+        "text": "The vote on the new road was so bitter that it ___ the town, pushing everyone to one extreme or the other, for a decade.",
         "answer": "polarized"
       },
       {
@@ -3022,8 +3021,8 @@
         "why": "Polarize means dividing into opposed camps; merging into one united group is the opposite."
       },
       {
-        "text": "The hot sun polarized the beach, drying the sand until it was smooth and flat.",
-        "why": "Polarize refers to dividing people or opinions into camps, not to drying or flattening things."
+        "text": "The company polarized its costs by cutting them by half.",
+        "why": "Polarize means to divide people or opinions into two opposed camps; reducing costs is a different idea."
       }
     ],
     "partners": [
@@ -3088,9 +3087,9 @@
     "id": "lavish#adj",
     "headword": "lavish",
     "pos": "adj",
-    "sense": "very generous or extravagant",
+    "sense": "given or spent in very large amounts",
     "forms": [],
-    "definition": "Very generous, or large, costly and elaborate, often more than is needed.",
+    "definition": "Given, spent or provided in very large amounts, often more than is needed.",
     "register": "formal",
     "nuance": "Lavish describes gifts, praise, hospitality or decoration given in large amounts, often with pleasure or extravagance. Praise can be lavish, and so can criticism, so the word depends on context. It appears in formal and literary writing, and in essays it often describes a generosity that feels excessive.",
     "everyday": "very generous",
@@ -3101,7 +3100,7 @@
         "setting": "fiction"
       },
       {
-        "text": "The study praises the lavish funding that the government gave early research, though it ignored the waste.",
+        "text": "The study shows how lavish funding in the early years let the laboratory build equipment that no rival could afford.",
         "form": "lavish",
         "setting": "academic"
       },
@@ -3128,7 +3127,7 @@
     ],
     "cloze": [
       {
-        "text": "The critics were unimpressed by the ___ praise the film received from the same reviewers who had panned its director.",
+        "text": "The film received ___ praise from the critics: glowing, generous and far more than its modest plot deserved.",
         "answer": "lavish"
       },
       {
@@ -3219,12 +3218,12 @@
         "setting": "conversation"
       },
       {
-        "text": "The minister's apology appeared as a footnote to a much longer statement about the budget.",
-        "form": "footnote",
+        "text": "The editor moved the author's long definitions into footnotes, so that the main text read more easily.",
+        "form": "footnotes",
         "setting": "news"
       },
       {
-        "text": "The old diary had a footnote in the margin, a note about a missing letter that changed everything.",
+        "text": "The old textbook had a footnote on page 40 that corrected an error in the table above it.",
         "form": "footnote",
         "setting": "fiction"
       },
@@ -3254,8 +3253,8 @@
         "why": "A footnote is a short note at the foot of a page, not a long section of argument."
       },
       {
-        "text": "The footnote of the mountain was so high that climbers needed oxygen to reach the summit.",
-        "why": "A footnote is a note on a printed page, so it cannot describe a mountain."
+        "text": "Please read the footnote at the top of the page.",
+        "why": "A footnote is printed at the foot, or bottom, of the page; a note at the top is a header or heading."
       }
     ],
     "partners": [
@@ -3326,7 +3325,7 @@
         "setting": "conversation"
       },
       {
-        "text": "Early theorists saw the desire to covet another person's land as a root of social conflict.",
+        "text": "Early theorists saw the urge to covet a neighbour's land as one root of social conflict.",
         "form": "covet",
         "setting": "academic"
       },
@@ -3357,7 +3356,7 @@
         "answer": "coveting"
       },
       {
-        "text": "Every year the rival firms ___ the same prize contract, and the winner is always the one who spent most.",
+        "text": "Every year the rival firms eagerly ___ the same prize contract, though only one of them can ever have it.",
         "answer": "covet"
       },
       {
@@ -3460,7 +3459,7 @@
         "setting": "fiction"
       },
       {
-        "text": "The essay's argument stalls at a hiatus between the second and third chapters, where two claims contradict each other.",
+        "text": "The editors noted a hiatus in the correspondence between 1642 and 1649, when no letters survive.",
         "form": "hiatus",
         "setting": "academic"
       }
@@ -3481,12 +3480,12 @@
     ],
     "misuse": [
       {
-        "text": "The hiatus of the river was so swift that the boats had to hurry to the harbour.",
-        "why": "A hiatus is a pause or gap, not a flow or a moving body of water."
+        "text": "The band's hiatus was wonderful, because they played for four hours without a break.",
+        "why": "A hiatus is a pause or gap when something stops for a time; playing without a break is the opposite."
       },
       {
-        "text": "She made a hiatus of the cake by cutting it into four equal pieces for the party.",
-        "why": "Hiatus is a noun for a pause or gap; it is not a verb meaning to cut."
+        "text": "The band decided to hiatus for two years.",
+        "why": "Hiatus is a noun, so the band goes on hiatus or takes a hiatus; it is not a verb."
       }
     ],
     "partners": [
