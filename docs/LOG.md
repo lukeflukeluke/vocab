@@ -4,6 +4,40 @@ Newest first. Every session adds an entry at the top.
 
 ---
 
+## 2026-11-29 · S14: Progress you can trust
+
+**Done**
+- **Growth chart** (Progress, Vocabulary size): each monthly test's estimate as a line,
+  with its likely range as a band. Tap a point for its numbers. The monthly retest
+  already uses fresh words (asked and studied words are excluded).
+- **Production gap**: words you recognise but cannot yet produce (production open,
+  under 10 days), with the closest few named.
+- **Self-grading calibration**: how often a quick "Got it" (R3) holds up on the next real
+  check. Shown after 5 such checks. From 10, if under 80% hold up, the 2-minute mode asks
+  you to pick the meaning (R1) instead of grading yourself.
+- **Two-week time check-in** (PLAN 6.7) on Today, when the last 14 days show a mismatch:
+  - Sessions running 25% or more over: suggests your real time.
+  - Fewer than 9 study days: suggests 5 minutes less.
+  - Finishing in under 60% of the time: suggests less.
+  - It shows the new-words-per-day change. "Change" or "Keep" records `time_checkin`,
+    and it does not ask again for 14 days.
+
+**Decisions**
+- Time per day is worked out from answer times plus the word page for each new word,
+  the same way the planner budgets, so no extra events are needed.
+- The check-in suggests a change to weekday minutes only; the weekend time stays.
+
+**Notes for later sessions**
+- Fixed two reminder e2e tests that failed between midnight and 4am. They used the
+  calendar date where the app uses the study day, which starts at 4am.
+- The onboarding test "the placement test can be stopped and taken later" failed once in
+  a full parallel run: the placement card was still showing. It passed alone and in a
+  full rerun. Watch it; if it recurs, check when the card hides after the test finishes.
+
+**What's next**: S15, personal FSRS tuning.
+
+---
+
 ## 2026-11-29 · S13: Roots
 
 **Done**

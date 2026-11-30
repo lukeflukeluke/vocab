@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { timeCheckIn } from '../stats/trust';
   import { rootsDue } from '../roots/roots';
   import { now as clockNow, tzOffsetMinutes } from '../clock';
   import { orderCandidates } from '../content/candidates';
@@ -45,6 +46,20 @@
       void vocab.record({ type: 'use_today_set', day: today, entryIds: [...useIds] });
     }
   });
+  // The fortnightly time check-in (PLAN 6.7).
+  const timeCheck = $derived(timeCheckIn(vocab.state, today, tz));
+  async function answerTime(change: boolean) {
+    const t = timeCheck;
+    if (!t) return;
+    if (change)
+      await vocab.record({ type: 'settings_changed', patch: { dailyMinutes: t.suggested } });
+    await vocab.record({
+      type: 'time_checkin',
+      day: today,
+      minutes: change ? t.suggested : t.minutes,
+      changed: change,
+    });
+  }
   function logUse(day: number, entryId: string, used: boolean) {
     void vocab.record({ type: 'use_logged', entryId, day, used });
   }
@@ -192,6 +207,40 @@
     </span>
   </div>
 </section>
+
+{#if timeCheck}
+  <section class="card" data-testid="time-check-in" aria-labelledby="time-heading">
+    <p class="eyebrow">Two-week check-in</p>
+    <h2 id="time-heading">
+      {timeCheck.reason === 'running-over'
+        ? 'Your sessions are running long'
+        : timeCheck.reason === 'skipping'
+          ? 'A shorter day might be easier to keep'
+          : 'You often finish early'}
+    </h2>
+    <p>
+      {#if timeCheck.reason === 'running-over'}
+        Over the last two weeks your sessions took about {timeCheck.averageMinutes} minutes, against your
+        {timeCheck.minutes}.
+      {:else if timeCheck.reason === 'skipping'}
+        You studied {timeCheck.daysStudied} of the last 14 days. A little every day works better than
+        a lot now and then.
+      {:else}
+        You have been done in about {timeCheck.averageMinutes} minutes, against your {timeCheck.minutes}.
+      {/if}
+      Try {timeCheck.suggested} minutes? That means about {timeCheck.newWordsSuggested} new
+      {timeCheck.newWordsSuggested === 1 ? 'word' : 'words'} a day instead of {timeCheck.newWordsNow}.
+    </p>
+    <div class="row">
+      <button class="btn primary" data-testid="time-change" onclick={() => answerTime(true)}>
+        Change to {timeCheck.suggested} min
+      </button>
+      <button class="btn quiet" data-testid="time-keep" onclick={() => answerTime(false)}>
+        Keep {timeCheck.minutes} min
+      </button>
+    </div>
+  </section>
+{/if}
 
 {#if checkIn}
   <section class="card" data-testid="use-check-in" aria-labelledby="check-in-heading">
@@ -525,5 +574,11 @@
   .placement {
     border-color: var(--accent);
     background: linear-gradient(135deg, var(--accent-soft), transparent 60%), var(--surface);
+  }
+
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
   }
 </style>

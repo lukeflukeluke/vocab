@@ -46,8 +46,10 @@ function pushService() {
 }
 
 const tick = (db: ReturnType<typeof sqliteDb>, fetcher: (r: Request) => Promise<Response>) => {
-  const now = new Date();
-  now.setUTCHours(19, 5, 0, 0); // 19:05 in the test browser's time zone (UTC)
+  // 19:05 on the current study day, in the test browser's time zone (UTC). A study day
+  // starts at 4am, so between midnight and 4am that is yesterday evening.
+  const now = new Date(Date.now() - 4 * 3_600_000);
+  now.setUTCHours(19, 5, 0, 0);
   return handleTick(new Request('https://vocab.test/api/tick'), { DB: db }, now.getTime(), fetcher);
 };
 
@@ -93,8 +95,14 @@ test('no reminder on a day with nothing left to do', async ({ page, context }) =
   await page.getByTestId('reminder-on').click();
   await expect(page.getByTestId('reminder-status')).toBeVisible();
 
-  // A busy period from today: no new words and no reviews, so today is done.
-  const today = new Date().toISOString().slice(0, 10);
+  // A busy period from today: no new words and no reviews, so today is done. A study day
+  // starts at 4am, so between midnight and 4am "today" is still yesterday's date.
+  const studyNow = new Date(Date.now() - 4 * 3_600_000);
+  const today = [
+    studyNow.getFullYear(),
+    String(studyNow.getMonth() + 1).padStart(2, '0'),
+    String(studyNow.getDate()).padStart(2, '0'),
+  ].join('-');
   await page.getByTestId('busy-start').fill(today);
   await page.getByTestId('busy-end').fill(today);
   await page.getByTestId('save-busy').click();

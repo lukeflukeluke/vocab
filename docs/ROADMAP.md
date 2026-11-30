@@ -318,7 +318,7 @@ forms (studies, studied, studying).
 About 150 roots and affixes as content, each with its own recognition track; "decode
 it" exercises; roots on word pages; and a root explorer.
 
-### [ ] S14: Progress you can trust
+### [x] S14: Progress you can trust
 The monthly vocabulary retest and growth chart, the production gap, the self-grading
 calibration stat, and the fortnightly time check-in (PLAN 6.7).
 
