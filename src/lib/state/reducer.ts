@@ -149,6 +149,10 @@ function applyInPlace(state: State, event: VocabEvent): void {
       };
       return;
     }
+    case 'time_checkin': {
+      state.timeCheckIns = [...state.timeCheckIns, event.day];
+      return;
+    }
     case 'seen_in_wild': {
       state.seen = { ...state.seen, [event.entryId]: (state.seen[event.entryId] ?? 0) + 1 };
       return;

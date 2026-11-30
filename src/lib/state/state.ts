@@ -38,6 +38,8 @@ export interface State {
   seen: Record<string, number>;
   /** Roots practised (ROADMAP S13), by root id. */
   roots: Record<string, RootProgress>;
+  /** Study days the fortnightly time check-in was answered on (PLAN 6.7). */
+  timeCheckIns: number[];
   /** Number of events replayed. */
   eventCount: number;
   /** Time of the latest event replayed, or 0 for an empty log. */
@@ -133,6 +135,7 @@ export function emptyState(): State {
     readings: {},
     seen: {},
     roots: {},
+    timeCheckIns: [],
     eventCount: 0,
     latestEventTime: 0,
   };

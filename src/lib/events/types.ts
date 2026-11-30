@@ -254,6 +254,17 @@ export interface RootReviewed {
   rating: Rating;
 }
 
+/**
+ * The fortnightly time check-in was answered (PLAN 6.7): the daily minutes you chose
+ * (changed or kept). It is not asked again for 14 days.
+ */
+export interface TimeCheckInDone {
+  type: 'time_checkin';
+  day: number;
+  minutes: number;
+  changed: boolean;
+}
+
 /** AI feedback on a sentence you wrote (PLAN 12), kept to show in the journal. */
 export interface AiFeedbackGiven {
   type: 'ai_feedback';
@@ -296,7 +307,8 @@ export type EventBody =
   | ReadingAdded
   | ReadingArchived
   | SeenInWild
-  | RootReviewed;
+  | RootReviewed
+  | TimeCheckInDone;
 
 export type VocabEvent = EventMeta & EventBody;
 

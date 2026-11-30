@@ -12,6 +12,7 @@ import {
   type PromptKind,
 } from './prompts';
 import type { ExerciseId, ExerciseStep, Role, Step, WriteStep } from './steps';
+import { calibration, selfGradingTrusted } from '../stats/trust';
 import { writingTask } from './writing';
 
 // Turns today's plan into a session (PLAN 7): about 10 reviews, then each new word with
@@ -194,6 +195,11 @@ export interface ChoiceContext {
   entry?: BankEntry;
   /** 2-minute mode: quick recall (R3) for recognition. */
   quick?: boolean;
+  /**
+   * False when your "Got it" has proved generous (PLAN 10, self-grading calibration):
+   * 2-minute mode then asks R1 instead of R3.
+   */
+  selfGrade?: boolean;
   /** A word this one is mixed up with and still needs drilling against (PLAN 6.6). */
   partner?: string | null;
 }
@@ -240,7 +246,9 @@ export function reviewExercise(
     return { exercise: 'P4', firstLetter: false, partner: context.partner };
   }
   if (track === 'recognition') {
-    if (context.quick) return { exercise: 'R3', firstLetter: false };
+    if (context.quick) {
+      return { exercise: context.selfGrade === false ? 'R1' : 'R3', firstLetter: false };
+    }
     return { exercise: varied(recognitionOptions(context.entry), history), firstLetter: false };
   }
   const done = history.length;
@@ -330,6 +338,7 @@ export function buildSession(input: BuildInput): Built {
   ).length;
 
   const pairs = confusionPairs(state);
+  const selfGrade = selfGradingTrusted(calibration(state));
   const reviews: Step[] = [];
   for (const item of input.quick ? plan.reviews.slice(0, QUICK_REVIEWS) : plan.reviews) {
     const word = state.words[item.entryId];
@@ -348,6 +357,7 @@ export function buildSession(input: BuildInput): Built {
     const choice = reviewExercise(word, item.track, ownWords, {
       entry: bank.byId.get(item.entryId),
       quick: input.quick,
+      selfGrade,
       partner: usable,
     });
     reviews.push(

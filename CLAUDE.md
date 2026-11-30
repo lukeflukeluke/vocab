@@ -141,6 +141,12 @@ The owner wants usage spent where it matters:
   `state.placements`. Estimates lean low on purpose (`CAUTION`, the 30th percentile).
 - `src/lib/stats/stats.ts`: funnel, recall (first review of a day, not on the day met),
   forecast, weekly streak (5+ days).
+- `src/lib/stats/trust.ts` (S14): `productionGap()` (production open, under 10 days),
+  `calibration()` (R3 "Got it" confirmed by the next non-R3 check; under 80% of 10+ means
+  generous, and 2-minute mode then asks R1 via `selfGrade` in `reviewExercise`), and
+  `timeCheckIn()` (PLAN 6.7: every 14 days, suggests a daily time if the last fortnight
+  ran 25% over, had fewer than 9 study days, or finished under 60% of the time; answered
+  with `time_checkin`). Progress charts placement sizes (`ui/GrowthChart.svelte`).
 - `src/lib/backup.ts`: the export file (all events) and its reader; import merges by id.
 - `src/lib/clock.ts`: the app clock. Use `now()` and `tzOffsetMinutes()` from it, never
   `Date.now()`, so time travel works. Time travel (Settings, tap the version 7 times)

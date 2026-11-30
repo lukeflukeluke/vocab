@@ -1,4 +1,8 @@
 <script lang="ts">
+  import { getBank } from '../content/wordBank';
+  import { yourBank } from '../content/yourBank';
+  import { calibration, productionGap, selfGradingTrusted } from '../stats/trust';
+  import GrowthChart from './GrowthChart.svelte';
   import { ROOTS } from '../roots/data';
   import { now as clockNow, tzOffsetMinutes } from '../clock';
   import { studyDay } from '../scheduler/day';
@@ -17,6 +21,10 @@
 
   let { onplacement, onjournal, onroots }: Props = $props();
   const rootsMet = $derived(Object.keys(vocab.state.roots).length);
+  const gap = $derived(productionGap(vocab.state));
+  const calib = $derived(calibration(vocab.state));
+  const bank = $derived(yourBank(getBank(), vocab.state));
+  const headword = (id: string) => bank.byId.get(id)?.headword ?? id.split('#')[0]!;
   const accepted = $derived(
     Object.values(vocab.state.words).reduce(
       (n, w) => n + w.sentences.filter((s) => s.accepted).length,
@@ -137,6 +145,39 @@
   </p>
 </section>
 
+<section class="card" data-testid="production-gap">
+  <h2>Production gap</h2>
+  {#if gap.length}
+    <p>
+      <strong class="mid">{gap.length}</strong>
+      {gap.length === 1 ? 'word you recognise' : 'words you recognise'} but cannot yet produce.
+    </p>
+    <p class="muted small">
+      Closest: {gap
+        .slice(0, 5)
+        .map((id) => headword(id))
+        .join(', ')}. They move to Use as blanks and typed answers come easily.
+    </p>
+  {:else}
+    <p class="muted small">Words you recognise but cannot yet produce show here. None right now.</p>
+  {/if}
+</section>
+
+{#if calib.checked >= 5}
+  <section class="card" data-testid="calibration">
+    <h2>Your self-grading</h2>
+    <p>
+      <strong class="mid">{percent(calib.confirmed, calib.checked)}%</strong> of your quick "Got it"
+      answers held up on the next real check ({calib.confirmed} of {calib.checked}).
+    </p>
+    <p class="muted small">
+      {selfGradingTrusted(calib)
+        ? 'Your self-grading is honest, so quick recall stays in the 2-minute mode.'
+        : 'You may be generous with yourself, so the 2-minute mode now asks you to pick the meaning instead.'}
+    </p>
+  </section>
+{/if}
+
 <section class="card">
   <h2>Coming up</h2>
   <div class="forecast" role="list" aria-label="Reviews due each day this week">
@@ -193,6 +234,13 @@
         First test: {words(placementsWithSize[0]!)}.
       {/if}
     </p>
+    {#if vocab.state.placements.filter((p) => p.result.size > 0).length > 1}
+      <GrowthChart tests={vocab.state.placements} />
+    {:else}
+      <p class="muted small">
+        Retake the test monthly (fresh words each time) to chart your growth.
+      </p>
+    {/if}
   {:else}
     <p class="muted">Take the placement test to see your vocabulary size.</p>
   {/if}

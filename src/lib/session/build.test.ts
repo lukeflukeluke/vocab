@@ -203,6 +203,10 @@ describe('reviewExercise', () => {
     expect(['R2', 'R4']).toContain(first);
     expect(reviewExercise(word, 'recognition', 5).exercise).toBe('R1'); // no entry: R1 only
     expect(reviewExercise(word, 'recognition', 5, { entry, quick: true }).exercise).toBe('R3');
+    // Generous self-grading: quick mode asks for the meaning instead.
+    expect(
+      reviewExercise(word, 'recognition', 5, { entry, quick: true, selfGrade: false }).exercise,
+    ).toBe('R1');
   });
 
   it('brings back a recently failed type first', () => {
