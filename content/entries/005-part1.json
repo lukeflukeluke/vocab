@@ -1,0 +1,3633 @@
+[
+  {
+    "id": "bombastic#adj",
+    "headword": "bombastic",
+    "pos": "adj",
+    "sense": "pompous and inflated in language",
+    "forms": [],
+    "definition": "Using grand, showy language that sounds impressive but has little real substance.",
+    "register": "formal",
+    "nuance": "Bombastic describes writing or speech that is pompous and overblown, with more volume than meaning. It is nearly always critical, suggesting the speaker is trying to impress rather than to inform. In academic writing it is a useful word for criticising a style, but not for a plain argument you disagree with.",
+    "everyday": "pompous and inflated",
+    "examples": [
+      {
+        "text": "The minister's speech was full of bombastic promises about a golden age that nobody in the hall could quite picture.",
+        "form": "bombastic",
+        "setting": "news"
+      },
+      {
+        "text": "Earlier critics dismissed the poem as bombastic, yet its grand vocabulary is carefully tied to its argument about empire.",
+        "form": "bombastic",
+        "setting": "academic"
+      },
+      {
+        "text": "Could you stop being so bombastic and just tell me what you actually want for dinner?",
+        "form": "bombastic",
+        "setting": "conversation"
+      },
+      {
+        "text": "Applicants should avoid bombastic claims and give concrete evidence for every achievement they list.",
+        "form": "bombastic",
+        "setting": "formal"
+      },
+      {
+        "text": "Uncle Hal gave a bombastic toast, praising the bride's courage as if she had single-handedly won a war.",
+        "form": "bombastic",
+        "setting": "fiction"
+      },
+      {
+        "text": "Rather than bombastic rhetoric, the report relies on figures, and its restraint makes its warnings more persuasive.",
+        "form": "bombastic",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The chairman's speech was so ___ and full of grand phrases that the listeners forgot its actual point.",
+        "answer": "bombastic"
+      },
+      {
+        "text": "The brochure's ___ language, all grand promises and empty superlatives, made the real terms hard to find.",
+        "answer": "bombastic"
+      },
+      {
+        "text": "Her essay did not need such ___ flourishes; one clear sentence and a strong example would persuade far better.",
+        "answer": "bombastic"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The bombastic blast of the fireworks shook every window on the street.",
+        "why": "Bombastic means pompous in language, not loud or explosive. A noise is described as booming or deafening."
+      },
+      {
+        "text": "Her bombastic argument was so short and careful that it fitted on a single index card.",
+        "why": "Bombastic language is inflated and wordy, so it cannot describe a short, careful argument."
+      }
+    ],
+    "partners": [
+      "bombastic rhetoric",
+      "bombastic speech",
+      "bombastic style",
+      "bombastic claims"
+    ],
+    "phrases": [
+      "Beneath the bombastic language lies...",
+      "Its bombastic tone obscures..."
+    ],
+    "family": [
+      "bombast",
+      "bombastically"
+    ],
+    "synonyms": [
+      {
+        "word": "pompous",
+        "vs": "Pompous describes a person who thinks too highly of themselves; bombastic describes their language, which is grand and empty."
+      },
+      {
+        "word": "grandiloquent",
+        "vs": "Grandiloquent is more formal and literary; bombastic is more critical and everyday."
+      },
+      {
+        "word": "turgid",
+        "vs": "Turgid is about writing that is heavy and dull; bombastic is about writing that is showy and loud."
+      }
+    ],
+    "antonyms": [
+      "plain",
+      "understated",
+      "restrained"
+    ],
+    "confusables": [],
+    "roots": [],
+    "siblings": [],
+    "tags": [
+      "language",
+      "style"
+    ]
+  },
+  {
+    "id": "infinitesimal#adj",
+    "headword": "infinitesimal",
+    "pos": "adj",
+    "sense": "extremely small, too small to measure",
+    "forms": [],
+    "definition": "So small that it is almost impossible to measure or detect.",
+    "register": "formal",
+    "nuance": "Infinitesimal describes something extraordinarily small, typically a difference, quantity or chance. It is used in mathematics and science, and in general writing for effects that are real but tiny. Writers sometimes use it for emphasis, so take care not to overstate a small effect.",
+    "everyday": "tiny",
+    "examples": [
+      {
+        "text": "The change in the drug's effect was infinitesimal, far too small to be seen in any single patient.",
+        "form": "infinitesimal",
+        "setting": "academic"
+      },
+      {
+        "text": "There is an infinitesimal chance that the train will be late, so stop checking the timetable.",
+        "form": "infinitesimal",
+        "setting": "conversation"
+      },
+      {
+        "text": "Prices rose by an infinitesimal amount last month, which economists said was hardly worth reporting.",
+        "form": "infinitesimal",
+        "setting": "news"
+      },
+      {
+        "text": "The committee accepted that the margin of error was infinitesimal for the purposes of this assessment.",
+        "form": "infinitesimal",
+        "setting": "formal"
+      },
+      {
+        "text": "Between the two brothers lay an infinitesimal gap, no wider than a hair, which neither would cross.",
+        "form": "infinitesimal",
+        "setting": "fiction"
+      },
+      {
+        "text": "Because the sample was large, the infinitesimal difference between the groups was statistically significant but practically trivial.",
+        "form": "infinitesimal",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The sensor was so sensitive that it could detect even an ___ change in temperature, far too small for anyone to feel.",
+        "answer": "infinitesimal"
+      },
+      {
+        "text": "The engineer argued that the risk was ___, too tiny to justify delaying the bridge, so the work went ahead.",
+        "answer": "infinitesimal"
+      },
+      {
+        "text": "Compared with the vast budget, the cost of the new sign was ___: a few pounds, hardly noticeable at all.",
+        "answer": "infinitesimal"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The infinitesimal mountains rose above the clouds, their snowy peaks visible for miles.",
+        "why": "Infinitesimal means extremely small, so it cannot describe huge mountains."
+      },
+      {
+        "text": "The infinitesimal lecture ran for three hours, and the students left exhausted.",
+        "why": "Infinitesimal describes size or amount. A three-hour lecture is not small, however dull it feels."
+      }
+    ],
+    "partners": [
+      "infinitesimal chance",
+      "infinitesimal difference",
+      "infinitesimal amount",
+      "infinitesimal change"
+    ],
+    "phrases": [
+      "The effect is infinitesimal compared with...",
+      "Though infinitesimal, the difference..."
+    ],
+    "family": [
+      "infinitesimally",
+      "infinite",
+      "infinity"
+    ],
+    "synonyms": [
+      {
+        "word": "minute",
+        "vs": "Minute is the everyday choice and can mean small or tiny; infinitesimal is stronger and more formal, suggesting something almost too small to measure."
+      },
+      {
+        "word": "negligible",
+        "vs": "Negligible describes something small enough to ignore; infinitesimal stresses how small it is."
+      }
+    ],
+    "antonyms": [
+      "enormous",
+      "immense"
+    ],
+    "confusables": [
+      {
+        "word": "infinite",
+        "note": "Infinite means without end or limit. Infinitesimal means extremely small, so the two are opposites in size."
+      }
+    ],
+    "roots": [
+      {
+        "part": "infinitus",
+        "meaning": "without limit or end (Latin)"
+      }
+    ],
+    "siblings": [
+      "infinity",
+      "finite"
+    ],
+    "tags": [
+      "degree"
+    ]
+  },
+  {
+    "id": "jubilant#adj",
+    "headword": "jubilant",
+    "pos": "adj",
+    "sense": "triumphantly happy, celebrating",
+    "forms": [],
+    "definition": "Feeling or showing great joy, especially after a success or a victory.",
+    "register": "neutral",
+    "nuance": "Jubilant describes a visible, shared joy, often after a win, a release or a long-awaited result. It is stronger than pleased and more vivid than happy, and it suits news reports and descriptions of crowds. In academic writing it is best kept for a vivid scene, not for ordinary satisfaction.",
+    "everyday": "overjoyed",
+    "examples": [
+      {
+        "text": "The crowd outside the town hall was jubilant when the council announced that the bridge would finally be rebuilt.",
+        "form": "jubilant",
+        "setting": "news"
+      },
+      {
+        "text": "You look jubilant, so I assume the exam results were better than you expected?",
+        "form": "jubilant",
+        "setting": "conversation"
+      },
+      {
+        "text": "Historians describe the jubilant mood of the crowds in 1919, although private letters reveal deep anxiety about the peace.",
+        "form": "jubilant",
+        "setting": "academic"
+      },
+      {
+        "text": "The organisers were jubilant about the attendance, which exceeded every forecast in the regional funding report.",
+        "form": "jubilant",
+        "setting": "formal"
+      },
+      {
+        "text": "Mira was jubilant as she ran down the hill, waving her acceptance letter at everyone she passed.",
+        "form": "jubilant",
+        "setting": "fiction"
+      },
+      {
+        "text": "Jubilant supporters filled the square after the referendum, singing and waving flags until dawn.",
+        "form": "jubilant",
+        "setting": "news"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "After weeks of tense negotiations, the delegates were ___ when the treaty was finally signed at midnight.",
+        "answer": "jubilant"
+      },
+      {
+        "text": "Instead of looking ___ about the win, the captain sat quietly and spoke only of the players who had been injured.",
+        "answer": "jubilant"
+      },
+      {
+        "text": "The crowd was not ___ at the announcement; they were sombre and almost silent as the names were read out.",
+        "answer": "jubilant"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The jubilant student lost the match, so she sulked for the rest of the evening.",
+        "why": "Jubilant means joyful after a success, so it cannot describe someone who has just lost."
+      },
+      {
+        "text": "The jubilant colours of the autumn woods made the hikers feel quite melancholy.",
+        "why": "Jubilant describes people and their joy, not colours or places. Bright or vivid would fit here."
+      }
+    ],
+    "partners": [
+      "jubilant crowds",
+      "jubilant mood",
+      "jubilant supporters",
+      "jubilant about"
+    ],
+    "phrases": [
+      "Though jubilant about the result, the team...",
+      "The jubilant tone of..."
+    ],
+    "family": [
+      "jubilate",
+      "jubilation",
+      "jubilee",
+      "jubilantly"
+    ],
+    "synonyms": [
+      {
+        "word": "elated",
+        "vs": "Elated is about a personal feeling of great happiness; jubilant often suggests open celebration, usually shared with others."
+      },
+      {
+        "word": "exultant",
+        "vs": "Exultant is more intense and triumphant, suited to a rival defeated; jubilant is warmer and less grand."
+      },
+      {
+        "word": "euphoric",
+        "vs": "Euphoric describes an intense, almost dreamlike high; jubilant is more ordinary and rooted in a clear success."
+      }
+    ],
+    "antonyms": [
+      "dejected",
+      "despondent",
+      "miserable"
+    ],
+    "confusables": [
+      {
+        "word": "jubilee",
+        "note": "A jubilee is a special anniversary, such as a 50th. It is a noun, while jubilant is an adjective describing joy."
+      }
+    ],
+    "roots": [],
+    "siblings": [],
+    "tags": [
+      "feeling"
+    ]
+  },
+  {
+    "id": "pensive#adj",
+    "headword": "pensive",
+    "pos": "adj",
+    "sense": "quietly thoughtful, often a little sad",
+    "forms": [],
+    "definition": "Quiet and thoughtful, often because one is lost in serious reflection.",
+    "register": "formal",
+    "nuance": "Pensive describes a quiet, reflective mood, usually of a person who is thinking deeply and may look a little sad or distant. It is more literary and more still than thoughtful, which can describe any careful thinking. In academic writing it is most useful for describing a character, a voice or an atmosphere in a text.",
+    "everyday": "deep in thought",
+    "examples": [
+      {
+        "text": "She sat by the window, pensive and silent, while the rain ran down the glass and the house grew dark.",
+        "form": "pensive",
+        "setting": "fiction"
+      },
+      {
+        "text": "You have been pensive all evening, so what is on your mind?",
+        "form": "pensive",
+        "setting": "conversation"
+      },
+      {
+        "text": "The poem's speaker is pensive rather than angry, which lets the reader share his doubts about progress.",
+        "form": "pensive",
+        "setting": "academic"
+      },
+      {
+        "text": "The pensive mood in the capital after the election reflected a country unsure what would come next.",
+        "form": "pensive",
+        "setting": "news"
+      },
+      {
+        "text": "The chairman looked pensive as he reviewed the budget, aware that every decision would be scrutinised.",
+        "form": "pensive",
+        "setting": "formal"
+      },
+      {
+        "text": "Old Tom gave a pensive nod, returned to the fire and said nothing more about the stolen boat.",
+        "form": "pensive",
+        "setting": "fiction"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The teacher's question left the class ___, each student turning the idea over in silence rather than answering quickly.",
+        "answer": "pensive"
+      },
+      {
+        "text": "After the funeral, the family sat in a ___ silence, lost in their memories of the man who had died.",
+        "answer": "pensive"
+      },
+      {
+        "text": "Unlike his cheerful brother, Daniel was often ___, rarely speaking and seeming to weigh every word before he said it.",
+        "answer": "pensive"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The pensive new bridge will carry trains across the river by next spring.",
+        "why": "Pensive describes a person's thoughtful mood, not a thing like a bridge."
+      },
+      {
+        "text": "The pensive audience cheered loudly and laughed at every joke.",
+        "why": "A pensive audience is quiet and reflective, so it cannot be cheering and laughing at every joke."
+      }
+    ],
+    "partners": [
+      "a pensive mood",
+      "a pensive look",
+      "a pensive silence",
+      "grow pensive"
+    ],
+    "phrases": [
+      "Pensive and quiet, the narrator...",
+      "In a pensive mood, the author..."
+    ],
+    "family": [
+      "pensively",
+      "pensiveness"
+    ],
+    "synonyms": [
+      {
+        "word": "thoughtful",
+        "vs": "Thoughtful can describe any careful thinking, even kind consideration; pensive describes a quieter, more absorbed state of mind, often a little sad."
+      },
+      {
+        "word": "contemplative",
+        "vs": "Contemplative suggests calm, deliberate meditation, often spiritual; pensive suggests a mood that may be sad or uncertain."
+      },
+      {
+        "word": "wistful",
+        "vs": "Wistful adds longing for something lost or out of reach; pensive does not necessarily include longing."
+      }
+    ],
+    "antonyms": [
+      "carefree",
+      "lighthearted"
+    ],
+    "confusables": [],
+    "roots": [
+      {
+        "part": "pensare",
+        "meaning": "to weigh, to think over (Latin)"
+      }
+    ],
+    "siblings": [
+      "suspend",
+      "compensate",
+      "expense"
+    ],
+    "tags": [
+      "thought"
+    ]
+  },
+  {
+    "id": "cosmopolitan#adj",
+    "headword": "cosmopolitan",
+    "pos": "adj",
+    "sense": "international in culture, outlook or population",
+    "forms": [],
+    "definition": "Showing familiarity with and openness to people and cultures from many parts of the world.",
+    "register": "formal",
+    "nuance": "Cosmopolitan describes places, groups and attitudes that draw on many cultures, or people who feel at home across national borders. It is generally approving, though it can suggest a lack of rootedness. In academic writing it often describes a city, a readership or a way of thinking that goes beyond one nation.",
+    "everyday": "international",
+    "examples": [
+      {
+        "text": "Alexandria in the early twentieth century was a cosmopolitan port, home to Greeks, Italians, Jews, Armenians and Egyptians.",
+        "form": "cosmopolitan",
+        "setting": "academic"
+      },
+      {
+        "text": "My cousin is so cosmopolitan now that she orders in Japanese and talks about Lisbon as if it were next door.",
+        "form": "cosmopolitan",
+        "setting": "conversation"
+      },
+      {
+        "text": "The festival attracts a cosmopolitan crowd, with visitors from more than forty countries sharing the same stages.",
+        "form": "cosmopolitan",
+        "setting": "news"
+      },
+      {
+        "text": "The university seeks a cosmopolitan student body, and it welcomes applicants from every region of the world.",
+        "form": "cosmopolitan",
+        "setting": "formal"
+      },
+      {
+        "text": "The cosmopolitan old lady had lived in five countries and spoke a little of each language to the waiter.",
+        "form": "cosmopolitan",
+        "setting": "fiction"
+      },
+      {
+        "text": "Her essays combine a cosmopolitan outlook with close knowledge of local archives, which gives them unusual range.",
+        "form": "cosmopolitan",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "Because the port had traded with the whole Mediterranean for centuries, its ___ population of traders and sailors from many lands was unlike that of the inland villages.",
+        "answer": "cosmopolitan"
+      },
+      {
+        "text": "Rather than a narrow national view, she wrote with a ___ outlook, drawing easily on sources from France, Brazil and Japan.",
+        "answer": "cosmopolitan"
+      },
+      {
+        "text": "The city's ___ atmosphere, with restaurants from every continent and newspapers in many languages, drew writers from abroad.",
+        "answer": "cosmopolitan"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The cosmopolitan village had one shop and had never received a visitor from outside the valley.",
+        "why": "Cosmopolitan means international and open to many cultures, so it cannot describe a place cut off from the outside world."
+      },
+      {
+        "text": "The cosmopolitan hotel charged the lowest rates in town, with a bed for a few pounds.",
+        "why": "Cosmopolitan is about worldliness and mixing cultures, not about price or cheapness."
+      }
+    ],
+    "partners": [
+      "cosmopolitan city",
+      "cosmopolitan outlook",
+      "cosmopolitan population",
+      "cosmopolitan culture"
+    ],
+    "phrases": [
+      "A cosmopolitan outlook allows...",
+      "The cosmopolitan character of..."
+    ],
+    "family": [
+      "cosmopolitanism",
+      "cosmopolite"
+    ],
+    "synonyms": [
+      {
+        "word": "international",
+        "vs": "International is neutral and about countries; cosmopolitan adds the sense of people at ease with many cultures."
+      },
+      {
+        "word": "worldly",
+        "vs": "Worldly suggests experience and sophistication; cosmopolitan stresses mixing and openness to many cultures."
+      },
+      {
+        "word": "multicultural",
+        "vs": "Multicultural describes a place or society with many cultures; cosmopolitan can describe a person's attitude as well."
+      }
+    ],
+    "antonyms": [
+      "provincial",
+      "parochial",
+      "insular"
+    ],
+    "confusables": [
+      {
+        "word": "cosmetic",
+        "note": "Cosmetic means about appearance or beauty products. Cosmopolitan is about international, worldly experience."
+      }
+    ],
+    "roots": [
+      {
+        "part": "kosmos",
+        "meaning": "world, universe (Greek)"
+      },
+      {
+        "part": "polites",
+        "meaning": "citizen (Greek)"
+      }
+    ],
+    "siblings": [
+      "cosmic",
+      "cosmology",
+      "metropolitan"
+    ],
+    "origin": "From Greek kosmopolites, 'citizen of the world', from kosmos (world) and polites (citizen).",
+    "tags": [
+      "describing",
+      "society"
+    ]
+  },
+  {
+    "id": "eclectic#adj",
+    "headword": "eclectic",
+    "pos": "adj",
+    "sense": "drawn from many different sources",
+    "forms": [],
+    "definition": "Taking ideas, styles or tastes from many different sources rather than from one.",
+    "register": "formal",
+    "nuance": "Eclectic describes a mix drawn from varied sources, usually with taste or judgement involved. It can be praise, suggesting range and imagination, or criticism, suggesting the mix lacks a unifying idea. In academic writing it is useful for a theory, a method or a collection that draws on several traditions.",
+    "everyday": "wide-ranging",
+    "examples": [
+      {
+        "text": "The museum's collection is eclectic, with Egyptian statues, Japanese prints and modern paintings crowded into the same rooms.",
+        "form": "eclectic",
+        "setting": "news"
+      },
+      {
+        "text": "My playlist is pretty eclectic, so you will hear jazz, folk and some very old punk in one hour.",
+        "form": "eclectic",
+        "setting": "conversation"
+      },
+      {
+        "text": "The author's eclectic approach draws on Marxist economics, psychology and anthropology, which makes the book hard to categorise.",
+        "form": "eclectic",
+        "setting": "academic"
+      },
+      {
+        "text": "The panel welcomed an eclectic range of applicants, from practising architects to former teachers and artists.",
+        "form": "eclectic",
+        "setting": "formal"
+      },
+      {
+        "text": "Her grandmother's house was eclectic, with a Persian rug, a ship's wheel and a row of stuffed owls.",
+        "form": "eclectic",
+        "setting": "fiction"
+      },
+      {
+        "text": "Rather than an eclectic mix of theories, the study follows one clear model and tests it against three sets of data.",
+        "form": "eclectic",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The library's ___ collection, from medieval manuscripts to comic books, reflected the tastes of many generations of donors.",
+        "answer": "eclectic"
+      },
+      {
+        "text": "Rather than following one school of painting, the artist took an ___ approach, borrowing from cubism, folk art and photography.",
+        "answer": "eclectic"
+      },
+      {
+        "text": "The menu was so ___ that it offered Thai curry, Welsh rarebit and a French tart, all on the same page.",
+        "answer": "eclectic"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The eclectic lecture covered only one idea, which it explained in exactly the same way throughout.",
+        "why": "Eclectic means drawn from many sources, so it cannot describe a talk on a single idea."
+      },
+      {
+        "text": "The eclectic detective solved the case by reading one clue and ignoring all the others.",
+        "why": "Eclectic describes a mix of many sources. Choosing to use only one clue is the opposite of that."
+      }
+    ],
+    "partners": [
+      "eclectic mix",
+      "eclectic taste",
+      "eclectic collection",
+      "eclectic approach"
+    ],
+    "phrases": [
+      "An eclectic approach to...",
+      "This eclectic blend of... and..."
+    ],
+    "family": [
+      "eclecticism",
+      "eclectically",
+      "eclecticist"
+    ],
+    "synonyms": [
+      {
+        "word": "diverse",
+        "vs": "Diverse describes things that are simply different from each other; eclectic suggests they were chosen and combined by someone with taste or judgement."
+      },
+      {
+        "word": "varied",
+        "vs": "Varied is neutral and everyday; eclectic is more formal and implies a deliberate blending of different sources."
+      },
+      {
+        "word": "catholic",
+        "vs": "Catholic, with a small c, means wide-ranging in taste or interest; eclectic stresses choosing from varied sources."
+      }
+    ],
+    "antonyms": [
+      "uniform",
+      "homogeneous"
+    ],
+    "confusables": [
+      {
+        "word": "electric",
+        "note": "Electric means powered by electricity or thrilling. Eclectic means drawing on many different sources."
+      }
+    ],
+    "roots": [
+      {
+        "part": "eklegein",
+        "meaning": "to pick out, to select (Greek)"
+      }
+    ],
+    "siblings": [],
+    "tags": [
+      "style"
+    ]
+  },
+  {
+    "id": "rebuke#v",
+    "headword": "rebuke",
+    "pos": "v",
+    "sense": "criticise someone sharply and formally",
+    "forms": [
+      "rebukes",
+      "rebuked",
+      "rebuking"
+    ],
+    "definition": "To tell someone sharply that their behaviour or words were wrong or unacceptable.",
+    "register": "formal",
+    "nuance": "Rebuke means criticising someone sharply, often because they have done wrong, and it usually comes from someone with authority. It is more serious than a gentle correction and suggests clear disapproval. Academic writing uses it for a court, a senior figure or an official who condemns a person or practice, but it is rarely used between equals.",
+    "everyday": "tell off",
+    "examples": [
+      {
+        "text": "The judge rebuked the lawyer for interrupting the witness three times and warned that such conduct would not be tolerated.",
+        "form": "rebuked",
+        "setting": "news"
+      },
+      {
+        "text": "Mum rebuked me for leaving the back gate open, but she laughed when the dog ran off anyway.",
+        "form": "rebuked",
+        "setting": "conversation"
+      },
+      {
+        "text": "Contemporary critics rebuked the government for ignoring the report, arguing that its warnings had been clear for years.",
+        "form": "rebuked",
+        "setting": "academic"
+      },
+      {
+        "text": "The committee rebuked the editor in writing, noting that the journal's standards of disclosure had not been met.",
+        "form": "rebuked",
+        "setting": "formal"
+      },
+      {
+        "text": "The old headmaster rebuked the boys with a look so cold that they stopped whispering at once.",
+        "form": "rebuked",
+        "setting": "fiction"
+      },
+      {
+        "text": "The bishop rebuked the company for profiting from the factory's closure, calling its behaviour shameful.",
+        "form": "rebuked",
+        "setting": "news"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "When the customer became rude, the manager calmly ___ him, reminding him that the staff deserved respect.",
+        "answer": "rebuked"
+      },
+      {
+        "text": "Instead of praising the report, the professor ___ the author for citing sources so carelessly.",
+        "answer": "rebuked"
+      },
+      {
+        "text": "The king's advisers would not ___ him openly, so they wrote their objections in a private letter instead.",
+        "answer": "rebuke"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The gardener rebuked the rose bush with a layer of compost to help it grow.",
+        "why": "Rebuke means to criticise someone sharply. Feeding a plant is a different action, which compost does."
+      },
+      {
+        "text": "She rebuked her friend's kind offer of help, and they went on to share a lovely lunch.",
+        "why": "Rebuke means criticise a person. To turn down an offer you would decline or refuse it."
+      }
+    ],
+    "partners": [
+      "rebuke someone",
+      "publicly rebuke",
+      "a stern rebuke",
+      "rebuke the government"
+    ],
+    "phrases": [
+      "It is right to rebuke...",
+      "The court was quick to rebuke..."
+    ],
+    "family": [],
+    "synonyms": [
+      {
+        "word": "reprimand",
+        "vs": "A reprimand is usually formal and official, often on record; to rebuke can be spoken, public or private and is less formal."
+      },
+      {
+        "word": "reproach",
+        "vs": "To reproach someone shows disappointment and blame, often gently; rebuke is sharper and more open."
+      },
+      {
+        "word": "admonish",
+        "vs": "Admonish is gentler and closer to giving a warning or advice; rebuke implies a sharper, clearer disapproval."
+      }
+    ],
+    "antonyms": [
+      "praise",
+      "commend",
+      "applaud"
+    ],
+    "confusables": [
+      {
+        "word": "rebut",
+        "note": "To rebut is to argue that a claim is false. To rebuke is to criticise someone for their behaviour."
+      }
+    ],
+    "roots": [],
+    "siblings": [],
+    "tags": [
+      "feeling",
+      "argument"
+    ]
+  },
+  {
+    "id": "rustic#adj",
+    "headword": "rustic",
+    "pos": "adj",
+    "sense": "simple and rural, in the style of the countryside",
+    "forms": [],
+    "definition": "Simple and plain in character, in the style of the countryside.",
+    "register": "neutral",
+    "nuance": "Rustic describes things made in a simple, plain or rural style, such as country furniture, food or architecture. It can be affectionate, suggesting charm and honest simplicity, or condescending, suggesting something crude or unsophisticated. Art and architecture writers use it for rough stone or unfinished wood, so check the context.",
+    "everyday": "country-style",
+    "examples": [
+      {
+        "text": "The restaurant served rustic bread and thick soup in plain bowls, with an open fire and wooden tables.",
+        "form": "rustic",
+        "setting": "news"
+      },
+      {
+        "text": "I love the rustic look of your kitchen, with the bare beams and the old copper pans on the wall.",
+        "form": "rustic",
+        "setting": "conversation"
+      },
+      {
+        "text": "Eighteenth-century painters idealised rustic life, showing shepherds and farmers as calm figures far from the cities.",
+        "form": "rustic",
+        "setting": "academic"
+      },
+      {
+        "text": "The brochure describes the cottage as rustic, which means it has no central heating and a wood-burning stove.",
+        "form": "rustic",
+        "setting": "formal"
+      },
+      {
+        "text": "The rustic inn had low ceilings, sticky tables and a landlord who knew every farmer in the village by name.",
+        "form": "rustic",
+        "setting": "fiction"
+      },
+      {
+        "text": "Her rustic motifs were drawn from folk embroidery, but she set them in an unmistakably modern grid of colours.",
+        "form": "rustic",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The hotel's ___ charm came from its stone walls, wooden floors and simple furniture, all made by local craftsmen.",
+        "answer": "rustic"
+      },
+      {
+        "text": "Rather than polished marble, the architect chose ___ stone, left rough and uncut to look like the old farm walls.",
+        "answer": "rustic"
+      },
+      {
+        "text": "The painting showed a ___ scene, with haymakers resting under a tree and a dog asleep beside the cart.",
+        "answer": "rustic"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The rustic city was full of glass offices, smart shops and expensive restaurants.",
+        "why": "Rustic describes the simplicity of the countryside, so it cannot describe a busy modern city."
+      },
+      {
+        "text": "The rustic computer was the newest model in the whole office.",
+        "why": "Rustic means simple and traditional in style, the opposite of new technology."
+      }
+    ],
+    "partners": [
+      "rustic charm",
+      "rustic furniture",
+      "rustic cottage",
+      "rustic simplicity"
+    ],
+    "phrases": [
+      "The rustic idyll of...",
+      "Romantic writers praised rustic..."
+    ],
+    "family": [
+      "rusticity",
+      "rusticate"
+    ],
+    "synonyms": [
+      {
+        "word": "country",
+        "vs": "Country is neutral and simple; rustic adds an old-fashioned charm and can sound condescending about people from the countryside."
+      },
+      {
+        "word": "pastoral",
+        "vs": "Pastoral is more literary, often idealising shepherds and open fields; rustic can be plainer and more practical."
+      },
+      {
+        "word": "unpolished",
+        "vs": "Unpolished stresses a lack of finish; rustic describes a simple, traditional style that may be deliberately plain."
+      }
+    ],
+    "antonyms": [
+      "urban",
+      "sophisticated",
+      "refined"
+    ],
+    "confusables": [],
+    "roots": [
+      {
+        "part": "rus",
+        "meaning": "the countryside (Latin)"
+      }
+    ],
+    "siblings": [
+      "rural"
+    ],
+    "tags": [
+      "style"
+    ]
+  },
+  {
+    "id": "ruminate#v",
+    "headword": "ruminate",
+    "pos": "v",
+    "sense": "think deeply and slowly about something",
+    "forms": [
+      "ruminates",
+      "ruminated",
+      "ruminating"
+    ],
+    "definition": "To think about something at length and in depth, often for a long time.",
+    "register": "formal",
+    "nuance": "Ruminate means thinking slowly and at length about a question, memory or problem, usually without reaching a quick answer. It suggests quiet, patient reflection, sometimes a little sad or obsessive. In academic writing it can describe how a writer or character weighs an idea, but it is less precise than analyse, so use it for reflection rather than argument.",
+    "everyday": "think over",
+    "examples": [
+      {
+        "text": "After the interview, Anna sat in the empty cafe, ruminating on the questions she had answered badly.",
+        "form": "ruminating",
+        "setting": "fiction"
+      },
+      {
+        "text": "Stop ruminating about the argument with your brother and just call him tonight.",
+        "form": "ruminating",
+        "setting": "conversation"
+      },
+      {
+        "text": "The essay ruminates on the nature of memory, asking whether a remembered event can ever be recovered reliably.",
+        "form": "ruminates",
+        "setting": "academic"
+      },
+      {
+        "text": "Commentators ruminated for days on why the prime minister had resigned so suddenly, without any clear explanation.",
+        "form": "ruminated",
+        "setting": "news"
+      },
+      {
+        "text": "The board ruminated on the proposal for several weeks before agreeing to a trial in one district.",
+        "form": "ruminated",
+        "setting": "formal"
+      },
+      {
+        "text": "In his later letters, the poet ruminates over his failure to finish the epic, returning to the idea again and again.",
+        "form": "ruminates",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The old professor liked to ___ quietly by the window, turning over a single problem for an entire afternoon.",
+        "answer": "ruminate"
+      },
+      {
+        "text": "Rather than deciding at once, the committee chose to ___ on the evidence for a week before it voted.",
+        "answer": "ruminate"
+      },
+      {
+        "text": "She would ___ for hours over a single line of poetry, trying to hear every shade of its meaning.",
+        "answer": "ruminate"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "After the exam, she ruminated for ten seconds and then went straight to the bus stop.",
+        "why": "Ruminate means thinking deeply and at length, so it cannot describe a brief pause."
+      },
+      {
+        "text": "I ruminated my lunch and then had a long nap in the garden.",
+        "why": "Ruminate means to think at length, or for cows to chew the cud. It does not mean to eat a meal."
+      }
+    ],
+    "partners": [
+      "ruminate on",
+      "ruminate over",
+      "ruminate about",
+      "ruminate for hours"
+    ],
+    "phrases": [
+      "Ruminating on the question, the author...",
+      "It is worth ruminating on..."
+    ],
+    "family": [
+      "rumination",
+      "ruminant",
+      "ruminatively"
+    ],
+    "synonyms": [
+      {
+        "word": "ponder",
+        "vs": "Ponder is a little more deliberate and often leads to a decision; ruminate suggests a longer, looser and sometimes repetitive reflection."
+      },
+      {
+        "word": "contemplate",
+        "vs": "Contemplate can mean looking calmly at something or planning; ruminate suggests turning a worry or idea over and over."
+      },
+      {
+        "word": "mull over",
+        "vs": "Mull over is more casual and common in speech; ruminate is more formal and literary."
+      }
+    ],
+    "antonyms": [
+      "dismiss",
+      "disregard"
+    ],
+    "confusables": [],
+    "roots": [
+      {
+        "part": "rumen",
+        "meaning": "a cow's first stomach, where cud is chewed (Latin)"
+      }
+    ],
+    "siblings": [],
+    "origin": "From Latin ruminari, 'to chew the cud', from rumen, a cow's first stomach.",
+    "tags": [
+      "thought"
+    ]
+  },
+  {
+    "id": "libel#n",
+    "headword": "libel",
+    "pos": "n",
+    "sense": "a false written statement that damages a person's reputation",
+    "forms": [
+      "libels"
+    ],
+    "definition": "A false statement, written or broadcast, that damages the reputation of a real person.",
+    "register": "formal",
+    "nuance": "Libel is the written or broadcast form of defamation: a false statement that damages someone's reputation. It is a legal term as well as an everyday one, and spoken defamation is called slander. Be exact with it, because a harsh criticism that is true is not libel, however unkind it feels.",
+    "everyday": "false smear",
+    "examples": [
+      {
+        "text": "The newspaper paid heavy damages after a court ruled that its article was a libel against the surgeon.",
+        "form": "libel",
+        "setting": "news"
+      },
+      {
+        "text": "Be careful what you post about your boss, because a false claim in writing could count as libel.",
+        "form": "libel",
+        "setting": "conversation"
+      },
+      {
+        "text": "Eighteenth-century pamphlets were a common source of libel, so historians must weigh each attack against other evidence.",
+        "form": "libel",
+        "setting": "academic"
+      },
+      {
+        "text": "The company's lawyers advised that the statement risked a libel claim unless every fact could be proved.",
+        "form": "libel",
+        "setting": "formal"
+      },
+      {
+        "text": "The lonely clerk feared the anonymous letter was a libel against his good name, though no one had signed it.",
+        "form": "libel",
+        "setting": "fiction"
+      },
+      {
+        "text": "Journalists must check every fact, since one careless sentence can lead to a libel case that costs thousands.",
+        "form": "libel",
+        "setting": "news"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The actor sued the magazine for ___, arguing that its false story about his divorce had ruined his reputation.",
+        "answer": "libel"
+      },
+      {
+        "text": "Unlike slander, which is spoken, ___ is a false statement set down in print, on television or online.",
+        "answer": "libel"
+      },
+      {
+        "text": "The court dismissed the claim of ___ because the newspaper proved that every sentence in its article was true.",
+        "answer": "libel"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The farmer's libel was a fine new barn built from red brick and timber.",
+        "why": "Libel is a false, damaging statement about a person. It is not a building."
+      },
+      {
+        "text": "Her harsh but accurate review was a libel, since every word of her criticism was true.",
+        "why": "Libel needs a false statement. Accurate criticism, however harsh, is not libel."
+      }
+    ],
+    "partners": [
+      "commit libel",
+      "a libel case",
+      "a libel action",
+      "libel damages"
+    ],
+    "phrases": [
+      "The article was held to be libel...",
+      "Faced with a threat of libel..."
+    ],
+    "family": [
+      "libellous",
+      "libeller"
+    ],
+    "synonyms": [
+      {
+        "word": "slander",
+        "vs": "Slander is spoken rather than written; libel covers printed, broadcast and online statements."
+      },
+      {
+        "word": "defamation",
+        "vs": "Defamation is the wider legal term for damaging false statements; libel is the written or broadcast form of it."
+      },
+      {
+        "word": "smear",
+        "vs": "A smear is an informal attack, often unfair; libel is a false written statement that damages someone's reputation."
+      }
+    ],
+    "antonyms": [
+      "praise"
+    ],
+    "confusables": [
+      {
+        "word": "liable",
+        "note": "Liable means legally responsible, or likely to. Libel is a false written statement. The two sound alike but mean different things."
+      }
+    ],
+    "roots": [
+      {
+        "part": "libellus",
+        "meaning": "little book, written document (Latin)"
+      }
+    ],
+    "siblings": [],
+    "origin": "From Latin libellus, 'little book', which came to mean a written accusation.",
+    "tags": [
+      "feeling",
+      "society"
+    ]
+  },
+  {
+    "id": "embargo#n",
+    "headword": "embargo",
+    "pos": "n",
+    "sense": "an official ban on trade with a country or on certain goods",
+    "forms": [
+      "embargoes"
+    ],
+    "definition": "An official order that stops trade with a country or prevents certain goods from being sold or shipped.",
+    "register": "formal",
+    "nuance": "Embargo is a formal government ban on trade, often used to press a country to change its behaviour without going to war. It is stronger than a boycott, which is a choice made by people or groups. News and history writing use it for trade sanctions, so be exact: an embargo is an official order, not a personal refusal to buy.",
+    "everyday": "trade ban",
+    "examples": [
+      {
+        "text": "The United States imposed an embargo on the island, so no American company could sell it oil or machinery.",
+        "form": "embargo",
+        "setting": "news"
+      },
+      {
+        "text": "Historians argue that the embargo weakened the economy, but it also gave the regime an excuse to blame outsiders.",
+        "form": "embargo",
+        "setting": "academic"
+      },
+      {
+        "text": "My uncle says the embargo on that country is why the wine he likes has disappeared from every shop.",
+        "form": "embargo",
+        "setting": "conversation"
+      },
+      {
+        "text": "The ministry lifted the embargo on textiles once the two governments had signed the trade agreement.",
+        "form": "embargo",
+        "setting": "formal"
+      },
+      {
+        "text": "Under the embargo, the harbour stood silent, and the merchants watched their ships rot at anchor.",
+        "form": "embargo",
+        "setting": "fiction"
+      },
+      {
+        "text": "Economists disagree about whether an embargo changes policy or simply hurts ordinary people who had no say.",
+        "form": "embargo",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "After the invasion, the Western powers imposed an ___ on oil exports, hoping to force the government to withdraw its troops.",
+        "answer": "embargo"
+      },
+      {
+        "text": "Because the country had broken its treaty, the other states agreed to an ___ that banned all arms sales to it.",
+        "answer": "embargo"
+      },
+      {
+        "text": "The factory closed for months under the ___, since it could no longer buy the metal it needed from abroad.",
+        "answer": "embargo"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The embargo on the new bridge meant that only the mayor was allowed to cross it.",
+        "why": "An embargo is a ban on trade, not a restriction on who may use a place."
+      },
+      {
+        "text": "The customer's refusal to buy the sofa was an embargo that the shop could not overcome.",
+        "why": "A personal refusal to buy is a boycott. An embargo is an official ban."
+      }
+    ],
+    "partners": [
+      "impose an embargo",
+      "lift an embargo",
+      "a trade embargo",
+      "an arms embargo"
+    ],
+    "phrases": [
+      "The embargo was imposed in response to...",
+      "Lifting the embargo would..."
+    ],
+    "family": [],
+    "synonyms": [
+      {
+        "word": "boycott",
+        "vs": "A boycott is a choice by people or groups to refuse to buy or deal; an embargo is an official ban imposed by a government."
+      },
+      {
+        "word": "sanction",
+        "vs": "Sanctions are a wider set of penalties that may include an embargo; they can also target individuals or banks."
+      }
+    ],
+    "antonyms": [
+      "free trade"
+    ],
+    "confusables": [],
+    "roots": [],
+    "siblings": [],
+    "tags": [
+      "society"
+    ]
+  },
+  {
+    "id": "theocracy#n",
+    "headword": "theocracy",
+    "pos": "n",
+    "sense": "government by religious leaders in the name of a god",
+    "forms": [
+      "theocracies"
+    ],
+    "definition": "A system of government in which religious leaders rule in the name of a god.",
+    "register": "formal",
+    "nuance": "Theocracy describes a state whose laws and rulers rest on religious authority, so that religious leaders hold political power. Historians use it neutrally, but commentators often use it critically, since it implies no separation between religion and the state. Do not use it as a loose insult for any religious influence on politics.",
+    "everyday": "rule by priests",
+    "examples": [
+      {
+        "text": "For centuries the city was a theocracy, governed by a council of clerics who claimed to speak for God.",
+        "form": "theocracy",
+        "setting": "academic"
+      },
+      {
+        "text": "Protesters accused the government of creating a theocracy after the new law placed religious courts above civil ones.",
+        "form": "theocracy",
+        "setting": "news"
+      },
+      {
+        "text": "Some historians call Calvinist Geneva a theocracy, though others stress the role of its elected magistrates.",
+        "form": "theocracy",
+        "setting": "academic"
+      },
+      {
+        "text": "My friend says the club is a theocracy, because only the oldest members are allowed to make the rules.",
+        "form": "theocracy",
+        "setting": "conversation"
+      },
+      {
+        "text": "In the novel, the high priest rules the island as a theocracy, and every law is said to come from the sea god.",
+        "form": "theocracy",
+        "setting": "fiction"
+      },
+      {
+        "text": "The constitution forbids any theocracy and guarantees freedom of belief for every citizen.",
+        "form": "theocracy",
+        "setting": "formal"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "Under the ___, the council of priests made every law, claiming that each decision came directly from the god they served.",
+        "answer": "theocracy"
+      },
+      {
+        "text": "Unlike a secular state, the old kingdom was a ___ in which the ruling family also held the title of high priest.",
+        "answer": "theocracy"
+      },
+      {
+        "text": "The rebels wanted a democracy, not a ___ in which religious leaders chose the rulers and judged every case.",
+        "answer": "theocracy"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The theocracy of the rainforest meant that no two trees were allowed to grow close together.",
+        "why": "Theocracy means government by religious rule. It cannot describe how trees are spaced."
+      },
+      {
+        "text": "Since the new chief executive makes every decision alone, the company is now a theocracy.",
+        "why": "Rule by one person is an autocracy. A theocracy is rule grounded in religious authority."
+      }
+    ],
+    "partners": [
+      "establish a theocracy",
+      "a strict theocracy",
+      "a medieval theocracy",
+      "a fragile theocracy"
+    ],
+    "phrases": [
+      "Critics warned that the reform would lead to theocracy...",
+      "The regime moved step by step towards theocracy..."
+    ],
+    "family": [
+      "theocratic",
+      "theocrat"
+    ],
+    "synonyms": [
+      {
+        "word": "hierocracy",
+        "vs": "Hierocracy is an older, rarer word for rule by priests; theocracy is the usual term and includes rule in a god's name."
+      },
+      {
+        "word": "autocracy",
+        "vs": "Autocracy is rule by one person with unlimited power; theocracy is rule by religious authority, though a religious leader may also hold absolute power."
+      }
+    ],
+    "antonyms": [
+      "secularism"
+    ],
+    "confusables": [
+      {
+        "word": "democracy",
+        "note": "Democracy means rule by the people, usually through elections. Theocracy means rule based on religious authority. Both end in -cracy."
+      }
+    ],
+    "roots": [
+      {
+        "part": "theos",
+        "meaning": "god (Greek)"
+      },
+      {
+        "part": "kratos",
+        "meaning": "power, rule (Greek)"
+      }
+    ],
+    "siblings": [
+      "theology",
+      "democracy",
+      "autocracy",
+      "bureaucracy"
+    ],
+    "origin": "From Greek theos (god) and kratos (rule), so 'rule of God'.",
+    "tags": [
+      "society"
+    ]
+  },
+  {
+    "id": "endemic#adj",
+    "headword": "endemic",
+    "pos": "adj",
+    "sense": "regularly found in a particular place or group",
+    "forms": [],
+    "definition": "Regularly found in, or native to, a particular area, place or group of people.",
+    "register": "formal",
+    "nuance": "Endemic describes something always present in a place or group, or that belongs there naturally. It is used for plants and animals found in one region, for diseases that persist in an area, and for problems built into a system. Because it is a strong word for widespread problems, do not use it for an occasional issue.",
+    "everyday": "always present",
+    "examples": [
+      {
+        "text": "Corruption was endemic in the port, so almost every official expected a bribe before stamping a single document.",
+        "form": "endemic",
+        "setting": "academic"
+      },
+      {
+        "text": "Malaria remains endemic in parts of central Africa, where it still affects millions of people each year.",
+        "form": "endemic",
+        "setting": "news"
+      },
+      {
+        "text": "The authors argue that inequality in the region is not accidental but endemic, built into land ownership for centuries.",
+        "form": "endemic",
+        "setting": "academic"
+      },
+      {
+        "text": "Late trains are endemic on this line, so I always leave an hour early now.",
+        "form": "endemic",
+        "setting": "conversation"
+      },
+      {
+        "text": "The orchid is endemic to a single mountain valley, and the botanist had travelled three days to see it.",
+        "form": "endemic",
+        "setting": "fiction"
+      },
+      {
+        "text": "The inspectors reported that delays had become endemic, affecting almost every case the court had heard this year.",
+        "form": "endemic",
+        "setting": "formal"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The island's plants are so unusual that many species are ___ there, found nowhere else on earth.",
+        "answer": "endemic"
+      },
+      {
+        "text": "Years of poor planning had made overcrowding ___ in the prison, a permanent feature rather than a short-term problem.",
+        "answer": "endemic"
+      },
+      {
+        "text": "The disease was ___ in the valley, present in some form every year, though it rarely spread to the cities.",
+        "answer": "endemic"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The endemic storm arrived suddenly in the afternoon and lasted just one hour.",
+        "why": "Endemic describes something permanently present in a place, not a sudden, short event."
+      },
+      {
+        "text": "The endemic error in the report was a one-off, quickly spotted and corrected.",
+        "why": "An endemic problem is widespread and recurring, so a one-off error cannot be endemic."
+      }
+    ],
+    "partners": [
+      "endemic corruption",
+      "endemic poverty",
+      "endemic disease",
+      "become endemic",
+      "endemic to"
+    ],
+    "phrases": [
+      "Such problems are endemic to...",
+      "What was once endemic..."
+    ],
+    "family": [
+      "endemism",
+      "endemically"
+    ],
+    "synonyms": [
+      {
+        "word": "native",
+        "vs": "Native describes where something originally comes from; endemic adds that it is found only or mainly there."
+      },
+      {
+        "word": "widespread",
+        "vs": "Widespread stresses how far something spreads; endemic stresses that it is always present in a place or group."
+      },
+      {
+        "word": "chronic",
+        "vs": "Chronic describes something long-lasting and persistent; endemic describes something common throughout a place or group."
+      }
+    ],
+    "antonyms": [
+      "sporadic",
+      "occasional"
+    ],
+    "confusables": [
+      {
+        "word": "epidemic",
+        "note": "An epidemic is a sudden outbreak that spreads quickly. Endemic means always present in one place. Both come from Greek demos, people."
+      }
+    ],
+    "roots": [
+      {
+        "part": "en-",
+        "meaning": "in (Greek)"
+      },
+      {
+        "part": "demos",
+        "meaning": "people, district (Greek)"
+      }
+    ],
+    "siblings": [
+      "epidemic",
+      "pandemic",
+      "demography",
+      "democracy"
+    ],
+    "origin": "From Greek endemos, 'native', from en (in) and demos (people, district).",
+    "tags": [
+      "degree"
+    ]
+  },
+  {
+    "id": "subside#v",
+    "headword": "subside",
+    "pos": "v",
+    "sense": "become less strong or die down",
+    "forms": [
+      "subsides",
+      "subsided",
+      "subsiding"
+    ],
+    "definition": "To become less strong, less intense or less violent, or to sink to a lower level.",
+    "register": "formal",
+    "nuance": "Subside describes something, such as a storm, anger, a crisis or a noise, that gradually becomes weaker or quieter. It often implies calm after a period of strong feeling or action. Academic writers use it of unrest, debate or inflation; for the physical sense of ground sinking, subside is correct but less common.",
+    "everyday": "die down",
+    "examples": [
+      {
+        "text": "The protests subsided after the government agreed to review the tax, and the streets were quiet by evening.",
+        "form": "subsided",
+        "setting": "news"
+      },
+      {
+        "text": "Wait for the rain to subside, then we can walk down to the shop.",
+        "form": "subside",
+        "setting": "conversation"
+      },
+      {
+        "text": "Once the initial excitement subsided, researchers began to question whether the early results could be replicated.",
+        "form": "subsided",
+        "setting": "academic"
+      },
+      {
+        "text": "Her anger subsided as quickly as it had flared, and she laughed at her own temper over breakfast.",
+        "form": "subsided",
+        "setting": "fiction"
+      },
+      {
+        "text": "Inflation is expected to subside next year, although the central bank warns that prices may stay high.",
+        "form": "subside",
+        "setting": "formal"
+      },
+      {
+        "text": "Ground in the valley began to subside as the water table fell, cracking several of the old farm buildings.",
+        "form": "subside",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "After the fierce arguments of the first week, the tension in the meeting began to ___, and people spoke more calmly.",
+        "answer": "subside"
+      },
+      {
+        "text": "Doctors hope the fever will ___ within a few days, once the course of antibiotics has taken effect.",
+        "answer": "subside"
+      },
+      {
+        "text": "The panic in the market began to ___ once the bank announced it had enough money to cover its losses.",
+        "answer": "subside"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The team subsided the ball into the net, scoring a goal in the final minute.",
+        "why": "Subside means to lessen or sink. It cannot mean to put a ball into a net."
+      },
+      {
+        "text": "Her enthusiasm subsided by growing louder each day.",
+        "why": "Subside means to lessen. Growing louder is the opposite."
+      }
+    ],
+    "partners": [
+      "subside gradually",
+      "the storm subsided",
+      "fears subside",
+      "subside into silence"
+    ],
+    "phrases": [
+      "Once the crisis subsides...",
+      "As the debate subsides..."
+    ],
+    "family": [
+      "subsidence"
+    ],
+    "synonyms": [
+      {
+        "word": "abate",
+        "vs": "Abate is formal and often used for a storm, a fever or a feeling; subside is more general and can also describe ground sinking."
+      },
+      {
+        "word": "ease",
+        "vs": "Ease is simpler and more everyday, and describes pressure or pain easing; subside suggests a clearer and more complete calming."
+      },
+      {
+        "word": "wane",
+        "vs": "Wane describes a gradual decline in strength or popularity, often over a long time; subside suggests calming after a peak."
+      }
+    ],
+    "antonyms": [
+      "escalate",
+      "intensify"
+    ],
+    "confusables": [
+      {
+        "word": "subsidise",
+        "note": "To subsidise is to pay part of the cost of something. Subside means to become calmer or to sink."
+      }
+    ],
+    "roots": [
+      {
+        "part": "sub-",
+        "meaning": "under, down (Latin)"
+      },
+      {
+        "part": "sidere",
+        "meaning": "to sink, settle (Latin)"
+      }
+    ],
+    "siblings": [
+      "subsidy",
+      "subsidiary"
+    ],
+    "tags": [
+      "change"
+    ]
+  },
+  {
+    "id": "contrition#n",
+    "headword": "contrition",
+    "pos": "n",
+    "sense": "deep regret for having done wrong",
+    "forms": [],
+    "definition": "A deep sense of sorrow and regret for something wrong that one has done.",
+    "register": "formal",
+    "nuance": "Contrition is sincere regret for one's own wrongdoing, usually with a wish to put it right. It is a formal word, often used for religious confession, legal sentencing and public apology. Writers use it to judge whether a person's sorrow seems genuine, so it is stronger than embarrassment and more serious than a polite apology.",
+    "everyday": "real regret",
+    "examples": [
+      {
+        "text": "The defendant showed no contrition in court, smiling as the judge described the damage his fraud had caused.",
+        "form": "contrition",
+        "setting": "news"
+      },
+      {
+        "text": "Medieval confession manuals taught that true contrition, not fear of punishment alone, was needed for forgiveness.",
+        "form": "contrition",
+        "setting": "academic"
+      },
+      {
+        "text": "Look, I can see you feel some contrition, but saying sorry once is not enough.",
+        "form": "contrition",
+        "setting": "conversation"
+      },
+      {
+        "text": "The tribunal took into account the minister's contrition and his full cooperation with the inquiry when it set the sentence.",
+        "form": "contrition",
+        "setting": "formal"
+      },
+      {
+        "text": "Her face softened with contrition as she handed back the stolen ring and begged her sister's forgiveness.",
+        "form": "contrition",
+        "setting": "fiction"
+      },
+      {
+        "text": "Critics doubted the author's contrition, since the memoir still defended the decisions that had hurt so many people.",
+        "form": "contrition",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The politician's apology sounded empty, and his lack of real ___ made the crowd even angrier at his excuses.",
+        "answer": "contrition"
+      },
+      {
+        "text": "Her ___ was obvious: she kept apologising, offered to repay every penny, and could not look at the people she had let down.",
+        "answer": "contrition"
+      },
+      {
+        "text": "Judges often look for ___ when deciding how lenient to be, since sincere sorrow can reduce a sentence.",
+        "answer": "contrition"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "After the exam, Ben felt contrition about the weather and the long bus queue.",
+        "why": "Contrition is regret for one's own wrongdoing, so it cannot be about the weather."
+      },
+      {
+        "text": "The contrition between the two buildings was striking, since one was old and the other brand new.",
+        "why": "Contrition means regret for wrongdoing. Contrast is the word for a difference between things."
+      }
+    ],
+    "partners": [
+      "show contrition",
+      "deep contrition",
+      "public contrition",
+      "genuine contrition"
+    ],
+    "phrases": [
+      "Only genuine contrition...",
+      "His public contrition, though..."
+    ],
+    "family": [
+      "contrite",
+      "contritely"
+    ],
+    "synonyms": [
+      {
+        "word": "remorse",
+        "vs": "Remorse is the feeling of guilt over a wrong; contrition adds an active wish to put it right, and is more formal."
+      },
+      {
+        "word": "penitence",
+        "vs": "Penitence is a religious or formal word for sorrow shown through penance; contrition can be religious or simply sincere regret."
+      },
+      {
+        "word": "regret",
+        "vs": "Regret is wider and milder, often about something you wish had gone differently; contrition is about wrongdoing you have committed."
+      }
+    ],
+    "antonyms": [
+      "defiance",
+      "impenitence"
+    ],
+    "confusables": [
+      {
+        "word": "contrast",
+        "note": "Contrast is a difference between things. Contrition is regret for wrongdoing."
+      }
+    ],
+    "roots": [],
+    "siblings": [],
+    "origin": "From Latin contritio, 'a crushing or grinding', from conterere, to crush.",
+    "tags": [
+      "feeling"
+    ]
+  },
+  {
+    "id": "plausibly#adv",
+    "headword": "plausibly",
+    "pos": "adv",
+    "sense": "in a way that seems likely to be true",
+    "forms": [],
+    "definition": "In a way that seems reasonable and likely to be true, though not yet proved.",
+    "register": "formal",
+    "nuance": "Plausibly means in a way that sounds believable, though it may later turn out to be false. It is a hedging word, useful for presenting an explanation or argument that is credible but not yet tested. Learners often use probably instead, but plausibly is precise about how a claim seems to a reader.",
+    "everyday": "convincingly",
+    "examples": [
+      {
+        "text": "The senator spoke plausibly about jobs and taxes, so many voters did not notice that his figures were wrong.",
+        "form": "plausibly",
+        "setting": "news"
+      },
+      {
+        "text": "The author plausibly argues that the revolution was driven by debt rather than ideology, though the evidence is thin.",
+        "form": "plausibly",
+        "setting": "academic"
+      },
+      {
+        "text": "He could plausibly say he was at the library, but the cinema ticket in his pocket says otherwise.",
+        "form": "plausibly",
+        "setting": "conversation"
+      },
+      {
+        "text": "The stranger explained the missing letters so plausibly that Inspector Hale almost forgot to check the postmark.",
+        "form": "plausibly",
+        "setting": "fiction"
+      },
+      {
+        "text": "The proposal can plausibly be expected to cut waiting times, provided that staffing levels are maintained.",
+        "form": "plausibly",
+        "setting": "formal"
+      },
+      {
+        "text": "A plausibly reconstructed diet explains the skeleton's wear, although no direct evidence of food survives.",
+        "form": "plausibly",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The witness described the events ___, with a clear timeline and details that fitted the other evidence, so the jury believed her.",
+        "answer": "plausibly"
+      },
+      {
+        "text": "The theory explains the fossils ___, but it still needs testing against the rock layers in another valley.",
+        "answer": "plausibly"
+      },
+      {
+        "text": "Rather than lying outright, the spokesman ___ denied the report, choosing words that sounded reasonable but avoided the facts.",
+        "answer": "plausibly"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The rain fell plausibly all afternoon, so we stayed indoors and read our books.",
+        "why": "Plausibly is about how believable a claim sounds, not about how often or how hard something happens."
+      },
+      {
+        "text": "She plausibly ran the marathon in under three hours, and the timing officials confirmed it.",
+        "why": "Once evidence confirms a claim, it is simply true. Plausibly describes a claim that only sounds believable."
+      }
+    ],
+    "partners": [
+      "plausibly argue",
+      "plausibly explain",
+      "plausibly claim",
+      "plausibly suggest"
+    ],
+    "phrases": [
+      "It could plausibly be argued that...",
+      "One might plausibly suggest that..."
+    ],
+    "family": [
+      "plausible",
+      "plausibility"
+    ],
+    "synonyms": [
+      {
+        "word": "credibly",
+        "vs": "Credibly is close in meaning and more formal; plausibly stresses that something sounds reasonable, even if doubt remains."
+      },
+      {
+        "word": "convincingly",
+        "vs": "Convincingly means the case is actually persuasive; plausibly means it sounds believable, though it may not persuade everyone."
+      }
+    ],
+    "antonyms": [
+      "implausibly",
+      "unconvincingly"
+    ],
+    "confusables": [
+      {
+        "word": "possibly",
+        "note": "Possibly means it might happen. Plausibly means it sounds believable. Something can be possible without being plausible."
+      }
+    ],
+    "roots": [
+      {
+        "part": "plaudere",
+        "meaning": "to applaud, to approve (Latin)"
+      }
+    ],
+    "siblings": [
+      "applaud",
+      "plaudit"
+    ],
+    "origin": "From Latin plausibilis, 'worthy of applause', from plaudere, to applaud.",
+    "tags": [
+      "hedging"
+    ]
+  },
+  {
+    "id": "rapprochement#n",
+    "headword": "rapprochement",
+    "pos": "n",
+    "sense": "the restoring of friendly relations after hostility",
+    "forms": [
+      "rapprochements"
+    ],
+    "definition": "The re-establishment of friendly relations between two countries or people who had been hostile.",
+    "register": "formal",
+    "nuance": "Rapprochement describes a careful move back towards friendship after a period of hostility, especially between nations, though it can also describe families or rivals. It usually refers to a gradual, mutual process rather than a single event. News and diplomatic writing use it when relations have really improved, not for a simple truce.",
+    "everyday": "making up",
+    "examples": [
+      {
+        "text": "After decades of hostility, the two governments began a cautious rapprochement, reopening embassies and talking about trade.",
+        "form": "rapprochement",
+        "setting": "news"
+      },
+      {
+        "text": "Historians date the rapprochement between the two countries to the early 1970s, when diplomats first met in secret.",
+        "form": "rapprochement",
+        "setting": "academic"
+      },
+      {
+        "text": "My parents had not spoken for years, but the wedding started a rapprochement that surprised everyone.",
+        "form": "rapprochement",
+        "setting": "conversation"
+      },
+      {
+        "text": "The ambassador welcomed the rapprochement and promised that the embassy would work with the new government.",
+        "form": "rapprochement",
+        "setting": "formal"
+      },
+      {
+        "text": "The old rivals met at the harbour, and their quiet rapprochement began with a shared cigarette and a sheepish smile.",
+        "form": "rapprochement",
+        "setting": "fiction"
+      },
+      {
+        "text": "Any rapprochement between the two parties will depend on whether each accepts the other's version of the past.",
+        "form": "rapprochement",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The peace talks led to a slow ___ between the neighbouring states, with visits, joint trade and a shared fund for the river.",
+        "answer": "rapprochement"
+      },
+      {
+        "text": "Hopes for a ___ faded after the border shooting, and the two leaders cancelled their planned summit.",
+        "answer": "rapprochement"
+      },
+      {
+        "text": "After years of quarrels, the brothers' ___ began when they finally sat down together to talk about their father's will.",
+        "answer": "rapprochement"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The rapprochement between the two skaters was a dramatic new jump that won them gold.",
+        "why": "Rapprochement is about restoring friendship. It is not a physical move in sport."
+      },
+      {
+        "text": "The rapprochement between the candidates made the debate fiercer than ever.",
+        "why": "Rapprochement means reconciliation, so a fiercer debate shows the opposite."
+      }
+    ],
+    "partners": [
+      "a cautious rapprochement",
+      "seek rapprochement",
+      "a rapprochement with",
+      "diplomatic rapprochement"
+    ],
+    "phrases": [
+      "Any rapprochement between... would require...",
+      "The first signs of rapprochement..."
+    ],
+    "family": [],
+    "synonyms": [
+      {
+        "word": "reconciliation",
+        "vs": "Reconciliation is the wider word for restoring friendship between any people; rapprochement is often used for cautious, partial moves in diplomacy."
+      },
+      {
+        "word": "detente",
+        "vs": "Detente is an easing of tension between rival powers; rapprochement goes further, towards friendship and co-operation."
+      }
+    ],
+    "antonyms": [
+      "estrangement",
+      "rupture"
+    ],
+    "confusables": [
+      {
+        "word": "rapport",
+        "note": "Rapport is a good understanding between people. Rapprochement is the process of becoming friendly again after conflict."
+      }
+    ],
+    "roots": [
+      {
+        "part": "rapprocher",
+        "meaning": "to bring close again (French)"
+      }
+    ],
+    "siblings": [
+      "approach",
+      "approximate"
+    ],
+    "origin": "From French rapprocher, 'to bring close again', from re- (again) and approcher (to approach).",
+    "tags": [
+      "society"
+    ]
+  },
+  {
+    "id": "reticent#adj",
+    "headword": "reticent",
+    "pos": "adj",
+    "sense": "reluctant to say much or reveal feelings",
+    "forms": [],
+    "definition": "Unwilling to speak openly about one's thoughts, feelings or plans.",
+    "register": "formal",
+    "nuance": "Reticent describes someone who holds back, speaking little or revealing little, out of caution, shyness or discretion. It is more neutral than secretive, which implies hiding something. News and historical writing often describe officials or witnesses who avoid full answers, so the word can be neutral or critical depending on context.",
+    "everyday": "quiet about",
+    "examples": [
+      {
+        "text": "The director was reticent about the budget, saying only that the figures were still being reviewed.",
+        "form": "reticent",
+        "setting": "news"
+      },
+      {
+        "text": "I am a bit reticent about sharing my exam scores, so let's talk about something else.",
+        "form": "reticent",
+        "setting": "conversation"
+      },
+      {
+        "text": "Early witnesses were reticent about their political views, which makes the archive difficult to interpret.",
+        "form": "reticent",
+        "setting": "academic"
+      },
+      {
+        "text": "The applicant was reticent in the interview and gave short answers, though his written work was excellent.",
+        "form": "reticent",
+        "setting": "formal"
+      },
+      {
+        "text": "Edith was reticent at dinner, passing the salt and nodding, though her eyes missed nothing in the room.",
+        "form": "reticent",
+        "setting": "fiction"
+      },
+      {
+        "text": "Scholars have noted that the poet was reticent about his personal life, preferring to let the poems speak.",
+        "form": "reticent",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The minister was ___ about the cause of the delay, giving only vague hints and refusing to name anyone responsible.",
+        "answer": "reticent"
+      },
+      {
+        "text": "After the scandal, the company's chairman became ___, avoiding the press and answering questions in one short sentence.",
+        "answer": "reticent"
+      },
+      {
+        "text": "Although ___ in company, she wrote with startling frankness, filling her diary with thoughts she never spoke aloud.",
+        "answer": "reticent"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The reticent crowd roared with delight as the band began to play.",
+        "why": "Reticent describes someone who holds back. It does not describe a crowd cheering loudly."
+      },
+      {
+        "text": "Her reticent generosity gave away every penny she had in the first week.",
+        "why": "Reticent is about holding back words or feelings, so it cannot describe lavish giving."
+      }
+    ],
+    "partners": [
+      "reticent about",
+      "publicly reticent",
+      "reticent officials",
+      "a reticent manner"
+    ],
+    "phrases": [
+      "Officials remained reticent...",
+      "Reticent about his past, the..."
+    ],
+    "family": [
+      "reticence",
+      "reticently"
+    ],
+    "synonyms": [
+      {
+        "word": "reserved",
+        "vs": "Reserved is a gentler, everyday word for someone who does not show feelings easily; reticent suggests a deliberate reluctance to speak."
+      },
+      {
+        "word": "taciturn",
+        "vs": "Taciturn describes a person who is habitually silent by temperament; reticent can describe a choice in one particular situation."
+      },
+      {
+        "word": "guarded",
+        "vs": "Guarded suggests self-protection and caution; reticent is more about not saying much."
+      }
+    ],
+    "antonyms": [
+      "forthcoming",
+      "candid",
+      "outspoken"
+    ],
+    "confusables": [
+      {
+        "word": "reluctant",
+        "note": "Reluctant means unwilling to do something. Reticent is about speaking or revealing little, though the two often overlap."
+      }
+    ],
+    "roots": [
+      {
+        "part": "tacere",
+        "meaning": "to be silent (Latin)"
+      }
+    ],
+    "siblings": [
+      "taciturn",
+      "tacit"
+    ],
+    "tags": [
+      "language"
+    ]
+  },
+  {
+    "id": "impartial#adj",
+    "headword": "impartial",
+    "pos": "adj",
+    "sense": "fair and not favouring one side",
+    "forms": [],
+    "definition": "Not favouring one side or person above another, and judging fairly.",
+    "register": "formal",
+    "nuance": "Impartial describes someone who judges or treats people fairly, without bias or personal interest. It is the usual word for judges, referees, reporters and researchers who are expected to be neutral. Writers use it to claim objectivity, so use it only when the process really was fair, and note any remaining bias.",
+    "everyday": "fair-minded",
+    "examples": [
+      {
+        "text": "The mediator was impartial, listening to both families and refusing to take sides in the dispute over the farm.",
+        "form": "impartial",
+        "setting": "news"
+      },
+      {
+        "text": "An impartial reading of the sources shows that both governments made serious errors during the crisis.",
+        "form": "impartial",
+        "setting": "academic"
+      },
+      {
+        "text": "Ask Sam, because she is impartial and won't just tell you what you want to hear.",
+        "form": "impartial",
+        "setting": "conversation"
+      },
+      {
+        "text": "Members of the panel must be impartial, and any member with a financial interest must declare it at once.",
+        "form": "impartial",
+        "setting": "formal"
+      },
+      {
+        "text": "The old judge had an impartial face, neither kind nor cruel, as he weighed the evidence against the boy.",
+        "form": "impartial",
+        "setting": "fiction"
+      },
+      {
+        "text": "Historians strive to be impartial, but the choice of which documents to study always reflects some judgement.",
+        "form": "impartial",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The referee must be ___, applying the same rules to both teams whatever the crowd is shouting.",
+        "answer": "impartial"
+      },
+      {
+        "text": "A judge who is ___ must not hear a case in which her own family is involved, even if she believes she is fair.",
+        "answer": "impartial"
+      },
+      {
+        "text": "The newspaper promised an ___ account of the strike, giving equal space to the union and to the company.",
+        "answer": "impartial"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The impartial coach picked only his own son for every match, to be fair to the team.",
+        "why": "Impartial means treating everyone equally, so favouring one's own son is the opposite."
+      },
+      {
+        "text": "The impartial shop assistant recommended only the most expensive coats, to help the owner's sales.",
+        "why": "Impartial means without bias. Recommending only the costliest coats for the owner shows bias."
+      }
+    ],
+    "partners": [
+      "an impartial judge",
+      "impartial advice",
+      "an impartial observer",
+      "remain impartial"
+    ],
+    "phrases": [
+      "An impartial assessment of... shows...",
+      "Ideally the court would be impartial..."
+    ],
+    "family": [
+      "impartiality",
+      "impartially"
+    ],
+    "synonyms": [
+      {
+        "word": "neutral",
+        "vs": "Neutral describes someone who takes no side at all; impartial describes someone who judges by fair standards even while holding a view."
+      },
+      {
+        "word": "unbiased",
+        "vs": "Unbiased is more about the absence of prejudice in a study or report; impartial is about a person's fair conduct in judging."
+      },
+      {
+        "word": "objective",
+        "vs": "Objective focuses on facts and evidence without emotion; impartial focuses on treating each party equally."
+      }
+    ],
+    "antonyms": [
+      "biased",
+      "partisan",
+      "prejudiced"
+    ],
+    "confusables": [
+      {
+        "word": "partial",
+        "note": "Partial means incomplete, or favouring one side. Impartial means fair. Partial is close to the opposite of impartial."
+      }
+    ],
+    "roots": [
+      {
+        "part": "in-",
+        "meaning": "not (Latin)"
+      },
+      {
+        "part": "pars",
+        "meaning": "part, side (Latin)"
+      }
+    ],
+    "siblings": [
+      "partial",
+      "partisan"
+    ],
+    "tags": [
+      "ethics"
+    ]
+  },
+  {
+    "id": "imperialism#n",
+    "headword": "imperialism",
+    "pos": "n",
+    "sense": "a country extending its power over other lands",
+    "forms": [],
+    "definition": "The practice of extending a nation's power and control over other countries or peoples.",
+    "register": "formal",
+    "nuance": "Imperialism means one country taking political, economic or military control of other territories, often for profit or prestige. Historians use it as a critical term, but they also debate it, so use it to describe actual policies with evidence. Do not use it for any strong exercise of power, since the word refers specifically to empire-building.",
+    "everyday": "empire-building",
+    "examples": [
+      {
+        "text": "Critics of the company argued that its mines and railways were a form of economic imperialism, enriching the capital at the colony's expense.",
+        "form": "imperialism",
+        "setting": "academic"
+      },
+      {
+        "text": "Historians disagree about whether nineteenth-century imperialism was driven by economic interests or by national prestige.",
+        "form": "imperialism",
+        "setting": "academic"
+      },
+      {
+        "text": "Honestly, the way the film treats the villagers feels like imperialism all over again.",
+        "form": "imperialism",
+        "setting": "conversation"
+      },
+      {
+        "text": "The conference condemned imperialism in all its forms and called for the self-determination of every people.",
+        "form": "imperialism",
+        "setting": "formal"
+      },
+      {
+        "text": "The schoolmaster's map, coloured in three shades, showed how far the empires of his youth had reached through imperialism.",
+        "form": "imperialism",
+        "setting": "fiction"
+      },
+      {
+        "text": "Protesters carried banners denouncing imperialism, linking the old empires to present-day trade deals.",
+        "form": "imperialism",
+        "setting": "news"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The old empire justified its ___ by claiming it was bringing civilisation to the lands it had conquered.",
+        "answer": "imperialism"
+      },
+      {
+        "text": "Many nationalist leaders in the twentieth century campaigned against ___, demanding that colonies be allowed to govern themselves.",
+        "answer": "imperialism"
+      },
+      {
+        "text": "Economic ___, in which powerful nations controlled the trade and wealth of weaker ones, can outlast the flag by decades.",
+        "answer": "imperialism"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "Imperialism in the school means that the head teacher must approve every new timetable.",
+        "why": "Imperialism means a nation extending control over other lands, not one person's authority within an institution."
+      },
+      {
+        "text": "The imperialism of the royal palace was grand, with gold ceilings and fine marble halls.",
+        "why": "Imperialism names a policy of expanding power over other lands. Grand buildings are described as imperial."
+      }
+    ],
+    "partners": [
+      "economic imperialism",
+      "cultural imperialism",
+      "resist imperialism",
+      "nineteenth-century imperialism"
+    ],
+    "phrases": [
+      "Critics describe the policy as imperialism...",
+      "The legacy of imperialism..."
+    ],
+    "family": [
+      "imperialist",
+      "imperialistic",
+      "imperial"
+    ],
+    "synonyms": [
+      {
+        "word": "colonialism",
+        "vs": "Colonialism is the settlement and control of a territory; imperialism is the wider policy of power over other lands, through trade or influence."
+      },
+      {
+        "word": "expansionism",
+        "vs": "Expansionism is the general drive to enlarge territory; imperialism is more specific, usually about control of other peoples."
+      }
+    ],
+    "antonyms": [
+      "decolonisation",
+      "self-determination"
+    ],
+    "confusables": [
+      {
+        "word": "imperious",
+        "note": "Imperious means bossy or domineering in manner. Imperialism is a political policy of extending power over other lands."
+      }
+    ],
+    "roots": [
+      {
+        "part": "imperium",
+        "meaning": "supreme power, command (Latin)"
+      }
+    ],
+    "siblings": [
+      "empire",
+      "emperor",
+      "imperative"
+    ],
+    "origin": "From Latin imperium, 'supreme power or command'.",
+    "tags": [
+      "society"
+    ]
+  },
+  {
+    "id": "incremental#adj",
+    "headword": "incremental",
+    "pos": "adj",
+    "sense": "increasing by small, regular steps",
+    "forms": [],
+    "definition": "Happening or increasing in small, gradual steps, one after another.",
+    "register": "formal",
+    "nuance": "Incremental describes change made in small, measured steps rather than in one large jump. It is neutral in most uses but can be critical, suggesting a reform is too timid. Policy and academic writing use it for budgets, learning and theory building, and it pairs well with approach and change.",
+    "everyday": "step by step",
+    "examples": [
+      {
+        "text": "Rather than a sudden reform, the council chose incremental changes, adding one new bus route each year.",
+        "form": "incremental",
+        "setting": "news"
+      },
+      {
+        "text": "Scientific knowledge usually advances through incremental steps, with each study refining the work of the last.",
+        "form": "incremental",
+        "setting": "academic"
+      },
+      {
+        "text": "It is not a big revolution, just some incremental improvements to the app, but they add up.",
+        "form": "incremental",
+        "setting": "conversation"
+      },
+      {
+        "text": "The department will adopt an incremental approach to budget changes, phasing in new costs over three years.",
+        "form": "incremental",
+        "setting": "formal"
+      },
+      {
+        "text": "Her recovery was incremental, a little more strength each morning, until one day she walked to the gate alone.",
+        "form": "incremental",
+        "setting": "fiction"
+      },
+      {
+        "text": "The author treats the theory as incremental, a series of small extensions to earlier models rather than a clean break.",
+        "form": "incremental",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "Because the government feared a backlash, it chose ___ reform, changing one rule at a time over a decade rather than rewriting the whole system.",
+        "answer": "incremental"
+      },
+      {
+        "text": "Improvements to the design came in ___ steps, with each small change tested and approved before the next stage.",
+        "answer": "incremental"
+      },
+      {
+        "text": "Rather than one big leap, the team made ___ gains, adding a few percentage points to its results each quarter.",
+        "answer": "incremental"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The incremental earthquake shook the town so violently that every window broke at once.",
+        "why": "Incremental describes gradual steps, so a sudden violent event cannot be incremental."
+      },
+      {
+        "text": "He made an incremental decision to resign, announcing it in a single dramatic speech.",
+        "why": "Incremental means small steps. A single dramatic announcement is the opposite."
+      }
+    ],
+    "partners": [
+      "incremental change",
+      "incremental progress",
+      "incremental improvements",
+      "incremental steps",
+      "incremental approach"
+    ],
+    "phrases": [
+      "The gains were incremental rather than transformative...",
+      "An incremental approach to..."
+    ],
+    "family": [
+      "increment",
+      "incrementally"
+    ],
+    "synonyms": [
+      {
+        "word": "gradual",
+        "vs": "Gradual is the everyday word for slow change over time; incremental stresses that the change comes in planned or measurable steps."
+      },
+      {
+        "word": "piecemeal",
+        "vs": "Piecemeal suggests a disorganised, unplanned patchwork; incremental implies a planned series of steps that add up."
+      },
+      {
+        "word": "progressive",
+        "vs": "Progressive can mean forward-looking or happening in stages; incremental focuses on small steps, not on the direction of change."
+      }
+    ],
+    "antonyms": [
+      "radical",
+      "sweeping"
+    ],
+    "confusables": [
+      {
+        "word": "incident",
+        "note": "An incident is a single event, often unexpected. Incremental describes change that builds up step by step."
+      }
+    ],
+    "roots": [
+      {
+        "part": "incrementum",
+        "meaning": "growth, increase (Latin)"
+      }
+    ],
+    "siblings": [
+      "increase",
+      "crescendo"
+    ],
+    "tags": [
+      "degree",
+      "change"
+    ]
+  },
+  {
+    "id": "calibrate#v",
+    "headword": "calibrate",
+    "pos": "v",
+    "sense": "adjust or check a measure against a known standard",
+    "forms": [
+      "calibrates",
+      "calibrated",
+      "calibrating"
+    ],
+    "definition": "To adjust or check an instrument or measure so that its readings match a known standard.",
+    "register": "formal",
+    "nuance": "Calibrate means adjusting a measuring tool, or a judgement, so that it matches a known standard and gives accurate results. It is mostly technical, but academic writing uses it figuratively for adjusting expectations, scales or estimates. Use it for a deliberate check against a standard, not for any ordinary adjustment.",
+    "everyday": "adjust",
+    "examples": [
+      {
+        "text": "Before the experiment began, the technician calibrated the scales against certified weights, so every reading would be accurate.",
+        "form": "calibrated",
+        "setting": "academic"
+      },
+      {
+        "text": "Dad spent ages calibrating the thermostat, but it still feels either boiling or freezing.",
+        "form": "calibrating",
+        "setting": "conversation"
+      },
+      {
+        "text": "The weather service calibrated its sensors again after complaints that readings in the valley were consistently too high.",
+        "form": "calibrated",
+        "setting": "news"
+      },
+      {
+        "text": "Examiners must calibrate their marking against the sample scripts before grading the main batch, to ensure fairness.",
+        "form": "calibrate",
+        "setting": "formal"
+      },
+      {
+        "text": "The old ship's captain calibrated his compass each morning, tapping the brass case before he trusted any bearing.",
+        "form": "calibrated",
+        "setting": "fiction"
+      },
+      {
+        "text": "The survey was calibrated against census data, so its estimates of household income could be checked against an official benchmark.",
+        "form": "calibrated",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "Before using the new microscope, the lab team had to ___ its lenses against a known slide, so that measurements were reliable.",
+        "answer": "calibrate"
+      },
+      {
+        "text": "Reviewers should ___ their expectations against the results of earlier studies, rather than assuming every new finding is exceptional.",
+        "answer": "calibrate"
+      },
+      {
+        "text": "The engineers were asked to ___ the gauges so that every reading on the dial matched the true pressure.",
+        "answer": "calibrate"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "She calibrated the cake in the oven and it came out perfectly round.",
+        "why": "Calibrate means checking or adjusting a measure against a standard. It does not mean baking or shaping food."
+      },
+      {
+        "text": "After the storm, the council calibrated the new bridge so that it could carry heavier traffic.",
+        "why": "Calibrate is about checking measurements against a standard, not about strengthening a structure."
+      }
+    ],
+    "partners": [
+      "calibrate an instrument",
+      "calibrate expectations",
+      "calibrate against",
+      "calibrate a model"
+    ],
+    "phrases": [
+      "The model must be calibrated against...",
+      "To calibrate the scale properly, researchers..."
+    ],
+    "family": [
+      "calibration",
+      "calibrator"
+    ],
+    "synonyms": [
+      {
+        "word": "adjust",
+        "vs": "Adjust is the general everyday word; calibrate means checking or setting a measure against a known standard."
+      },
+      {
+        "word": "gauge",
+        "vs": "Gauge means to estimate or measure, often roughly; calibrate means setting an instrument precisely against a standard."
+      },
+      {
+        "word": "tune",
+        "vs": "Tune is informal and often about sound or performance; calibrate is precise and about measurement."
+      }
+    ],
+    "antonyms": [],
+    "confusables": [
+      {
+        "word": "calibre",
+        "note": "Calibre means quality or size, or the diameter of a gun barrel. Calibrate is the verb for setting a measure accurately."
+      }
+    ],
+    "roots": [],
+    "siblings": [],
+    "tags": [
+      "change"
+    ]
+  },
+  {
+    "id": "monograph#n",
+    "headword": "monograph",
+    "pos": "n",
+    "sense": "a detailed scholarly book on one subject",
+    "forms": [
+      "monographs"
+    ],
+    "definition": "A detailed, scholarly book or article that studies one specific subject in depth.",
+    "register": "formal",
+    "nuance": "Monograph is an academic term for a detailed study of a single subject, usually by one author and often a book. It is long-form research, unlike a textbook or a general survey. When you cite a monograph, give the exact book, rather than vaguely referring to 'the research'.",
+    "everyday": "scholarly book",
+    "examples": [
+      {
+        "text": "Her monograph on Victorian asylums took eleven years to research, and it draws on hundreds of patient records.",
+        "form": "monograph",
+        "setting": "academic"
+      },
+      {
+        "text": "I have to read a whole monograph about medieval tax for my seminar, which sounds like a punishment.",
+        "form": "monograph",
+        "setting": "conversation"
+      },
+      {
+        "text": "The university press has published a monograph that challenges the popular account of the 1926 strike.",
+        "form": "monograph",
+        "setting": "news"
+      },
+      {
+        "text": "Applicants must list their publications, including journal articles, edited volumes and any monographs.",
+        "form": "monographs",
+        "setting": "formal"
+      },
+      {
+        "text": "The dusty monograph on bees was the only book the old scholar had brought to the island, read until its spine cracked.",
+        "form": "monograph",
+        "setting": "fiction"
+      },
+      {
+        "text": "Few monographs on the period go beyond the official records, so this study's use of private letters is a real advance.",
+        "form": "monographs",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "Unlike a short article, the ___ gives a full, detailed account of one subject, usually across a whole book.",
+        "answer": "monograph"
+      },
+      {
+        "text": "The historian's ___ on the Hanseatic League took a decade to write and runs to more than six hundred pages.",
+        "answer": "monograph"
+      },
+      {
+        "text": "Many junior academics are asked to turn their doctoral thesis into a ___ before they can apply for a permanent post.",
+        "answer": "monograph"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The monograph of the sea was rough, with a stormy tide and a wild wind every morning.",
+        "why": "A monograph is a scholarly book, not a description of weather."
+      },
+      {
+        "text": "The chef wrote a monograph of recipes, each one a single page long, for the summer menu.",
+        "why": "A monograph is a long, detailed study of one subject. A short list of recipes is not one."
+      }
+    ],
+    "partners": [
+      "publish a monograph",
+      "a scholarly monograph",
+      "a major monograph",
+      "a monograph on"
+    ],
+    "phrases": [
+      "In her monograph, the author...",
+      "This monograph argues that..."
+    ],
+    "family": [
+      "monographic",
+      "monographer"
+    ],
+    "synonyms": [
+      {
+        "word": "study",
+        "vs": "Study is the general word for research on a subject; monograph specifically means a book-length scholarly work on one topic."
+      },
+      {
+        "word": "treatise",
+        "vs": "Treatise is an older, more formal word for a systematic written work; monograph is the usual modern term for a specialist study."
+      }
+    ],
+    "antonyms": [
+      "anthology",
+      "textbook"
+    ],
+    "confusables": [
+      {
+        "word": "monogamy",
+        "note": "Monogamy means being married to one partner. Monograph means a detailed book on one subject. Both start with mono-."
+      }
+    ],
+    "roots": [
+      {
+        "part": "monos",
+        "meaning": "single, alone (Greek)"
+      },
+      {
+        "part": "graphein",
+        "meaning": "to write (Greek)"
+      }
+    ],
+    "siblings": [
+      "monologue",
+      "monotone",
+      "biography",
+      "autograph"
+    ],
+    "origin": "From Greek monos (single) and graphein (to write): a writing on one thing.",
+    "tags": [
+      "research"
+    ]
+  },
+  {
+    "id": "inference#n",
+    "headword": "inference",
+    "pos": "n",
+    "sense": "a conclusion reached from evidence",
+    "forms": [
+      "inferences"
+    ],
+    "definition": "A conclusion that you reach by reasoning from evidence or known facts, rather than observing it directly.",
+    "register": "formal",
+    "nuance": "Inference is the reasoning that takes you from evidence to a conclusion you did not observe directly. It is central to academic argument, especially in history, science and law. Learners often confuse it with implication, which is the meaning a speaker or writer puts in: a writer implies, and a reader makes an inference.",
+    "everyday": "educated guess",
+    "examples": [
+      {
+        "text": "From the worn steps and the broken pottery, the archaeologists made a cautious inference that the house had once been a shop.",
+        "form": "inference",
+        "setting": "academic"
+      },
+      {
+        "text": "I think that's an inference, not a fact, so don't tell Mum you're sure he's lying.",
+        "form": "inference",
+        "setting": "conversation"
+      },
+      {
+        "text": "Investigators drew the inference that the fire was deliberate, although no one had yet seen anyone light it.",
+        "form": "inference",
+        "setting": "news"
+      },
+      {
+        "text": "The committee should not draw inferences about the candidate's character from a single interview.",
+        "form": "inferences",
+        "setting": "formal"
+      },
+      {
+        "text": "Holmes made a swift inference from the mud on the boots, and the suspect's story began to unravel.",
+        "form": "inference",
+        "setting": "fiction"
+      },
+      {
+        "text": "The study's inference that wages rose with productivity depends on an assumption the sample does not test.",
+        "form": "inference",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "From the empty cups and the open window, the detective made a shrewd ___ that someone had left in a hurry.",
+        "answer": "inference"
+      },
+      {
+        "text": "Historians cannot see the events directly, so they must draw ___ from letters, receipts and the memories of witnesses.",
+        "answer": "inferences"
+      },
+      {
+        "text": "Rather than a fact, the claim was an ___ drawn from a single survey, which other researchers have not been able to confirm.",
+        "answer": "inference"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "His inference that the match was postponed was clearly stated on the notice board.",
+        "why": "A clear announcement is not an inference. An inference is reasoned from evidence rather than stated outright."
+      },
+      {
+        "text": "The writer's inference was that the census results were wrong, and she stated it plainly in the first paragraph.",
+        "why": "A writer implies a meaning; the reader draws the inference. Stating a conclusion plainly is not inferring it."
+      }
+    ],
+    "partners": [
+      "draw an inference",
+      "make an inference",
+      "a reasonable inference",
+      "a logical inference"
+    ],
+    "phrases": [
+      "The reasonable inference is that...",
+      "One might draw the inference that..."
+    ],
+    "family": [
+      "infer",
+      "inferred",
+      "inferential"
+    ],
+    "synonyms": [
+      {
+        "word": "deduction",
+        "vs": "A deduction follows necessarily from premises; an inference is a reasonable conclusion that may be probable rather than certain."
+      },
+      {
+        "word": "conclusion",
+        "vs": "Conclusion is the general word for the end point of an argument; inference names the step of reasoning that reaches it from evidence."
+      },
+      {
+        "word": "implication",
+        "vs": "An implication is what a statement suggests; an inference is the conclusion a listener or reader draws from it."
+      }
+    ],
+    "antonyms": [
+      "observation"
+    ],
+    "confusables": [
+      {
+        "word": "implication",
+        "note": "Speakers and writers imply things; listeners and readers make inferences. Learners often use the two the wrong way round."
+      }
+    ],
+    "roots": [
+      {
+        "part": "in-",
+        "meaning": "into (Latin)"
+      },
+      {
+        "part": "ferre",
+        "meaning": "to carry, bring (Latin)"
+      }
+    ],
+    "siblings": [
+      "refer",
+      "transfer",
+      "conference"
+    ],
+    "tags": [
+      "reasoning"
+    ]
+  },
+  {
+    "id": "suffrage#n",
+    "headword": "suffrage",
+    "pos": "n",
+    "sense": "the legal right to vote in public elections",
+    "forms": [],
+    "definition": "The legal right to vote in public elections, especially for a parliament or national government.",
+    "register": "formal",
+    "nuance": "Suffrage is the formal word for the right to vote, used most in history and politics, often about campaigns to extend the vote. Its meaning is specific: it concerns the right itself, not the act of voting or the result. Use it for debates about who may vote, and remember the suffragette and suffragist campaigns of the early twentieth century.",
+    "everyday": "the vote",
+    "examples": [
+      {
+        "text": "The campaign for women's suffrage in Britain gathered strength in the decade before the First World War.",
+        "form": "suffrage",
+        "setting": "academic"
+      },
+      {
+        "text": "Historians debate how far the extension of suffrage in 1918 reflected the war effort rather than a change in principle.",
+        "form": "suffrage",
+        "setting": "academic"
+      },
+      {
+        "text": "The government announced plans to extend suffrage to sixteen-year-olds in the next local elections.",
+        "form": "suffrage",
+        "setting": "news"
+      },
+      {
+        "text": "The constitution guarantees universal suffrage for every citizen aged eighteen or over, regardless of wealth or sex.",
+        "form": "suffrage",
+        "setting": "formal"
+      },
+      {
+        "text": "The old farmer had never considered suffrage a matter for himself, until his daughter came home with a leaflet.",
+        "form": "suffrage",
+        "setting": "fiction"
+      },
+      {
+        "text": "Honestly, if you pay taxes, you should have suffrage, so I think the age limit should come down.",
+        "form": "suffrage",
+        "setting": "conversation"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The movement for ___ demanded that every adult, rich or poor, should be able to vote in national elections.",
+        "answer": "suffrage"
+      },
+      {
+        "text": "Until the reforms, only men who owned property held ___, so most of the population had no say in who governed them.",
+        "answer": "suffrage"
+      },
+      {
+        "text": "Historians date the spread of universal ___ in Europe to the years after the First World War.",
+        "answer": "suffrage"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The suffrage of the flowers in the garden made the whole lawn bloom in May.",
+        "why": "Suffrage means the right to vote. It has nothing to do with plants or with suffering."
+      },
+      {
+        "text": "The committee's suffrage was granted in full, with every member voting to fund the new library.",
+        "why": "Suffrage is the right to vote, not the vote itself or the approval that follows."
+      }
+    ],
+    "partners": [
+      "universal suffrage",
+      "women's suffrage",
+      "the suffrage movement",
+      "extend suffrage"
+    ],
+    "phrases": [
+      "The campaign for universal suffrage...",
+      "Suffrage was extended to..."
+    ],
+    "family": [
+      "suffragist",
+      "suffragette"
+    ],
+    "synonyms": [
+      {
+        "word": "franchise",
+        "vs": "Franchise is the everyday British word for the right to vote; suffrage is more formal and often used in history about campaigns for the vote."
+      },
+      {
+        "word": "enfranchisement",
+        "vs": "Enfranchisement is the act of granting suffrage to someone; suffrage is the right itself."
+      }
+    ],
+    "antonyms": [
+      "disenfranchisement"
+    ],
+    "confusables": [
+      {
+        "word": "suffer",
+        "note": "Suffer means to feel pain or hardship. Suffrage means the right to vote."
+      }
+    ],
+    "roots": [
+      {
+        "part": "suffragium",
+        "meaning": "a vote, support (Latin)"
+      }
+    ],
+    "siblings": [],
+    "origin": "From Latin suffragium, meaning a vote or support.",
+    "tags": [
+      "society"
+    ]
+  },
+  {
+    "id": "laud#v",
+    "headword": "laud",
+    "pos": "v",
+    "sense": "praise someone or something highly",
+    "forms": [
+      "lauds",
+      "lauded",
+      "lauding"
+    ],
+    "definition": "To praise someone or something highly and publicly.",
+    "register": "formal",
+    "nuance": "Laud is a formal, slightly old-fashioned word for praising something highly, usually in public and with approval. It is often used in reviews, speeches and histories about admired figures or achievements. Use it sparingly, since it sounds grand; ordinary approval is better described with praise.",
+    "everyday": "praise highly",
+    "examples": [
+      {
+        "text": "The critics lauded the novel as a masterpiece, and it was soon shortlisted for the national prize.",
+        "form": "lauded",
+        "setting": "news"
+      },
+      {
+        "text": "Early reviewers lauded the theory for its elegance, though later researchers questioned its predictions.",
+        "form": "lauded",
+        "setting": "academic"
+      },
+      {
+        "text": "My mum lauds your cooking every time she talks about you, so you had better come round soon.",
+        "form": "lauds",
+        "setting": "conversation"
+      },
+      {
+        "text": "The committee lauded the team's efforts and recommended a formal commendation for its work during the flood.",
+        "form": "lauded",
+        "setting": "formal"
+      },
+      {
+        "text": "The villagers lauded the old healer as a saint, bringing her bread and flowers every morning.",
+        "form": "lauded",
+        "setting": "fiction"
+      },
+      {
+        "text": "Historians have often lauded the reformer, but recent work shows how much his plans depended on forced labour.",
+        "form": "lauded",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The press ___ the young surgeon's skill, praising her steady hands and her courage in the operating theatre.",
+        "answer": "lauded"
+      },
+      {
+        "text": "Rather than merely ___ the scheme, the report examined whether its costs would ever be recovered.",
+        "answer": "laud"
+      },
+      {
+        "text": "The king ___ the explorers in a long speech, calling them heroes of the nation.",
+        "answer": "lauded"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The critic lauded the novel by tearing it apart chapter by chapter.",
+        "why": "To laud is to praise highly. Tearing something apart is criticism."
+      },
+      {
+        "text": "The crowd lauded so loudly that the windows shook.",
+        "why": "Laud means praise, not make a noise. The word for noisy is loud."
+      }
+    ],
+    "partners": [
+      "widely lauded",
+      "highly lauded",
+      "lauded for",
+      "laud the efforts"
+    ],
+    "phrases": [
+      "Critics have lauded... for...",
+      "It is tempting to laud..."
+    ],
+    "family": [
+      "laudable",
+      "laudatory"
+    ],
+    "synonyms": [
+      {
+        "word": "praise",
+        "vs": "Praise is the everyday word and can be mild; laud is more formal and suggests high, often public, approval."
+      },
+      {
+        "word": "extol",
+        "vs": "Extol is more emphatic and sometimes ornate, often at length; laud is usually shorter and more formal in tone."
+      },
+      {
+        "word": "commend",
+        "vs": "Commend is more formal and often used for official approval of someone's conduct; laud suggests warmer, more public praise."
+      }
+    ],
+    "antonyms": [
+      "condemn",
+      "denounce"
+    ],
+    "confusables": [
+      {
+        "word": "loud",
+        "note": "Loud means noisy. Laud means to praise highly. The two sound alike, and the spelling is the only difference."
+      }
+    ],
+    "roots": [
+      {
+        "part": "laus",
+        "meaning": "praise (Latin)"
+      }
+    ],
+    "siblings": [],
+    "tags": [
+      "feeling"
+    ]
+  },
+  {
+    "id": "retribution#n",
+    "headword": "retribution",
+    "pos": "n",
+    "sense": "punishment given as deserved payback",
+    "forms": [],
+    "definition": "Punishment or revenge that is seen as deserved, given in return for a wrong or a crime.",
+    "register": "formal",
+    "nuance": "Retribution is a serious word for punishment that is deserved, or believed to be, and it is often seen as a moral or divine payback. It can be used neutrally in law and religion, but it is also used for revenge that is presented as justice. In academic writing it signals how a community understood justice, so use it carefully.",
+    "everyday": "payback",
+    "examples": [
+      {
+        "text": "The villagers believed the flood was divine retribution for the greed of the landlord, and many refused to rebuild.",
+        "form": "retribution",
+        "setting": "academic"
+      },
+      {
+        "text": "Human rights groups warned that the new law risked turning justice into retribution against political opponents.",
+        "form": "retribution",
+        "setting": "news"
+      },
+      {
+        "text": "If you keep borrowing my things without asking, do not be surprised when I take your charger as retribution.",
+        "form": "retribution",
+        "setting": "conversation"
+      },
+      {
+        "text": "The court sought to uphold justice rather than retribution, and it sentenced the offender to rehabilitation as well as prison.",
+        "form": "retribution",
+        "setting": "formal"
+      },
+      {
+        "text": "The old king waited patiently for retribution, and when it finally came, the traitors were found in the tower.",
+        "form": "retribution",
+        "setting": "fiction"
+      },
+      {
+        "text": "Historians distinguish between restorative justice, which repairs harm, and retribution, which aims to make the offender suffer.",
+        "form": "retribution",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The rebels saw the public executions as ___, a just payment for the years of cruelty they had suffered.",
+        "answer": "retribution"
+      },
+      {
+        "text": "Rather than seeking ___, the commission wanted to heal the divisions by listening to victims and perpetrators alike.",
+        "answer": "retribution"
+      },
+      {
+        "text": "The angry crowd cried out for ___ against the gang, wanting to see them punished at once, without a trial.",
+        "answer": "retribution"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The thief's retribution was to return the stolen jewels to their owner.",
+        "why": "Retribution is punishment, not giving back property. Returning what was taken is restitution."
+      },
+      {
+        "text": "The retribution of the old garden took three years and a lot of new paint.",
+        "why": "Retribution means punishment for a wrong. Restoring something is restoration, so the word is wrong here."
+      }
+    ],
+    "partners": [
+      "divine retribution",
+      "seek retribution",
+      "swift retribution",
+      "exact retribution"
+    ],
+    "phrases": [
+      "Justice, rather than retribution, should...",
+      "The desire for retribution..."
+    ],
+    "family": [
+      "retributive"
+    ],
+    "synonyms": [
+      {
+        "word": "vengeance",
+        "vs": "Vengeance is personal and emotional, driven by hatred; retribution can be formal, public or moral, and presented as deserved."
+      },
+      {
+        "word": "requital",
+        "vs": "Requital is the more neutral word for repaying something, good or bad; retribution implies punishment for wrongdoing."
+      },
+      {
+        "word": "reprisal",
+        "vs": "Reprisal is an act of retaliation, often between groups or states; retribution is punishment for a wrong, often seen as justified."
+      }
+    ],
+    "antonyms": [
+      "forgiveness",
+      "mercy"
+    ],
+    "confusables": [
+      {
+        "word": "restitution",
+        "note": "Restitution means giving back what was taken or repairing a loss. Retribution means punishment or payback for a wrong."
+      }
+    ],
+    "roots": [
+      {
+        "part": "retribuere",
+        "meaning": "to pay back, repay (Latin)"
+      }
+    ],
+    "siblings": [
+      "attribute",
+      "contribute",
+      "distribute"
+    ],
+    "tags": [
+      "ethics"
+    ]
+  },
+  {
+    "id": "entrench#v",
+    "headword": "entrench",
+    "pos": "v",
+    "sense": "establish firmly so that it is hard to change",
+    "forms": [
+      "entrenches",
+      "entrenched",
+      "entrenching"
+    ],
+    "definition": "To establish an attitude, practice or right so firmly that it is very hard to remove or change.",
+    "register": "formal",
+    "nuance": "Entrench means making an attitude, habit or privilege so firmly established that it resists change, often deliberately. It is usually critical when used of inequality or bad habits, and neutral when used of a protected right. Academic writing uses it to describe how institutions, beliefs or power structures persist.",
+    "everyday": "lock in",
+    "examples": [
+      {
+        "text": "Over several decades, the old families entrenched their power by controlling the land, the courts and the local bank.",
+        "form": "entrenched",
+        "setting": "academic"
+      },
+      {
+        "text": "The government is accused of entrenching its control of the media by passing laws that make criticism harder.",
+        "form": "entrenching",
+        "setting": "news"
+      },
+      {
+        "text": "Bad habits get entrenched so quickly, so start the new routine before the old one takes hold again.",
+        "form": "entrenched",
+        "setting": "conversation"
+      },
+      {
+        "text": "The new rules aim to entrench the independence of the court, so that no government can remove judges at will.",
+        "form": "entrench",
+        "setting": "formal"
+      },
+      {
+        "text": "Prejudice had entrenched itself so deeply in the village that even the children repeated the old insults.",
+        "form": "entrenched",
+        "setting": "fiction"
+      },
+      {
+        "text": "The authors argue that inequality in schooling is entrenched, because wealthy families can always buy their way into the best schools.",
+        "form": "entrenched",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "Over time, the company's habit of secrecy became ___ in its culture, so that even new staff accepted it without question.",
+        "answer": "entrenched"
+      },
+      {
+        "text": "Reformers feared that the old privileges would be too ___ to remove, since every court and council protected them.",
+        "answer": "entrenched"
+      },
+      {
+        "text": "Rather than letting the rules change, the board sought to ___ its control for another decade.",
+        "answer": "entrench"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The new mayor quickly entrenched the old fountain by repainting it bright red.",
+        "why": "Entrench means to establish something firmly against change. Painting a fountain is not entrenching it."
+      },
+      {
+        "text": "The rain entrenched the garden, so every plant grew faster and stronger than before.",
+        "why": "Entrench means to fix firmly against change. Enrich means to make richer, which is what the sentence describes."
+      }
+    ],
+    "partners": [
+      "entrenched privilege",
+      "deeply entrenched",
+      "entrench power",
+      "entrenched attitudes",
+      "become entrenched"
+    ],
+    "phrases": [
+      "Such inequalities are deeply entrenched...",
+      "The system entrenches..."
+    ],
+    "family": [
+      "entrenchment"
+    ],
+    "synonyms": [
+      {
+        "word": "consolidate",
+        "vs": "Consolidate means to strengthen or combine something so it is more secure; entrench suggests making a bad or stubborn thing harder to remove."
+      },
+      {
+        "word": "ingrain",
+        "vs": "Ingrain is about a habit or belief becoming part of someone's nature; entrench is about a position or power protected by institutions."
+      },
+      {
+        "word": "embed",
+        "vs": "Embed is a neutral word for fixing something firmly in place; entrench usually implies defence against change."
+      }
+    ],
+    "antonyms": [
+      "undermine",
+      "dislodge"
+    ],
+    "confusables": [
+      {
+        "word": "entrance",
+        "note": "An entrance is a way in. To entrench is to fix something firmly so it resists change."
+      }
+    ],
+    "roots": [
+      {
+        "part": "trench",
+        "meaning": "a ditch, a defensive ditch dug by soldiers (French)"
+      }
+    ],
+    "siblings": [
+      "trench",
+      "retrench"
+    ],
+    "tags": [
+      "change"
+    ]
+  },
+  {
+    "id": "interdisciplinary#adj",
+    "headword": "interdisciplinary",
+    "pos": "adj",
+    "sense": "combining two or more academic fields",
+    "forms": [],
+    "definition": "Involving or combining two or more academic subjects or fields of study.",
+    "register": "formal",
+    "nuance": "Interdisciplinary describes work that draws on two or more fields, such as biology and ethics or history and computing. It is a common term in university and research writing, often praised as broad and creative. Use it to describe the work itself, and avoid it as a vague label when only one field is really involved.",
+    "everyday": "across subjects",
+    "examples": [
+      {
+        "text": "The new centre is interdisciplinary, bringing together engineers, historians and psychologists to study how cities change.",
+        "form": "interdisciplinary",
+        "setting": "academic"
+      },
+      {
+        "text": "The project's interdisciplinary method combines statistical modelling with close readings of novels from the period.",
+        "form": "interdisciplinary",
+        "setting": "academic"
+      },
+      {
+        "text": "My course is a bit interdisciplinary, half chemistry and half philosophy, so my timetable looks very strange.",
+        "form": "interdisciplinary",
+        "setting": "conversation"
+      },
+      {
+        "text": "Applicants should describe how their interdisciplinary research will draw on at least two departments.",
+        "form": "interdisciplinary",
+        "setting": "formal"
+      },
+      {
+        "text": "Her notebooks were full of sketches, equations and quotations from poets, all in the same margin, a truly interdisciplinary mess.",
+        "form": "interdisciplinary",
+        "setting": "fiction"
+      },
+      {
+        "text": "The university launched an interdisciplinary degree in climate and law, which will run from next September.",
+        "form": "interdisciplinary",
+        "setting": "news"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "Because climate change touches economics, law and biology, the research team was deliberately ___, with members from every field.",
+        "answer": "interdisciplinary"
+      },
+      {
+        "text": "The institute's ___ programme pairs philosophers with neuroscientists, so that they work on the same questions.",
+        "answer": "interdisciplinary"
+      },
+      {
+        "text": "Rather than staying within one department, the scholar took an ___ approach that drew on archaeology, chemistry and literature.",
+        "answer": "interdisciplinary"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The interdisciplinary student studied only chemistry and never looked at any other subject.",
+        "why": "Interdisciplinary means combining two or more fields, so studying a single subject cannot be interdisciplinary."
+      },
+      {
+        "text": "The interdisciplinary team argued about the rules of the football match in the car park.",
+        "why": "Interdisciplinary describes academic work across fields, not any group that disagrees."
+      }
+    ],
+    "partners": [
+      "interdisciplinary research",
+      "interdisciplinary approach",
+      "interdisciplinary team",
+      "interdisciplinary studies"
+    ],
+    "phrases": [
+      "An interdisciplinary approach to... offers...",
+      "This interdisciplinary study brings together..."
+    ],
+    "family": [
+      "interdisciplinarity",
+      "discipline",
+      "disciplinary"
+    ],
+    "synonyms": [
+      {
+        "word": "multidisciplinary",
+        "vs": "Multidisciplinary means drawing on several fields side by side; interdisciplinary means the fields are combined and integrated more closely."
+      },
+      {
+        "word": "cross-disciplinary",
+        "vs": "Cross-disciplinary is close in meaning and common in research funding, though the two terms are often used interchangeably."
+      }
+    ],
+    "antonyms": [
+      "specialist"
+    ],
+    "confusables": [],
+    "roots": [
+      {
+        "part": "inter-",
+        "meaning": "between, among (Latin)"
+      },
+      {
+        "part": "disciplina",
+        "meaning": "teaching, instruction (Latin)"
+      }
+    ],
+    "siblings": [
+      "interact",
+      "international"
+    ],
+    "tags": [
+      "research"
+    ]
+  },
+  {
+    "id": "intermittent#adj",
+    "headword": "intermittent",
+    "pos": "adj",
+    "sense": "stopping and starting at irregular intervals",
+    "forms": [],
+    "definition": "Happening at irregular intervals, with pauses or breaks between each occurrence.",
+    "register": "formal",
+    "nuance": "Intermittent describes something that stops and starts, such as rain, pain, funding or contact, with gaps that may be irregular. It is more precise than occasional, which suggests rarity. Academic writing uses it for patterns in data, for gappy historical records and for periodic conflict, where the gaps matter to the argument.",
+    "everyday": "on and off",
+    "examples": [
+      {
+        "text": "The radio signal was intermittent, cutting out for minutes at a time before returning with a crackle.",
+        "form": "intermittent",
+        "setting": "fiction"
+      },
+      {
+        "text": "The records are intermittent, with entire decades missing, so the historian must reconstruct the trade from scattered letters.",
+        "form": "intermittent",
+        "setting": "academic"
+      },
+      {
+        "text": "Wi-Fi is intermittent in the flat, so I usually have to walk to the kitchen to send anything.",
+        "form": "intermittent",
+        "setting": "conversation"
+      },
+      {
+        "text": "Intermittent gunfire was heard across the city through the night, though no official had confirmed what was happening.",
+        "form": "intermittent",
+        "setting": "news"
+      },
+      {
+        "text": "The funding for the project has been intermittent, so the research team cannot plan beyond the next six months.",
+        "form": "intermittent",
+        "setting": "formal"
+      },
+      {
+        "text": "The patient's intermittent fever puzzled three doctors until the pattern was recorded in a single diary.",
+        "form": "intermittent",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The old lighthouse gave an ___ flash, shining for a few seconds, then going dark for a while before the next signal.",
+        "answer": "intermittent"
+      },
+      {
+        "text": "Because the crew's contact with the mainland was ___, the captain could only send messages when the wind was right.",
+        "answer": "intermittent"
+      },
+      {
+        "text": "The supply of water to the village was ___, cut off for hours on some days and running freely on others.",
+        "answer": "intermittent"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The intermittent mountain stood tall and still, rising above the valley for centuries.",
+        "why": "Intermittent describes things that stop and start, so it cannot describe a permanent, unchanging mountain."
+      },
+      {
+        "text": "The intermittent guest arrived at midnight and stayed for three months without leaving.",
+        "why": "Intermittent means coming and going at irregular times. Staying without a break is the opposite."
+      }
+    ],
+    "partners": [
+      "intermittent rain",
+      "intermittent contact",
+      "intermittent fever",
+      "intermittent funding"
+    ],
+    "phrases": [
+      "The evidence is intermittent, but...",
+      "An intermittent pattern of..."
+    ],
+    "family": [
+      "intermittency",
+      "intermittently"
+    ],
+    "synonyms": [
+      {
+        "word": "sporadic",
+        "vs": "Sporadic suggests random, scattered occurrences, often unpredictable; intermittent suggests repeated starts and stops, with pauses between."
+      },
+      {
+        "word": "periodic",
+        "vs": "Periodic means happening at regular intervals; intermittent means irregular, so the two are almost opposites in timing."
+      },
+      {
+        "word": "fitful",
+        "vs": "Fitful describes restless or uneven behaviour or sleep; intermittent describes a process or flow with gaps."
+      }
+    ],
+    "antonyms": [
+      "continuous",
+      "constant"
+    ],
+    "confusables": [
+      {
+        "word": "intermediate",
+        "note": "Intermediate means in between two stages or levels. Intermittent means occurring with gaps."
+      }
+    ],
+    "roots": [
+      {
+        "part": "inter-",
+        "meaning": "between (Latin)"
+      },
+      {
+        "part": "mittere",
+        "meaning": "to send, let go (Latin)"
+      }
+    ],
+    "siblings": [
+      "emit",
+      "transmit",
+      "submit"
+    ],
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "melancholy#adj",
+    "headword": "melancholy",
+    "pos": "adj",
+    "sense": "sad and thoughtful, in a quiet way",
+    "forms": [],
+    "definition": "Sad, quiet and thoughtful, often in a way that feels heavy rather than bitter.",
+    "register": "formal",
+    "nuance": "Melancholy as an adjective describes a quiet, lingering sadness that is often thoughtful, even beautiful, rather than despairing. It is a literary and critical word, used of music, landscapes, poems and moods. It is less precise than sad, so use it where the reflective quality matters.",
+    "everyday": "sad and thoughtful",
+    "examples": [
+      {
+        "text": "The melancholy tune drifted over the harbour, and the fishermen stopped talking to listen until it faded.",
+        "form": "melancholy",
+        "setting": "fiction"
+      },
+      {
+        "text": "Critics often describe the poem's melancholy tone, but its lines also contain a quiet hope that the sea will return.",
+        "form": "melancholy",
+        "setting": "academic"
+      },
+      {
+        "text": "You seem a bit melancholy today, so shall we go for a walk to cheer you up?",
+        "form": "melancholy",
+        "setting": "conversation"
+      },
+      {
+        "text": "The melancholy mood at the funeral was broken only by the children laughing over the old photographs.",
+        "form": "melancholy",
+        "setting": "news"
+      },
+      {
+        "text": "The committee's report struck a melancholy note, acknowledging the losses of the past year without offering easy hope.",
+        "form": "melancholy",
+        "setting": "formal"
+      },
+      {
+        "text": "Her essays on the wartime diaries have a melancholy beauty, since every entry is shaped by the knowledge of what came next.",
+        "form": "melancholy",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The painter's late landscapes are ___, with grey skies, empty fields and a figure walking slowly away from the viewer.",
+        "answer": "melancholy"
+      },
+      {
+        "text": "Rather than bitter, the poem's tone is ___, a quiet regret for the years that have passed without the friends she loved.",
+        "answer": "melancholy"
+      },
+      {
+        "text": "The film's ___ soundtrack, with slow piano and long pauses, made the audience feel the loss before a word was spoken.",
+        "answer": "melancholy"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The melancholy party was loud, crowded and full of laughter until dawn.",
+        "why": "Melancholy describes quiet, thoughtful sadness, so it cannot describe a noisy celebration."
+      },
+      {
+        "text": "The melancholy dog barked happily and wagged its tail at every visitor.",
+        "why": "Melancholy means sad and thoughtful. A happy, excited dog is the wrong description."
+      }
+    ],
+    "partners": [
+      "melancholy tone",
+      "melancholy mood",
+      "melancholy beauty",
+      "melancholy music"
+    ],
+    "phrases": [
+      "There is a melancholy quality to...",
+      "The melancholy tone of..."
+    ],
+    "family": [
+      "melancholia",
+      "melancholic",
+      "melancholically"
+    ],
+    "synonyms": [
+      {
+        "word": "wistful",
+        "vs": "Wistful adds gentle longing for something lost; melancholy is broader and can describe a mood or place without any longing."
+      },
+      {
+        "word": "sad",
+        "vs": "Sad is the everyday word for unhappiness; melancholy suggests a quieter, more reflective and more lasting sorrow."
+      },
+      {
+        "word": "pensive",
+        "vs": "Pensive describes absorbed thought, often with some sadness; melancholy stresses the sadness and its lingering quality."
+      }
+    ],
+    "antonyms": [
+      "cheerful",
+      "joyful"
+    ],
+    "confusables": [
+      {
+        "word": "melanoma",
+        "note": "Melanoma is a serious form of skin cancer. Melancholy is a quiet, thoughtful sadness. Both come from Greek melas, black."
+      }
+    ],
+    "roots": [
+      {
+        "part": "melas",
+        "meaning": "black (Greek)"
+      },
+      {
+        "part": "khole",
+        "meaning": "bile (Greek)"
+      }
+    ],
+    "siblings": [
+      "melanin",
+      "melanoma"
+    ],
+    "origin": "From Greek melas (black) and khole (bile), once thought to cause gloom.",
+    "tags": [
+      "feeling"
+    ]
+  }
+]
