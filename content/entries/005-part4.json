@@ -163,7 +163,7 @@
     ],
     "cloze": [
       {
-        "text": "The poem gives a clear picture of ___, the feeling of a parent who has lost a child and cannot bear it.",
+        "text": "The poem gives a clear picture of ___, the acute mental suffering of a parent torn by grief and guilt.",
         "answer": "anguish"
       },
       {
@@ -171,7 +171,7 @@
         "answer": "anguish"
       },
       {
-        "text": "Writers who describe war often use words such as grief and ___, to show that suffering goes beyond the body.",
+        "text": "Writers who describe war often use words such as grief and ___, mental suffering so acute that it goes beyond the body.",
         "answer": "anguish"
       }
     ],
@@ -325,7 +325,7 @@
     "synonyms": [
       {
         "word": "epistemological",
-        "vs": "Epistemological is the wider adjective for theories of knowledge; epistemic is the everyday academic choice for evidence and uncertainty."
+        "vs": "Epistemological describes the theory or study of knowledge; epistemic describes knowledge, evidence and justification themselves."
       },
       {
         "word": "cognitive",
@@ -408,7 +408,7 @@
         "answer": "inscrutable"
       },
       {
-        "text": "Her reply was ___, neither a yes nor a no, so the committee had to guess what she meant.",
+        "text": "Her calm face was ___, giving the committee no hint of whether she approved or objected.",
         "answer": "inscrutable"
       }
     ],
@@ -608,7 +608,7 @@
         "setting": "academic"
       },
       {
-        "text": "After the storm, the shelves were barren, and the bakery had sold its last loaf by nine.",
+        "text": "The garden was barren all winter, but by April the first green shoots had appeared.",
         "form": "barren",
         "setting": "conversation"
       },
@@ -623,7 +623,7 @@
         "setting": "formal"
       },
       {
-        "text": "Looking back, she called those barren years the most useful part of her training.",
+        "text": "The barren fields of the north produced almost nothing, and the farmers moved away one by one.",
         "form": "barren",
         "setting": "conversation"
       }
@@ -752,18 +752,18 @@
         "answer": "elicit"
       },
       {
-        "text": "The new advert was meant to ___ a strong emotional reaction, and it succeeded in making people cry.",
+        "text": "The new advert was meant to ___ tears from viewers, and it succeeded in making people cry.",
         "answer": "elicit"
       }
     ],
     "misuse": [
       {
-        "text": "The lawyer tried to elicit the illegal documents from the company.",
-        "why": "Elicit means to draw out information or a reaction; for something forbidden or illegal, use illicit."
+        "text": "The teacher elicited the children to sit down quietly.",
+        "why": "Elicit takes a response or information as its object, not a person you want to act; use ask or tell."
       },
       {
-        "text": "She elicited the lid off the jar and smiled.",
-        "why": "Elicit is about drawing out a response or information, not about physically removing something."
+        "text": "The police found elicit drugs hidden in the van.",
+        "why": "Elicit is a verb meaning draw out; the word for illegal or forbidden is illicit."
       }
     ],
     "partners": [
@@ -864,7 +864,7 @@
         "answer": "dismay"
       },
       {
-        "text": "Her ___ at the poor results was obvious, but she quickly began planning how to improve them.",
+        "text": "Her ___ at the poor results, a mix of shock and worry, was obvious, but she quickly began planning how to improve them.",
         "answer": "dismay"
       }
     ],
@@ -961,7 +961,7 @@
     ],
     "cloze": [
       {
-        "text": "Bullying a child who cannot defend himself is ___, and no excuse can make it acceptable.",
+        "text": "Bullying a child who cannot defend himself is ___, an act so low that it deserves only scorn.",
         "answer": "contemptible"
       },
       {
@@ -1067,7 +1067,7 @@
         "setting": "news"
       },
       {
-        "text": "The inspectorate's report paints a dour picture of conditions in the region's hospitals.",
+        "text": "The dour chairman opened the meeting without a smile and read the budget figures aloud.",
         "form": "dour",
         "setting": "formal"
       },
@@ -1137,8 +1137,8 @@
     ],
     "confusables": [
       {
-        "word": "dower",
-        "note": "A dower is a widow's share of her late husband's property; it has nothing to do with manner."
+        "word": "dire",
+        "note": "Dire means very serious or terrible, as of a warning or situation; dour describes an unsmiling manner."
       }
     ],
     "roots": [],
@@ -1179,7 +1179,7 @@
         "setting": "fiction"
       },
       {
-        "text": "Applicants should describe an occasion when their effort, which was indefatigable, led to a result others had thought impossible.",
+        "text": "The post needs indefatigable energy, since the work often runs into evenings and weekends.",
         "form": "indefatigable",
         "setting": "formal"
       },
@@ -1312,7 +1312,7 @@
         "answer": "outmoded"
       },
       {
-        "text": "The idea that the earth is flat is now ___; scientists dismissed it long ago.",
+        "text": "The punch-card system the clerks still used was ___, since every newer office had moved to computers years earlier.",
         "answer": "outmoded"
       },
       {
@@ -1461,7 +1461,7 @@
       },
       {
         "word": "refractory",
-        "vs": "Refractory is a formal word for stubborn resistance to treatment or control; recalcitrant is more common in political writing."
+        "vs": "Refractory is a rarer, formal word, also used of things hard to treat or melt; recalcitrant is the usual word for stubborn people and groups."
       },
       {
         "word": "defiant",
@@ -1631,7 +1631,7 @@
         "setting": "formal"
       },
       {
-        "text": "The old captain was a blatant liar in the stories he told about his voyages, though his crew loved them.",
+        "text": "Her blatant refusal to share the credit angered the whole team, who had watched her take it openly.",
         "form": "blatant",
         "setting": "fiction"
       },
@@ -1741,7 +1741,7 @@
         "setting": "news"
       },
       {
-        "text": "My parents' trust was implicit; they never checked where I had been.",
+        "text": "He made no complaint, but the criticism was implicit in the way he left the room.",
         "form": "implicit",
         "setting": "conversation"
       }
@@ -1867,7 +1867,7 @@
     ],
     "cloze": [
       {
-        "text": "She was happy to share the ___ for the rescue with the volunteers who had actually pulled the boat in.",
+        "text": "The rescuer enjoyed the ___ that followed: admiration in every paper and a medal from the mayor.",
         "answer": "kudos"
       },
       {
@@ -1885,8 +1885,8 @@
         "why": "Kudos is praise for an achievement, so praising a crime is the wrong meaning."
       },
       {
-        "text": "After the match, the coach ordered kudos for everyone.",
-        "why": "Kudos is praise, not food or an order; the coach could have ordered lunch."
+        "text": "She received three kudos for her essay, so she counted them on her fingers.",
+        "why": "Kudos is an uncountable noun for praise, so it takes no number and has no plural."
       }
     ],
     "partners": [
@@ -1954,7 +1954,7 @@
         "setting": "formal"
       },
       {
-        "text": "Don't give me a qualitative answer; just tell me whether you liked the film.",
+        "text": "I do not need the figures; I want a qualitative sense of whether people enjoyed the trip.",
         "form": "qualitative",
         "setting": "conversation"
       },
@@ -2077,7 +2077,7 @@
         "setting": "news"
       },
       {
-        "text": "The first sketches were tentative, with faint lines that she later rubbed out and redrew.",
+        "text": "The first draft of the treaty was only tentative, and both sides expected to change most of its clauses.",
         "form": "tentative",
         "setting": "fiction"
       },
@@ -2098,7 +2098,7 @@
         "answer": "tentative"
       },
       {
-        "text": "After a ___ first step onto the ice, the skater gained confidence and glided across the lake.",
+        "text": "The scientists called their result ___, a first idea to be tested again before anyone could rely on it.",
         "answer": "tentative"
       },
       {
@@ -2192,7 +2192,7 @@
         "setting": "academic"
       },
       {
-        "text": "My uncle is a bit of a technocrat; he cannot make a choice without a spreadsheet.",
+        "text": "Our new head of department is a technocrat, so every decision now arrives with a spreadsheet attached.",
         "form": "technocrat",
         "setting": "conversation"
       },
@@ -2296,7 +2296,9 @@
     "pos": "v",
     "sense": "find out or establish something for certain",
     "forms": [
-      "ascertained"
+      "ascertains",
+      "ascertained",
+      "ascertaining"
     ],
     "definition": "To find out or establish something for certain, through checking, enquiry or evidence.",
     "register": "formal",
@@ -2309,7 +2311,7 @@
         "setting": "news"
       },
       {
-        "text": "The researchers measured the sample carefully to ascertain how many participants had dropped out.",
+        "text": "The researchers checked the records to ascertain how many participants had dropped out.",
         "form": "ascertain",
         "setting": "academic"
       },
@@ -2421,7 +2423,9 @@
     "pos": "v",
     "sense": "give up a right, position, claim or possession",
     "forms": [
-      "relinquished"
+      "relinquishes",
+      "relinquished",
+      "relinquishing"
     ],
     "definition": "To give up a right, position, claim or possession, often reluctantly.",
     "register": "formal",
@@ -2572,7 +2576,7 @@
         "setting": "formal"
       },
       {
-        "text": "Locke's prose is concise, with each sentence carrying a full argument.",
+        "text": "The best scientific papers are concise, with each sentence carrying a full argument.",
         "form": "concise",
         "setting": "academic"
       },
@@ -2683,7 +2687,7 @@
         "setting": "academic"
       },
       {
-        "text": "Telling lies about your best friend to get a seat on the team was despicable, even as a joke.",
+        "text": "Telling lies about your best friend to get a seat on the team was despicable, and you know it.",
         "form": "despicable",
         "setting": "conversation"
       },
@@ -2824,7 +2828,7 @@
         "answer": "cronyism"
       },
       {
-        "text": "Open competition for jobs is the best defence against ___, which rewards loyalty rather than skill.",
+        "text": "Open competition for jobs is the best defence against ___, which hands posts to friends and allies rather than to the best candidates.",
         "answer": "cronyism"
       },
       {
@@ -2860,10 +2864,6 @@
       {
         "word": "favouritism",
         "vs": "Favouritism is the general word for treating one person better; cronyism names favouring friends and allies in power."
-      },
-      {
-        "word": "nepotism",
-        "vs": "Nepotism is favouring relatives; cronyism is favouring friends and associates."
       },
       {
         "word": "patronage",
@@ -2944,8 +2944,8 @@
     ],
     "misuse": [
       {
-        "text": "The incipient sunset was the most beautiful of the summer.",
-        "why": "Incipient means just beginning; a sunset is at its end, so the word is wrong."
+        "text": "The incipient storm had already destroyed half the town by the time we woke.",
+        "why": "Incipient means only just beginning; something that has already done great damage is no longer incipient."
       },
       {
         "text": "Their incipient wedding took place last June in a country church.",
@@ -3127,7 +3127,7 @@
     "definition": "A way of using an object, colour or image to stand for a larger idea.",
     "register": "formal",
     "nuance": "Symbolism uses objects, colours or images to represent ideas, feelings or beliefs, as a red rose can stand for love. It is a key term in literary and art criticism, and a neutral word. A common mistake is to say that everything in a text is symbolic; it is a deliberate device, so a critic needs evidence that the writer intended it.",
-    "everyday": "hidden meaning",
+    "everyday": "deeper meaning",
     "examples": [
       {
         "text": "The white dove that appears at the end of the film is a clear piece of symbolism, standing for peace after the war.",

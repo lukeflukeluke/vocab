@@ -173,15 +173,15 @@
     ],
     "cloze": [
       {
-        "text": "The protesters were shocked by the cartoon, which they saw as an outrage and a plain ___ against their faith.",
+        "text": "The protesters were shocked by the cartoon, which they saw as a plain ___ against their faith: mockery of what they held holy.",
         "answer": "blasphemy"
       },
       {
-        "text": "Under the old law, public ___ against the king's religion could land a writer in prison.",
+        "text": "Under the old law, public ___, meaning insulting words spoken about God or the church, could land a writer in prison.",
         "answer": "blasphemy"
       },
       {
-        "text": "She called it ___ to paint the saints wearing modern clothes, and her teacher had to calm the class.",
+        "text": "She called it ___ when he made a joke mocking the saints, and her teacher had to calm the class.",
         "answer": "blasphemy"
       }
     ],
@@ -191,8 +191,8 @@
         "why": "Blasphemy is disrespect toward something sacred, not an ordinary mistake or a bad decision in sport."
       },
       {
-        "text": "The cook's blasphemy was so good that the whole village came back for a second helping.",
-        "why": "Blasphemy means disrespect for something sacred; it does not mean anything excellent or impressive."
+        "text": "He was punished for blasphemy because he stole a candle from the church.",
+        "why": "Blasphemy is disrespectful speech about the sacred, not theft; damaging or stealing holy things is sacrilege."
       }
     ],
     "partners": [
@@ -282,22 +282,22 @@
     ],
     "cloze": [
       {
-        "text": "The team had lost every match that season, and the coach looked ___, with no hope left that they could recover.",
+        "text": "After years of failed bids, the coach looked ___, with no hope left that the team could ever recover.",
         "answer": "despondent"
       },
       {
-        "text": "Rather than feel ___ after the failed experiment, the researcher wrote down what had gone wrong and tried again.",
+        "text": "Rather than feel ___ and hopeless after the failed experiment, the researcher wrote down what had gone wrong and tried again.",
         "answer": "despondent"
       },
       {
-        "text": "The villagers, ___ after two bad harvests and a flood, had begun to pack up and leave for the city.",
+        "text": "The villagers, ___ and hopeless after two bad harvests and a flood, had begun to pack up and leave for the city.",
         "answer": "despondent"
       }
     ],
     "misuse": [
       {
-        "text": "The despondent rain fell steadily on the hills, and the walkers enjoyed the cool weather.",
-        "why": "Despondent describes a person's low mood; rain cannot feel hopeless."
+        "text": "He felt despondent because his friend broke the window, and he shouted at him angrily.",
+        "why": "Despondent means sad and without hope, not angry; the sentence describes anger."
       },
       {
         "text": "He felt despondent when the results came in, because he had finally passed his driving test.",
@@ -406,15 +406,15 @@
     ],
     "cloze": [
       {
-        "text": "The late rain that saved the harvest was entirely ___, since no farmer could have planned for it.",
+        "text": "The late rain that saved the harvest was entirely ___, a lucky chance that no farmer could have planned.",
         "answer": "fortuitous"
       },
       {
-        "text": "Her promotion was not the result of careful planning but a ___ accident: the manager happened to be in the lift.",
+        "text": "Her promotion was not the result of careful planning but a ___ accident, a lucky chance: the manager happened to be in the lift.",
         "answer": "fortuitous"
       },
       {
-        "text": "The meeting was ___ rather than planned: two old friends bumped into each other in the car park.",
+        "text": "The meeting was ___ rather than planned: by happy chance, two old friends bumped into each other in the car park.",
         "answer": "fortuitous"
       }
     ],
@@ -424,8 +424,8 @@
         "why": "Fortuitous means happening by chance, so it cannot describe something carefully planned in advance."
       },
       {
-        "text": "The fortuitous teacher marked every essay with great care and returned them the same day.",
-        "why": "Fortuitous describes events, not people; a careful teacher is diligent, not fortuitous."
+        "text": "I am fortuitous to have such kind parents, so I try to thank them every day.",
+        "why": "Fortuitous describes events that happen by chance, not a person's good luck; the word needed here is fortunate."
       }
     ],
     "partners": [
@@ -524,15 +524,15 @@
     ],
     "cloze": [
       {
-        "text": "The ___ duke barely acknowledged his tenants, looking past them as though they did not exist.",
+        "text": "The ___ duke, proud and scornful, barely acknowledged his tenants, looking past them as though they did not exist.",
         "answer": "haughty"
       },
       {
-        "text": "Her ___ manner, looking down on every new student, made it hard for anyone to become friends with her.",
+        "text": "Her ___ manner, proud and scornful towards every new student, made it hard for anyone to become friends with her.",
         "answer": "haughty"
       },
       {
-        "text": "Rather than be ___ about his success, the young inventor thanked the staff who had helped him.",
+        "text": "Rather than be ___ and look down on others because of his success, the young inventor thanked the staff who had helped him.",
         "answer": "haughty"
       }
     ],
@@ -542,8 +542,8 @@
         "why": "Haughty means arrogantly superior; embarrassment is not haughtiness."
       },
       {
-        "text": "The haughty puppy wagged its tail and ran to greet every visitor at the door.",
-        "why": "Haughty describes proud, scornful people, not a friendly animal."
+        "text": "I felt haughty when my team won, so I hugged all my friends and we celebrated.",
+        "why": "Haughty means scornfully proud of yourself and looking down on others; it does not mean simple joy or pride in a win."
       }
     ],
     "partners": [
@@ -630,15 +630,15 @@
     ],
     "cloze": [
       {
-        "text": "The two rival companies had such ___ aims that a merger seemed out of the question.",
+        "text": "The two rival companies had such ___ aims, impossible to bring together by any compromise, that a merger seemed out of the question.",
         "answer": "irreconcilable"
       },
       {
-        "text": "Their views on the scheme were so ___ that the committee could only record the disagreement and move on.",
+        "text": "Their views on the scheme were so ___ that no compromise could ever bring them together, and the committee could only record the disagreement and move on.",
         "answer": "irreconcilable"
       },
       {
-        "text": "Some differences can be settled by compromise, but these two beliefs were ___, and neither side would give ground.",
+        "text": "Some differences can be settled by compromise, but these two beliefs were ___: no talks could ever bring them into agreement, and neither side would give ground.",
         "answer": "irreconcilable"
       }
     ],
@@ -754,7 +754,7 @@
     ],
     "cloze": [
       {
-        "text": "The general's ___ choice of ground, high and dry, saved his army from the floods that followed.",
+        "text": "The general's ___ choice of ground, weighed carefully against the weather and the enemy, saved his army from the floods that followed.",
         "answer": "judicious"
       },
       {
@@ -762,7 +762,7 @@
         "answer": "judicious"
       },
       {
-        "text": "A ___ use of the savings, spread across three years, meant the family never had to borrow.",
+        "text": "A ___ use of the savings, carefully weighed and spread across three years, meant the family never had to borrow.",
         "answer": "judicious"
       }
     ],
@@ -875,7 +875,7 @@
     ],
     "cloze": [
       {
-        "text": "Volunteering every Saturday for a year is a ___ commitment, and the charity was grateful for it.",
+        "text": "Her aim of teaching every child in the village to read was ___, even though the school never had enough books to achieve it.",
         "answer": "laudable"
       },
       {
@@ -883,7 +883,7 @@
         "answer": "laudable"
       },
       {
-        "text": "Even though the plan failed, the students' ___ effort to test every idea deserved praise from the teachers.",
+        "text": "Although the plan failed, the students' ___ intentions and hard effort were worthy of public praise from the teachers.",
         "answer": "laudable"
       }
     ],
@@ -893,8 +893,8 @@
         "why": "Laudable means worthy of praise, so it cannot describe a theft; the word is the opposite of what the sentence needs."
       },
       {
-        "text": "The rain was laudable, so the farmers planned to celebrate the storm.",
-        "why": "Laudable is used for aims, intentions and efforts; rain has no aims, and it is not something people praise."
+        "text": "She laudable helped the old man across the busy road.",
+        "why": "Laudable is an adjective, so it cannot modify a verb; the adverb is laudably."
       }
     ],
     "partners": [
@@ -1002,7 +1002,7 @@
         "answer": "ostentatious"
       },
       {
-        "text": "Rather than wear ___ jewellery to the meeting, she chose a simple watch and a plain navy suit.",
+        "text": "Rather than wear ___ jewellery meant to impress onlookers, she chose a simple watch and a plain navy suit.",
         "answer": "ostentatious"
       }
     ],
@@ -1118,22 +1118,22 @@
         "answer": "relativism"
       },
       {
-        "text": "Rather than accept ___, the historian insisted that some claims about the past could be checked against the evidence.",
+        "text": "Rather than accept ___, the idea that all views are equally valid, the historian insisted that some claims about the past could be checked against the evidence.",
         "answer": "relativism"
       },
       {
-        "text": "Critics of ___ point out that a claim cannot be both true for you and false for me without some shared standard.",
+        "text": "Critics of cultural ___ point out that a claim cannot be both true for you and false for me without some shared standard.",
         "answer": "relativism"
       }
     ],
     "misuse": [
       {
-        "text": "Her relativism was obvious when she measured the length of the table with a ruler.",
-        "why": "Relativism is a claim about truth and values; measuring a table is not a philosophical view."
+        "text": "He showed his relativism by visiting all his relatives at New Year.",
+        "why": "Relativism is a philosophical view that truth and values depend on viewpoint; it has nothing to do with relatives."
       },
       {
-        "text": "Her relativism made her a brilliant cook, who could make anything from any country.",
-        "why": "Relativism is a philosophical view about truth and values, not a skill or a fondness for varied food."
+        "text": "Einstein's relativism changed the way physicists think about space and time.",
+        "why": "The physics theory is called relativity; relativism is a view about truth and values, not about measurement."
       }
     ],
     "partners": [
@@ -1249,8 +1249,8 @@
         "why": "Transitory means lasting only briefly; it is the opposite of what ancient mountains do."
       },
       {
-        "text": "Her transitory manner made her a very patient teacher, who listened to every question.",
-        "why": "Transitory describes what passes quickly, not a steady personality trait like patience."
+        "text": "The country is in a transitory period as it changes from a monarchy to a republic.",
+        "why": "Transitory means lasting only briefly; a period of change from one state to another is transitional."
       }
     ],
     "partners": [
@@ -1290,6 +1290,10 @@
       {
         "word": "transit",
         "note": "Transit means movement from one place to another, as in mass transit; the two words are related in root but not in meaning."
+      },
+      {
+        "word": "transitional",
+        "note": "Transitional describes a stage between one state and another, as in a transitional government; transitory describes something that does not last."
       }
     ],
     "roots": [
@@ -1355,7 +1359,7 @@
     ],
     "cloze": [
       {
-        "text": "After a long, quiet winter, the ___ children ran outside, shouting and chasing each other across the snow.",
+        "text": "Her ___ personality, sparkling, witty and full of charm, made her the centre of every party.",
         "answer": "vivacious"
       },
       {
@@ -1363,7 +1367,7 @@
         "answer": "vivacious"
       },
       {
-        "text": "The actress played a ___ widow whose laughter filled every room, a complete contrast to the gloomy script.",
+        "text": "The actress played a ___ widow, bubbling with charm and laughter, a complete contrast to the gloomy script.",
         "answer": "vivacious"
       }
     ],
@@ -1373,8 +1377,8 @@
         "why": "Vivacious describes lively energy; a dull lecture is the opposite of vivacious."
       },
       {
-        "text": "The vivacious ceiling was painted in shades of grey, with no decoration at all.",
-        "why": "Vivacious describes living energy and people's manner, not objects such as ceilings."
+        "text": "The vivacious colours of the painting seemed to shine out from the wall.",
+        "why": "Vivacious describes lively people and their manner; strong, bright colours are vivid."
       }
     ],
     "partners": [
@@ -1439,7 +1443,7 @@
     "sense": "extremely elaborate and ornate, sometimes to excess",
     "definition": "Extremely elaborate and ornate, sometimes so complicated that it becomes hard to follow.",
     "register": "formal",
-    "nuance": "Baroque describes the ornate European style of art, music and buildings from about 1600 to 1750, and in wider writing it means anything elaborately decorated or over-complicated. Used about rules, bureaucracy or arguments, it is critical and suggests too many layers. Keep the capital letter for the historical style.",
+    "nuance": "Baroque describes the ornate European style of art, music and buildings from about 1600 to 1750, and in wider writing it means anything elaborately decorated or over-complicated. Used about rules, bureaucracy or arguments, it is critical and suggests too many layers.",
     "everyday": "over-elaborate",
     "examples": [
       {
@@ -1448,7 +1452,7 @@
         "setting": "news"
       },
       {
-        "text": "Scholars link the baroque church interiors of southern Germany to the Church's wish to impress worshippers.",
+        "text": "Scholars describe the legal system as baroque, with overlapping courts and rules that few citizens could follow.",
         "form": "baroque",
         "setting": "academic"
       },
@@ -1475,22 +1479,22 @@
     ],
     "cloze": [
       {
-        "text": "Her latest novel is so ___ in its plot, with twelve interwoven families and four secret identities, that few readers finish it.",
+        "text": "Her latest novel is so ___ in its plot, piling elaborate detail on detail, with twelve interwoven families and four secret identities, that few readers finish it.",
         "answer": "baroque"
       },
       {
-        "text": "The architect loved ___ decoration: every column carved, every ceiling painted, and not a single plain wall left.",
+        "text": "The architect loved ___ decoration, the heavy, swirling excess of seventeenth-century churches: every column carved, every ceiling painted, and not a single plain wall left.",
         "answer": "baroque"
       },
       {
-        "text": "Rather than a clean, modern design, the new office block is a ___ building, crowded with gilt, marble and plaster swirls.",
+        "text": "Rather than a clean, modern design, the new office block is a ___ building in an over-the-top style, crowded with gilt, marble and plaster swirls.",
         "answer": "baroque"
       }
     ],
     "misuse": [
       {
-        "text": "The baroque concert was so plain and simple that it had only one note.",
-        "why": "Baroque describes elaborate, ornate work; a plain, simple piece is the opposite."
+        "text": "My bedroom is baroque because it is empty and has only a bed and a chair.",
+        "why": "Baroque means very elaborate and ornate, so an empty, plain room is the opposite."
       },
       {
         "text": "After the baroque storm, the sky cleared and the sun shone on the harbour.",
@@ -1600,12 +1604,12 @@
     ],
     "misuse": [
       {
-        "text": "The ethos of the river was very cold, so the swimmers wore wetsuits.",
-        "why": "Ethos describes the values or spirit of a group, not the temperature of a thing."
+        "text": "The ethos of the company is to make a profit of two million pounds this year.",
+        "why": "Ethos means the guiding values of a group, not a financial target or goal."
       },
       {
-        "text": "The ethos of the bridge was painted in red on both sides, so drivers could see it clearly.",
-        "why": "Ethos is an abstract set of values; a painted sign or a physical feature is not an ethos."
+        "text": "At university he studied ethos, learning what is morally right and wrong in medicine.",
+        "why": "The study of right and wrong is ethics; ethos is the shared spirit and values of a particular group."
       }
     ],
     "partners": [
@@ -1688,7 +1692,7 @@
         "setting": "news"
       },
       {
-        "text": "Fleeting changes to the rules give applicants too little time to adapt, so the process should stay stable.",
+        "text": "A fleeting reference in the report to the earlier error was the only sign that anyone had noticed it.",
         "form": "fleeting",
         "setting": "formal"
       },
@@ -1814,7 +1818,7 @@
         "answer": "simplistic"
       },
       {
-        "text": "Rather than a ___ account of the war, the book shows how many different forces shaped each battle.",
+        "text": "Rather than a ___ account that squeezes the war into a single cause, the book shows how many different forces shaped each battle.",
         "answer": "simplistic"
       },
       {
@@ -1824,8 +1828,8 @@
     ],
     "misuse": [
       {
-        "text": "The simplistic instructions on the box were so detailed that they took three hours to read.",
-        "why": "Simplistic describes ideas that ignore complexity, not instructions that are long and detailed."
+        "text": "I like this simplistic phone because it is very easy to use.",
+        "why": "Simplistic is a criticism of ideas that wrongly ignore complexity; for something pleasantly easy to use, say simple."
       },
       {
         "text": "The simplistic theory was extremely complex, with eleven equations and a long appendix.",
@@ -1941,7 +1945,7 @@
         "answer": "rescind"
       },
       {
-        "text": "Rather than ___ the rule, the committee simply added an exception for hospitals and schools.",
+        "text": "Rather than ___ the rule altogether, taking it off the books, the committee simply added an exception for hospitals and schools.",
         "answer": "rescind"
       }
     ],
@@ -1951,8 +1955,8 @@
         "why": "Rescind means officially cancel; it cannot mean cut or divide something."
       },
       {
-        "text": "The sailor rescinded the rope and tied the boat securely to the dock.",
-        "why": "Rescind is used for cancelling decisions or offers, not for untying or handling physical objects."
+        "text": "The police rescinded the child from the burning house.",
+        "why": "Rescind means to officially cancel; saving someone from danger is to rescue."
       }
     ],
     "partners": [
@@ -2062,7 +2066,7 @@
         "answer": "cliches"
       },
       {
-        "text": "A good editor will strike out any ___ that a reader could guess before reaching the end of the sentence.",
+        "text": "A good editor will strike out any ___, a phrase so overused that a reader could guess it before reaching the end of the sentence.",
         "answer": "cliche"
       }
     ],
@@ -2123,15 +2127,15 @@
   {
     "headword": "exalt",
     "pos": "v",
-    "sense": "praise highly, or raise to a higher status",
+    "sense": "praise very highly",
     "forms": [
       "exalts",
       "exalted",
       "exalting"
     ],
-    "definition": "To praise someone or something very highly, or to raise them to a higher status.",
+    "definition": "To praise someone or something very highly, often as better than anything else.",
     "register": "formal",
-    "nuance": "Exalt is a formal, rather elevated verb, used for praising a person, ideal or achievement very highly, or for lifting someone to a higher rank. It can carry a note of reverence or of exaggeration. It is common in historical and literary writing; in essays, plainer praise is often clearer.",
+    "nuance": "Exalt is a formal, rather elevated verb, used for praising a person, ideal or achievement very highly, as if it stood above all others. It can carry a note of reverence or of exaggeration. It is common in historical and literary writing; in essays, plainer praise is often clearer.",
     "everyday": "praise highly",
     "examples": [
       {
@@ -2155,7 +2159,7 @@
         "setting": "formal"
       },
       {
-        "text": "The old king had exalted his cousin to the rank of duke, and the court whispered about the favour.",
+        "text": "The old storyteller exalted the dead king in every tale, making him braver and wiser than any real man.",
         "form": "exalted",
         "setting": "fiction"
       },
@@ -2167,7 +2171,7 @@
     ],
     "cloze": [
       {
-        "text": "The town council wanted to ___ its founder as a hero, placing a bronze statue in the main square.",
+        "text": "The town council wanted to ___ its founder, praising him far above every other citizen, and placed a bronze statue in the main square.",
         "answer": "exalt"
       },
       {
@@ -2175,18 +2179,18 @@
         "answer": "exalt"
       },
       {
-        "text": "The poem ___ the simple life of farmers, making their daily work seem noble and full of meaning.",
+        "text": "The poem ___ the simple life of farmers, praising it to the skies and making their daily work seem noble and full of meaning.",
         "answer": "exalts"
       }
     ],
     "misuse": [
       {
-        "text": "The fierce storm exalted the village, flattening every roof and wall in its path.",
-        "why": "Exalt means to praise or raise in status; it does not mean damage or destruction."
+        "text": "The team exalted when they heard they had won the cup, and they danced in the street.",
+        "why": "Exalt means to praise highly; to rejoice openly at your own success is exult."
       },
       {
-        "text": "He exalted the kettle so that it would boil faster on the stove.",
-        "why": "Exalt is used for people, ideals and achievements, not for making objects work faster."
+        "text": "He exalted his hand to answer the question.",
+        "why": "Exalt means to praise someone highly, not to physically lift something; the verb needed is raise."
       }
     ],
     "partners": [
@@ -2206,7 +2210,7 @@
     "synonyms": [
       {
         "word": "extol",
-        "vs": "Extol means to praise warmly and publicly; exalt is more elevated and can also mean raising someone in rank."
+        "vs": "Extol means to praise warmly and publicly; exalt is more elevated and suggests setting the person above everyone else."
       },
       {
         "word": "glorify",
@@ -2214,7 +2218,7 @@
       },
       {
         "word": "laud",
-        "vs": "Laud is a formal word for praising loudly or widely; exalt also covers raising someone to a higher position."
+        "vs": "Laud is a formal word for praising loudly or widely; exalt suggests praising someone as being above all others."
       }
     ],
     "antonyms": [
@@ -2291,7 +2295,7 @@
     ],
     "cloze": [
       {
-        "text": "Faced with a choice between her career and her family, she found herself in a ___ she could not easily escape.",
+        "text": "Unsure what to do, with every choice looking bad, she found herself in a ___ she could not easily escape.",
         "answer": "quandary"
       },
       {
@@ -2299,18 +2303,18 @@
         "answer": "quandary"
       },
       {
-        "text": "The doctor faced an ethical ___: should she tell the patient the truth, or spare her family the pain?",
+        "text": "The doctor was in an ethical ___ and could not decide what to do: tell the patient the truth, or spare her family the pain?",
         "answer": "quandary"
       }
     ],
     "misuse": [
       {
-        "text": "We were in a quandary about the weather, so we packed our swimming costumes and sun cream.",
-        "why": "A quandary is a hard choice between bad options, which is stronger than simply not knowing the weather."
+        "text": "We had a quandary with the neighbours last night, shouting and slamming doors until midnight.",
+        "why": "A quandary is a state of uncertainty about what to do, not a quarrel or noisy argument."
       },
       {
-        "text": "The quandary of the village was its beautiful church and friendly shops, which made it a lovely place to live.",
-        "why": "Quandary describes a difficult choice or uncertain situation, not a feature of a place."
+        "text": "The quandary was very easy, so we simply chose the cheaper option.",
+        "why": "A quandary is a hard choice or a puzzle with no clear answer, so it cannot be easy."
       }
     ],
     "partners": [
@@ -2402,7 +2406,7 @@
         "answer": "penitent"
       },
       {
-        "text": "The boy was not ___ at all; he shrugged and said the broken window was the fault of the football.",
+        "text": "The boy was not ___ at all and showed no wish to make amends; he shrugged and said the broken window was the fault of the football.",
         "answer": "penitent"
       },
       {
@@ -2416,8 +2420,8 @@
         "why": "Penitent describes sorrow for a wrong; flying a plane as planned involves no wrongdoing."
       },
       {
-        "text": "The penitent cat sat by the fire, purring quietly while the family read their books.",
-        "why": "Penitent describes sorrow for wrongdoing; a contented cat feels no remorse, so the word does not fit."
+        "text": "I was penitent for my friend when his dog died.",
+        "why": "Penitent means sorry for your own wrongdoing, not sympathy for someone else's sadness."
       }
     ],
     "partners": [
@@ -2446,7 +2450,7 @@
       },
       {
         "word": "contrite",
-        "vs": "Contrite is formal and common in apology contexts; penitent is warmer, suggesting a sincere wish to make amends."
+        "vs": "Contrite stresses feeling crushed by guilt; penitent stresses the sorrow shown and a wish to make amends."
       }
     ],
     "antonyms": [
@@ -2520,7 +2524,7 @@
     ],
     "cloze": [
       {
-        "text": "The old clerk had a ___ for finding errors in the accounts, so the auditors valued him highly.",
+        "text": "The old clerk had a natural ___ for finding errors in the accounts, an inclination nobody had taught him, so the auditors valued him highly.",
         "answer": "proclivity"
       },
       {
@@ -2534,12 +2538,12 @@
     ],
     "misuse": [
       {
-        "text": "Our proclivity was a new car, which we bought with the money from the sale of the house.",
-        "why": "Proclivity means an inclination or tendency, not a possession you can buy."
+        "text": "He has a proclivity to be sad because his dog died yesterday.",
+        "why": "A proclivity is a lasting natural tendency; sadness caused by one event is a passing state, not a proclivity."
       },
       {
-        "text": "The proclivity of the storm was to clear up by noon and leave the streets dry.",
-        "why": "Proclivity describes a person's natural tendency; weather does not have one."
+        "text": "She showed great proclivity in the exam and got the top mark.",
+        "why": "Proclivity means a natural inclination, not skill or achievement; the word needed is ability."
       }
     ],
     "partners": [
@@ -2647,7 +2651,7 @@
         "answer": "cataclysmic"
       },
       {
-        "text": "Although the reform looked ___ at first, its effects were gradual, and most schools carried on much as before.",
+        "text": "Although the reform looked ___ at first, as if it would wreck and remake every school overnight, its effects were gradual, and most schools carried on much as before.",
         "answer": "cataclysmic"
       },
       {
@@ -2860,7 +2864,7 @@
         "setting": "news"
       },
       {
-        "text": "Please keep your answer terse and direct, giving the decision first and the reasons in one short paragraph.",
+        "text": "The committee's terse minutes record each decision in a single line, with no discussion of the reasons.",
         "form": "terse",
         "setting": "formal"
       },
@@ -3003,26 +3007,26 @@
     ],
     "cloze": [
       {
-        "text": "The historian traced how ___ reshaped trade routes, languages and borders across Africa and Asia.",
+        "text": "The historian traced how ___, the system of settling and ruling distant lands, reshaped trade routes, languages and borders across Africa and Asia.",
         "answer": "colonialism"
       },
       {
-        "text": "Many critics see the land and tax rules as part of ___, the system that let a distant power rule through force and paperwork.",
+        "text": "Many critics see the land and tax rules as part of ___, the system of settlers and officials who ruled overseas lands through force and paperwork.",
         "answer": "colonialism"
       },
       {
-        "text": "The museum's display on ___ admits that many treasures were taken by force from the lands the empire ruled.",
+        "text": "The museum's display on ___ admits that settlers and officials took many treasures by force from the lands they governed.",
         "answer": "colonialism"
       }
     ],
     "misuse": [
       {
-        "text": "The colonialism of the village was that everyone grew their own vegetables and shared the harvest.",
-        "why": "Colonialism means foreign rule and exploitation; it does not describe a friendly village or self-run farms."
+        "text": "The company showed its colonialism by opening a shop in every city.",
+        "why": "Colonialism is political control and exploitation of other lands, not ordinary business growth."
       },
       {
-        "text": "The school decided to hold a colonialism to celebrate the start of the new term.",
-        "why": "Colonialism is a political system of rule over others, not an event or a party."
+        "text": "My teacher says colonialism is when a country gains independence from another.",
+        "why": "Colonialism is rule over another land; gaining independence is the opposite, called decolonisation."
       }
     ],
     "partners": [
@@ -3114,7 +3118,7 @@
     ],
     "cloze": [
       {
-        "text": "The school adopted a ___ approach to learning, combining maths, art, sport and care for each pupil's wellbeing.",
+        "text": "The school adopted a ___ approach to learning, treating each pupil as a whole person by combining maths, art, sport and wellbeing.",
         "answer": "holistic"
       },
       {
@@ -3122,7 +3126,7 @@
         "answer": "holistic"
       },
       {
-        "text": "Her critics wanted a ___ review of the policy, examining every department rather than one or two parts.",
+        "text": "Her critics wanted a ___ review that treated the departments as linked parts of one system rather than looking at each in isolation.",
         "answer": "holistic"
       }
     ],
@@ -3132,8 +3136,8 @@
         "why": "Holistic means considering the whole, so fixing one part while ignoring the rest is the opposite."
       },
       {
-        "text": "The holistic football team scored twice by heading the ball into the net.",
-        "why": "Holistic describes a whole-system view; it has nothing to do with the head or other body parts."
+        "text": "The report was holistic because it listed every figure to three decimal places.",
+        "why": "Holistic means seeing the whole as connected, not being detailed or exact about small parts."
       }
     ],
     "partners": [
@@ -3301,7 +3305,7 @@
     "headword": "uncanny",
     "pos": "adj",
     "sense": "strange and unsettling, or unnaturally accurate",
-    "definition": "Strange and slightly frightening, as if something supernatural or unnatural were happening.",
+    "definition": "Strange in an unsettling way, as if something unnatural were at work, often because it is too exact.",
     "register": "neutral",
     "nuance": "Uncanny describes something strange in an unsettling way, often a resemblance or a coincidence that seems too exact to be natural. It is used in fiction and everyday talk. It is also used as praise for almost supernatural accuracy or sense: an uncanny sense of direction is remarkably good.",
     "everyday": "spooky",
@@ -3350,14 +3354,14 @@
         "answer": "uncanny"
       },
       {
-        "text": "After the lights failed, the village fell into an ___ quiet, broken only by a distant bell.",
+        "text": "The echo repeated her words with an ___ exactness, as if someone in the cave were copying her voice.",
         "answer": "uncanny"
       }
     ],
     "misuse": [
       {
-        "text": "Her uncanny cake was ordinary in every way, with a plain sponge and no icing.",
-        "why": "Uncanny suggests something strange or eerie, so it cannot describe an ordinary cake."
+        "text": "I felt uncanny, so I went to bed early and slept well.",
+        "why": "Uncanny describes things that seem strange or eerie, not how a person feels when tired or unwell."
       },
       {
         "text": "The uncanny rain soaked the town for three days, so everyone stayed indoors and read.",
@@ -3463,12 +3467,12 @@
     ],
     "misuse": [
       {
-        "text": "Since the new rules are already in force, the question of whether they are fair is moot.",
-        "why": "Here moot means still open to debate, but the sentence treats the question as settled or irrelevant."
+        "text": "Everyone knows the earth orbits the sun, so whether it does is a moot point.",
+        "why": "Moot means open to debate; whether the earth orbits the sun is settled fact, so it is not moot."
       },
       {
-        "text": "The moot bread was so fresh and warm that we ate every slice before dinner.",
-        "why": "Moot means debatable and open to argument; it cannot describe bread or any food."
+        "text": "He was moot after the shock and could not say a word.",
+        "why": "Moot means open to debate; the word meaning silent is mute."
       }
     ],
     "partners": [
@@ -3560,11 +3564,11 @@
     ],
     "cloze": [
       {
-        "text": "The actress's performance won her a shelf full of ___, including the top prize from the critics.",
+        "text": "The actress's performance won her a flood of ___, from glowing reviews to the top prize from the critics.",
         "answer": "accolades"
       },
       {
-        "text": "The scientist received a rare ___ when the academy named her its youngest fellow.",
+        "text": "The scientist received a rare public ___, a sign of her peers' admiration, when the academy named her its youngest fellow.",
         "answer": "accolade"
       },
       {
@@ -3574,12 +3578,12 @@
     ],
     "misuse": [
       {
-        "text": "The accolade on his car was a long scratch that he had caused in the car park.",
-        "why": "An accolade is an honour or praise for an achievement, not damage or a scratch."
+        "text": "He accolades his students every day, so they feel proud of their work.",
+        "why": "Accolade is a noun, not a verb; the verb needed is praise."
       },
       {
-        "text": "The accolade of the concert was a fierce argument between the musicians and the audience.",
-        "why": "Accolade means praise, so an argument cannot be an accolade."
+        "text": "The critics gave the play a harsh accolade, calling it dull and slow.",
+        "why": "An accolade is praise or an honour, so it cannot be harsh criticism."
       }
     ],
     "partners": [
@@ -3686,7 +3690,7 @@
         "answer": "debunk"
       },
       {
-        "text": "Once the old theory had been ___ by new measurements, the textbooks quietly dropped it.",
+        "text": "Once the popular belief that bats are blind had been ___ by simple observation, the textbooks quietly dropped it.",
         "answer": "debunked"
       },
       {
@@ -3700,8 +3704,8 @@
         "why": "To debunk is to show a belief is false; publishing a discovery does not do that."
       },
       {
-        "text": "The magician debunked the rabbit from the hat, and the audience cheered loudly.",
-        "why": "Debunk means to expose a claim as false, not to remove or produce something."
+        "text": "The engineers debunked the fault in the engine and repaired it.",
+        "why": "Debunk means to show a belief or claim is false; fixing a mechanical fault is not debunking."
       }
     ],
     "partners": [
@@ -3800,7 +3804,7 @@
         "answer": "dogma"
       },
       {
-        "text": "Rather than defend a ___ about the past, the historian simply followed the evidence wherever it led.",
+        "text": "Rather than defend an unquestionable ___ about the past, the historian simply followed the evidence wherever it led.",
         "answer": "dogma"
       },
       {
