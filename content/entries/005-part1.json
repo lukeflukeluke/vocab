@@ -133,7 +133,7 @@
         "setting": "news"
       },
       {
-        "text": "The committee accepted that the margin of error was infinitesimal for the purposes of this assessment.",
+        "text": "The auditors concluded that the risk of fraud was infinitesimal, so no further investigation was needed.",
         "form": "infinitesimal",
         "setting": "formal"
       },
@@ -158,7 +158,7 @@
         "answer": "infinitesimal"
       },
       {
-        "text": "Compared with the vast budget, the cost of the new sign was ___: a few pounds, hardly noticeable at all.",
+        "text": "In early calculus, a quantity described as ___ was smaller than any number you could name, yet not quite zero.",
         "answer": "infinitesimal"
       }
     ],
@@ -168,8 +168,8 @@
         "why": "Infinitesimal means extremely small, so it cannot describe huge mountains."
       },
       {
-        "text": "The infinitesimal lecture ran for three hours, and the students left exhausted.",
-        "why": "Infinitesimal describes size or amount. A three-hour lecture is not small, however dull it feels."
+        "text": "The infinitesimal supply of sand on the beach means that it will never run out.",
+        "why": "Infinitesimal means extremely small. The word for something endless is infinite, which is easily confused with it."
       }
     ],
     "partners": [
@@ -183,9 +183,7 @@
       "Though infinitesimal, the difference..."
     ],
     "family": [
-      "infinitesimally",
-      "infinite",
-      "infinity"
+      "infinitesimally"
     ],
     "synonyms": [
       {
@@ -215,6 +213,7 @@
     ],
     "siblings": [
       "infinity",
+      "infinite",
       "finite"
     ],
     "tags": [
@@ -269,7 +268,7 @@
         "answer": "jubilant"
       },
       {
-        "text": "Instead of looking ___ about the win, the captain sat quietly and spoke only of the players who had been injured.",
+        "text": "Back at the harbour, the ___ fishermen danced on the quay and hugged one another after winning the regional cup.",
         "answer": "jubilant"
       },
       {
@@ -300,7 +299,6 @@
     "family": [
       "jubilate",
       "jubilation",
-      "jubilee",
       "jubilantly"
     ],
     "synonyms": [
@@ -310,7 +308,7 @@
       },
       {
         "word": "exultant",
-        "vs": "Exultant is more intense and triumphant, suited to a rival defeated; jubilant is warmer and less grand."
+        "vs": "Exultant is more intense and often shows triumph over a rival; jubilant is warmer and more about shared celebration."
       },
       {
         "word": "euphoric",
@@ -392,8 +390,8 @@
     ],
     "misuse": [
       {
-        "text": "The pensive new bridge will carry trains across the river by next spring.",
-        "why": "Pensive describes a person's thoughtful mood, not a thing like a bridge."
+        "text": "It was very pensive of you to bring me flowers when I was ill.",
+        "why": "Pensive means quietly deep in thought. Considerate or kind is thoughtful, which is a different meaning."
       },
       {
         "text": "The pensive audience cheered loudly and laughed at every joke.",
@@ -484,19 +482,19 @@
         "setting": "formal"
       },
       {
-        "text": "Expediting the crossing, the captain ordered every sail raised and the crew to row through the calm night.",
+        "text": "Expediting the crossing, the captain ordered every sail raised before the wind could change.",
         "form": "expediting",
         "setting": "fiction"
       },
       {
-        "text": "Expedite the review of the evidence, and the court can reach its verdict before the summer recess.",
+        "text": "If the clerks expedite the review of the evidence, the court can reach its verdict before the summer recess.",
         "form": "expedite",
         "setting": "academic"
       }
     ],
     "cloze": [
       {
-        "text": "Because the flood had cut the main road, the aid agency asked the army to ___ its supply convoys through the hills.",
+        "text": "Because the flood had cut the main road, the aid agency asked the army to ___ the delivery of food to the villages by helicopter.",
         "answer": "expedite"
       },
       {
@@ -510,12 +508,12 @@
     ],
     "misuse": [
       {
-        "text": "The lawyer expedited the case by adding three extra weeks of delay.",
-        "why": "Expedite means to speed up, so adding delay is the opposite of what the word describes."
+        "text": "The new software expedites to finish the tasks faster.",
+        "why": "Expedite needs an object: you expedite a process or a task. It is not followed by \"to\" and a verb."
       },
       {
-        "text": "The shop will expedite its prices, raising them every hour so customers stay alert.",
-        "why": "Expedite is about speed in a process. Changing prices often is not a process being sped up."
+        "text": "Cutting the safety checks was a very expedite choice, since it saved time.",
+        "why": "Expedite is a verb meaning to speed up. The adjective meaning convenient or practical is expedient."
       }
     ],
     "partners": [
@@ -529,7 +527,6 @@
       "To expedite the process, the department..."
     ],
     "family": [
-      "expedition",
       "expeditious",
       "expeditiously"
     ],
@@ -564,7 +561,11 @@
         "meaning": "to free from hindrance, to make ready (Latin)"
       }
     ],
-    "siblings": [],
+    "siblings": [
+      "expedient",
+      "expedition",
+      "impede"
+    ],
     "tags": [
       "change"
     ]
@@ -757,8 +758,8 @@
         "why": "Eclectic means drawn from many sources, so it cannot describe a talk on a single idea."
       },
       {
-        "text": "The eclectic detective solved the case by reading one clue and ignoring all the others.",
-        "why": "Eclectic describes a mix of many sources. Choosing to use only one clue is the opposite of that."
+        "text": "Our eclectic neighbour talks to his plants and wears a cape to the shops.",
+        "why": "Eclectic means drawing on many sources. A person with odd habits is eccentric, a different word."
       }
     ],
     "partners": [
@@ -873,12 +874,12 @@
     ],
     "misuse": [
       {
-        "text": "The gardener rebuked the rose bush with a layer of compost to help it grow.",
-        "why": "Rebuke means to criticise someone sharply. Feeding a plant is a different action, which compost does."
+        "text": "The teacher rebuked that the class had arrived late.",
+        "why": "Rebuke takes a person as its object: she rebuked the class. It cannot be followed by a \"that\" clause."
       },
       {
         "text": "She rebuked her friend's kind offer of help, and they went on to share a lovely lunch.",
-        "why": "Rebuke means criticise a person. To turn down an offer you would decline or refuse it."
+        "why": "Rebuke means to criticise a person sharply. To turn down an offer you would decline it, or rebuff it."
       }
     ],
     "partners": [
@@ -915,6 +916,10 @@
       {
         "word": "rebut",
         "note": "To rebut is to argue that a claim is false. To rebuke is to criticise someone for their behaviour."
+      },
+      {
+        "word": "rebuff",
+        "note": "To rebuff is to reject an offer or advance bluntly. To rebuke is to criticise someone for their behaviour."
       }
     ],
     "roots": [],
@@ -976,18 +981,18 @@
         "answer": "affluent"
       },
       {
-        "text": "The charity wanted to help the poor, not the ___ donors who already gave to every good cause in town.",
+        "text": "In an ___ society, where most households own a car, a computer and several televisions, waste becomes a serious problem.",
         "answer": "affluent"
       }
     ],
     "misuse": [
       {
-        "text": "The affluent soup was thin and cold, so the guests left most of it in their bowls.",
-        "why": "Affluent describes people or places with plenty of money, not food."
+        "text": "The factory poured affluent into the river, and the fish began to die.",
+        "why": "Affluent means wealthy. The liquid waste from a factory is effluent, a word that sounds alike."
       },
       {
-        "text": "Her affluent apology was so sincere that everyone forgave her at once.",
-        "why": "Affluent means wealthy, so it cannot describe an apology."
+        "text": "She is an affluent speaker who can talk for an hour without notes.",
+        "why": "Affluent means wealthy. A person who speaks smoothly and easily is fluent."
       }
     ],
     "partners": [
@@ -1001,8 +1006,7 @@
       "The gap between affluent and..."
     ],
     "family": [
-      "affluence",
-      "affluently"
+      "affluence"
     ],
     "synonyms": [
       {
@@ -1015,7 +1019,7 @@
       },
       {
         "word": "moneyed",
-        "vs": "Moneyed is informal and can sound old-fashioned; affluent is more formal and common in social writing."
+        "vs": "Moneyed is a dated, slightly literary word for people with money; affluent is the usual formal term in social writing."
       }
     ],
     "antonyms": [
@@ -1097,7 +1101,7 @@
         "answer": "rustic"
       },
       {
-        "text": "The painting showed a ___ scene, with haymakers resting under a tree and a dog asleep beside the cart.",
+        "text": "The cabin was deliberately ___: bare logs, a rough table and an iron stove, with no attempt at polish or luxury.",
         "answer": "rustic"
       }
     ],
@@ -1122,8 +1126,7 @@
       "Romantic writers praised rustic..."
     ],
     "family": [
-      "rusticity",
-      "rusticate"
+      "rusticity"
     ],
     "synonyms": [
       {
@@ -1214,14 +1217,14 @@
         "answer": "ruminate"
       },
       {
-        "text": "She would ___ for hours over a single line of poetry, trying to hear every shade of its meaning.",
+        "text": "Like a cow chewing the cud, she would ___ for hours over a single line of poetry, going back to it again and again.",
         "answer": "ruminate"
       }
     ],
     "misuse": [
       {
-        "text": "After the exam, she ruminated for ten seconds and then went straight to the bus stop.",
-        "why": "Ruminate means thinking deeply and at length, so it cannot describe a brief pause."
+        "text": "She ruminated the problem all weekend without telling anyone.",
+        "why": "Ruminate needs a preposition: you ruminate on, over or about a problem. It cannot take the problem directly."
       },
       {
         "text": "I ruminated my lunch and then had a long nap in the garden.",
@@ -1334,8 +1337,8 @@
     ],
     "misuse": [
       {
-        "text": "The farmer's libel was a fine new barn built from red brick and timber.",
-        "why": "Libel is a false, damaging statement about a person. It is not a building."
+        "text": "He was sued for libel after he spread the false story by word of mouth at the pub.",
+        "why": "Libel is a false statement in writing or broadcast. A spoken false statement that damages someone is slander."
       },
       {
         "text": "Her harsh but accurate review was a libel, since every word of her criticism was true.",
@@ -1388,7 +1391,7 @@
     "siblings": [],
     "origin": "From Latin libellus, 'little book', which came to mean a written accusation.",
     "tags": [
-      "feeling",
+      "law",
       "society"
     ]
   },
@@ -1520,7 +1523,7 @@
         "setting": "academic"
       },
       {
-        "text": "My friend says the club is a theocracy, because only the oldest members are allowed to make the rules.",
+        "text": "Our teacher says Tibet under the Dalai Lamas was a theocracy, so I need to read more before the test.",
         "form": "theocracy",
         "setting": "conversation"
       },
@@ -1551,8 +1554,8 @@
     ],
     "misuse": [
       {
-        "text": "The theocracy of the rainforest meant that no two trees were allowed to grow close together.",
-        "why": "Theocracy means government by religious rule. It cannot describe how trees are spaced."
+        "text": "She studied theocracy, the belief that a god created the world and rules it.",
+        "why": "Theocracy is government by religious leaders in the name of a god. It is not belief in a god."
       },
       {
         "text": "Since the new chief executive makes every decision alone, the company is now a theocracy.",
@@ -1661,7 +1664,7 @@
         "answer": "endemic"
       },
       {
-        "text": "Years of poor planning had made overcrowding ___ in the prison, a permanent feature rather than a short-term problem.",
+        "text": "Years of poor planning had made overcrowding ___ to the prison system, a built-in feature rather than a short-term problem.",
         "answer": "endemic"
       },
       {
@@ -1749,9 +1752,9 @@
       "subsided",
       "subsiding"
     ],
-    "definition": "To become less strong, less intense or less violent, or to sink to a lower level.",
+    "definition": "To become less strong, less intense or less violent, usually gradually.",
     "register": "formal",
-    "nuance": "Subside describes something, such as a storm, anger, a crisis or a noise, that gradually becomes weaker or quieter. It often implies calm after a period of strong feeling or action. Academic writers use it of unrest, debate or inflation; for the physical sense of ground sinking, subside is correct but less common.",
+    "nuance": "Subside describes something, such as a storm, anger, a crisis or a noise, that gradually becomes weaker or quieter. It often implies calm after a period of strong feeling or action. Academic writers use it of unrest, debate, panic or inflation.",
     "everyday": "die down",
     "examples": [
       {
@@ -1780,7 +1783,7 @@
         "setting": "formal"
       },
       {
-        "text": "Ground in the valley began to subside as the water table fell, cracking several of the old farm buildings.",
+        "text": "Panic over the new virus began to subside as the figures showed fewer cases each week, and researchers returned to their usual work.",
         "form": "subside",
         "setting": "academic"
       }
@@ -1801,12 +1804,12 @@
     ],
     "misuse": [
       {
-        "text": "The team subsided the ball into the net, scoring a goal in the final minute.",
-        "why": "Subside means to lessen or sink. It cannot mean to put a ball into a net."
+        "text": "The nurse subsided the pain with a gentle injection.",
+        "why": "Subside never takes an object. Pain can subside by itself, but you cannot subside it; you would relieve or ease it."
       },
       {
-        "text": "Her enthusiasm subsided by growing louder each day.",
-        "why": "Subside means to lessen. Growing louder is the opposite."
+        "text": "The government subsided the new railway to keep tickets cheap.",
+        "why": "Subside means to die down. Paying part of the cost of something is to subsidise it."
       }
     ],
     "partners": [
@@ -1825,7 +1828,7 @@
     "synonyms": [
       {
         "word": "abate",
-        "vs": "Abate is formal and often used for a storm, a fever or a feeling; subside is more general and can also describe ground sinking."
+        "vs": "Abate is formal and often used for a storm, a fever or a feeling; subside is more general and suggests calming after a peak."
       },
       {
         "word": "ease",
@@ -1843,7 +1846,7 @@
     "confusables": [
       {
         "word": "subsidise",
-        "note": "To subsidise is to pay part of the cost of something. Subside means to become calmer or to sink."
+        "note": "To subsidise is to pay part of the cost of something. Subside means to become calmer or less intense."
       }
     ],
     "roots": [
@@ -1886,7 +1889,7 @@
         "setting": "academic"
       },
       {
-        "text": "Look, I can see you feel some contrition, but saying sorry once is not enough.",
+        "text": "He sent flowers and a long note full of contrition, but she still did not want to see him.",
         "form": "contrition",
         "setting": "conversation"
       },
@@ -1916,7 +1919,7 @@
         "answer": "contrition"
       },
       {
-        "text": "Judges often look for ___ when deciding how lenient to be, since sincere sorrow can reduce a sentence.",
+        "text": "Before granting forgiveness, the priest wanted to know whether the young man's ___ was true sorrow for his sin or only fear of punishment.",
         "answer": "contrition"
       }
     ],
@@ -2089,7 +2092,7 @@
     "definition": "In a way that seems reasonable and likely to be true, though not yet proved.",
     "register": "formal",
     "nuance": "Plausibly means in a way that sounds believable, though it may later turn out to be false. It is a hedging word, useful for presenting an explanation or argument that is credible but not yet tested. Learners often use probably instead, but plausibly is precise about how a claim seems to a reader.",
-    "everyday": "convincingly",
+    "everyday": "believably",
     "examples": [
       {
         "text": "The senator spoke plausibly about jobs and taxes, so many voters did not notice that his figures were wrong.",
@@ -2117,14 +2120,14 @@
         "setting": "formal"
       },
       {
-        "text": "A plausibly reconstructed diet explains the skeleton's wear, although no direct evidence of food survives.",
+        "text": "The skeleton's wear can plausibly be explained by a diet of coarse grain, although no direct evidence of food survives.",
         "form": "plausibly",
         "setting": "academic"
       }
     ],
     "cloze": [
       {
-        "text": "The witness described the events ___, with a clear timeline and details that fitted the other evidence, so the jury believed her.",
+        "text": "The defendant explained the missing money so ___ that the jury hesitated, even though the bank records did not support him.",
         "answer": "plausibly"
       },
       {
@@ -2249,14 +2252,14 @@
         "answer": "rapprochement"
       },
       {
-        "text": "After years of quarrels, the brothers' ___ began when they finally sat down together to talk about their father's will.",
+        "text": "The president's visit was the first sign of ___ between the two nations, whose embassies had been closed for forty years.",
         "answer": "rapprochement"
       }
     ],
     "misuse": [
       {
-        "text": "The rapprochement between the two skaters was a dramatic new jump that won them gold.",
-        "why": "Rapprochement is about restoring friendship. It is not a physical move in sport."
+        "text": "Their rapprochement was so strong that they could finish each other's sentences.",
+        "why": "Rapprochement is the process of becoming friendly again after conflict. A close, easy understanding is called rapport."
       },
       {
         "text": "The rapprochement between the candidates made the debate fiercer than ever.",
@@ -2301,8 +2304,7 @@
       }
     ],
     "siblings": [
-      "approach",
-      "approximate"
+      "approach"
     ],
     "origin": "From French rapprocher, 'to bring close again', from re- (again) and approcher (to approach).",
     "tags": [
@@ -2371,8 +2373,8 @@
         "why": "Reticent describes someone who holds back. It does not describe a crowd cheering loudly."
       },
       {
-        "text": "Her reticent generosity gave away every penny she had in the first week.",
-        "why": "Reticent is about holding back words or feelings, so it cannot describe lavish giving."
+        "text": "He was reticent to lend me his car because I had crashed it once before.",
+        "why": "Reticent means unwilling to speak or reveal things. For unwillingness to do something, use reluctant."
       }
     ],
     "partners": [
@@ -2476,7 +2478,7 @@
         "answer": "impartial"
       },
       {
-        "text": "A judge who is ___ must not hear a case in which her own family is involved, even if she believes she is fair.",
+        "text": "A judge must be seen to be ___, so she must not hear a case in which her own family is involved, even if she believes she is fair.",
         "answer": "impartial"
       },
       {
@@ -2511,7 +2513,7 @@
     "synonyms": [
       {
         "word": "neutral",
-        "vs": "Neutral describes someone who takes no side at all; impartial describes someone who judges by fair standards even while holding a view."
+        "vs": "Neutral means taking no side in a dispute; impartial means judging fairly, even when a judge must decide for one side."
       },
       {
         "word": "unbiased",
@@ -2573,7 +2575,7 @@
         "setting": "academic"
       },
       {
-        "text": "Honestly, the way the film treats the villagers feels like imperialism all over again.",
+        "text": "Our history teacher says the railways were built for imperialism, to move goods out of the colony, not to help local people.",
         "form": "imperialism",
         "setting": "conversation"
       },
@@ -2599,7 +2601,7 @@
         "answer": "imperialism"
       },
       {
-        "text": "Many nationalist leaders in the twentieth century campaigned against ___, demanding that colonies be allowed to govern themselves.",
+        "text": "Many nationalist leaders campaigned against ___ in all its forms, whether it worked through armies, through trade or through culture.",
         "answer": "imperialism"
       },
       {
@@ -2769,8 +2771,8 @@
     ],
     "confusables": [
       {
-        "word": "incident",
-        "note": "An incident is a single event, often unexpected. Incremental describes change that builds up step by step."
+        "word": "incidental",
+        "note": "Incidental means minor or happening by chance. Incremental describes change that builds up in small steps."
       }
     ],
     "roots": [
@@ -2836,7 +2838,7 @@
     ],
     "cloze": [
       {
-        "text": "Before using the new microscope, the lab team had to ___ its lenses against a known slide, so that measurements were reliable.",
+        "text": "Before using the new microscope, the lab team had to ___ it against a slide ruled in exact units, so that measurements were reliable.",
         "answer": "calibrate"
       },
       {
@@ -2850,8 +2852,8 @@
     ],
     "misuse": [
       {
-        "text": "She calibrated the cake in the oven and it came out perfectly round.",
-        "why": "Calibrate means checking or adjusting a measure against a standard. It does not mean baking or shaping food."
+        "text": "I calibrated the number of guests at about thirty before ordering the food.",
+        "why": "Calibrate means to set or check a measuring tool against a standard. Making a rough guess at a number is to estimate."
       },
       {
         "text": "After the storm, the council calibrated the new bridge so that it could carry heavier traffic.",
@@ -2949,7 +2951,7 @@
         "answer": "monograph"
       },
       {
-        "text": "The historian's ___ on the Hanseatic League took a decade to write and runs to more than six hundred pages.",
+        "text": "Unlike a textbook that surveys a whole field, the historian's ___ on the Hanseatic League examined that one subject in depth over six hundred pages.",
         "answer": "monograph"
       },
       {
@@ -2959,8 +2961,8 @@
     ],
     "misuse": [
       {
-        "text": "The monograph of the sea was rough, with a stormy tide and a wild wind every morning.",
-        "why": "A monograph is a scholarly book, not a description of weather."
+        "text": "The actor delivered a long monograph alone on the stage, speaking his thoughts aloud.",
+        "why": "A monograph is a written scholarly study. A long speech by one person is a monologue."
       },
       {
         "text": "The chef wrote a monograph of recipes, each one a single page long, for the summer menu.",
@@ -2978,8 +2980,7 @@
       "This monograph argues that..."
     ],
     "family": [
-      "monographic",
-      "monographer"
+      "monographic"
     ],
     "synonyms": [
       {
@@ -3068,7 +3069,7 @@
     ],
     "cloze": [
       {
-        "text": "From the empty cups and the open window, the detective made a shrewd ___ that someone had left in a hurry.",
+        "text": "From the empty cups and the open window, the detective made a shrewd ___: a reasoned step from clues to the idea that someone had left in a hurry.",
         "answer": "inference"
       },
       {
@@ -3086,8 +3087,8 @@
         "why": "A clear announcement is not an inference. An inference is reasoned from evidence rather than stated outright."
       },
       {
-        "text": "The writer's inference was that the census results were wrong, and she stated it plainly in the first paragraph.",
-        "why": "A writer implies a meaning; the reader draws the inference. Stating a conclusion plainly is not inferring it."
+        "text": "In his speech the minister made an inference that the schools would close, so the audience began to worry.",
+        "why": "A speaker implies something; the audience draws the inference. The minister could only imply it."
       }
     ],
     "partners": [
@@ -3102,7 +3103,6 @@
     ],
     "family": [
       "infer",
-      "inferred",
       "inferential"
     ],
     "synonyms": [
@@ -3205,12 +3205,12 @@
     ],
     "misuse": [
       {
-        "text": "The suffrage of the flowers in the garden made the whole lawn bloom in May.",
-        "why": "Suffrage means the right to vote. It has nothing to do with plants or with suffering."
+        "text": "I cast my suffrage at the polling station yesterday morning.",
+        "why": "Suffrage is the right to vote, not the act of voting. What you cast at a polling station is a vote."
       },
       {
-        "text": "The committee's suffrage was granted in full, with every member voting to fund the new library.",
-        "why": "Suffrage is the right to vote, not the vote itself or the approval that follows."
+        "text": "The candidate won by a suffrage of two thousand votes.",
+        "why": "Suffrage is the right to vote, not a count of votes. A winning margin is a majority."
       }
     ],
     "partners": [
@@ -3230,7 +3230,7 @@
     "synonyms": [
       {
         "word": "franchise",
-        "vs": "Franchise is the everyday British word for the right to vote; suffrage is more formal and often used in history about campaigns for the vote."
+        "vs": "Franchise is a formal term for the right to vote, common in legal writing; suffrage is used more often for campaigns to win it."
       },
       {
         "word": "enfranchisement",
@@ -3316,12 +3316,12 @@
     ],
     "misuse": [
       {
-        "text": "The child's disdain for the vegetables made the whole family laugh, since she ate them with such delight.",
-        "why": "Disdain is contempt, so it cannot describe enjoying something."
+        "text": "The news that the factory would close filled the whole town with disdain.",
+        "why": "Disdain is contempt for a person or thing. The shock and worry caused by bad news is dismay."
       },
       {
-        "text": "The disdain of the river was so strong that it flooded the valley.",
-        "why": "Disdain is a feeling of contempt held by people. A river cannot feel it, and flooding is not a feeling."
+        "text": "She admired him so much that she treated him with disdain.",
+        "why": "Disdain is scorn and contempt, the opposite of admiration, so the two cannot go together."
       }
     ],
     "partners": [
@@ -3429,7 +3429,7 @@
     ],
     "cloze": [
       {
-        "text": "The press ___ the young surgeon's skill, praising her steady hands and her courage in the operating theatre.",
+        "text": "The press ___ the young surgeon in glowing articles, calling her the finest of her generation after the operation.",
         "answer": "lauded"
       },
       {
@@ -3552,7 +3552,7 @@
         "answer": "retribution"
       },
       {
-        "text": "The angry crowd cried out for ___ against the gang, wanting to see them punished at once, without a trial.",
+        "text": "Believers saw the plague as divine ___, a punishment sent to the city for its sins.",
         "answer": "retribution"
       }
     ],
@@ -3562,8 +3562,8 @@
         "why": "Retribution is punishment, not giving back property. Returning what was taken is restitution."
       },
       {
-        "text": "The retribution of the old garden took three years and a lot of new paint.",
-        "why": "Retribution means punishment for a wrong. Restoring something is restoration, so the word is wrong here."
+        "text": "He made a generous retribution to the charity every year.",
+        "why": "Retribution means punishment for a wrong. A gift of money to a cause is a contribution."
       }
     ],
     "partners": [
@@ -3680,8 +3680,8 @@
     ],
     "misuse": [
       {
-        "text": "The new mayor quickly entrenched the old fountain by repainting it bright red.",
-        "why": "Entrench means to establish something firmly against change. Painting a fountain is not entrenching it."
+        "text": "The landlord entrenched in his old position and refused to talk.",
+        "why": "Entrench takes an object (entrench his position) or is used as \"become entrenched\". It is not followed by \"in\" like this."
       },
       {
         "text": "The rain entrenched the garden, so every plant grew faster and stronger than before.",
@@ -3705,7 +3705,7 @@
     "synonyms": [
       {
         "word": "consolidate",
-        "vs": "Consolidate means to strengthen or combine something so it is more secure; entrench suggests making a bad or stubborn thing harder to remove."
+        "vs": "Consolidate means to strengthen or combine something so it is more secure; entrench stresses making a position hard to challenge or remove, often unfairly."
       },
       {
         "word": "ingrain",
@@ -3802,8 +3802,8 @@
         "why": "Interdisciplinary means combining two or more fields, so studying a single subject cannot be interdisciplinary."
       },
       {
-        "text": "The interdisciplinary team argued about the rules of the football match in the car park.",
-        "why": "Interdisciplinary describes academic work across fields, not any group that disagrees."
+        "text": "The interdisciplinary class shouted and ignored the teacher all lesson.",
+        "why": "Interdisciplinary is about combining academic fields. Bad behaviour is undisciplined, which looks similar."
       }
     ],
     "partners": [
@@ -3817,9 +3817,7 @@
       "This interdisciplinary study brings together..."
     ],
     "family": [
-      "interdisciplinarity",
-      "discipline",
-      "disciplinary"
+      "interdisciplinarity"
     ],
     "synonyms": [
       {
@@ -3832,7 +3830,8 @@
       }
     ],
     "antonyms": [
-      "specialist"
+      "single-subject",
+      "specialised"
     ],
     "confusables": [],
     "roots": [
@@ -3846,8 +3845,8 @@
       }
     ],
     "siblings": [
-      "interact",
-      "international"
+      "discipline",
+      "disciplinary"
     ],
     "tags": [
       "research"
@@ -3857,11 +3856,11 @@
     "id": "intermittent#adj",
     "headword": "intermittent",
     "pos": "adj",
-    "sense": "stopping and starting at irregular intervals",
+    "sense": "stopping and starting with gaps",
     "forms": [],
-    "definition": "Happening at irregular intervals, with pauses or breaks between each occurrence.",
+    "definition": "Stopping and starting again, with pauses between, rather than continuing without a break.",
     "register": "formal",
-    "nuance": "Intermittent describes something that stops and starts, such as rain, pain, funding or contact, with gaps that may be irregular. It is more precise than occasional, which suggests rarity. Academic writing uses it for patterns in data, for gappy historical records and for periodic conflict, where the gaps matter to the argument.",
+    "nuance": "Intermittent describes something that stops and starts, such as rain, pain, funding or contact, with gaps that may or may not be regular. It is more precise than occasional, which suggests rarity. Academic writing uses it for patterns in data, for gappy historical records and for periodic conflict, where the gaps matter to the argument.",
     "everyday": "on and off",
     "examples": [
       {
@@ -3940,7 +3939,7 @@
       },
       {
         "word": "periodic",
-        "vs": "Periodic means happening at regular intervals; intermittent means irregular, so the two are almost opposites in timing."
+        "vs": "Periodic stresses a regular pattern, such as every winter; intermittent stresses the gaps and does not require them to be regular."
       },
       {
         "word": "fitful",

@@ -3,11 +3,11 @@
   "id": "trope#n",
   "headword": "trope",
   "pos": "n",
-  "sense": "a common or recurring figure of speech or theme",
+  "sense": "a recurring theme or device",
   "forms": ["tropes"],
-  "definition": "A familiar figure of speech or theme used again and again in literature, art or film.",
+  "definition": "A familiar theme, character type or device that is used again and again in literature, art or film.",
   "register": "formal",
-  "nuance": "Trope is used in literary and cultural criticism for a motif that recurs across many works, such as the wise mentor or the hero who is an orphan. It is fairly neutral, although writers often use it to suggest that something is too familiar. A typical trap is using it to mean any figure of speech, when it names a recurring pattern.",
+  "nuance": "Trope is used in literary and cultural criticism for a theme, character type or device that recurs across many works, such as the wise mentor or the orphan hero. It is fairly neutral, although writers often use it to suggest that something is too familiar. A typical trap is using it for any single image or idea, when it names a recurring pattern.",
   "everyday": "stock theme",
   "examples": [
    {"text": "Critics have traced the trope of the lonely detective through decades of crime novels.", "form": "trope", "setting": "academic"},
@@ -15,7 +15,7 @@
    {"text": "Honestly, the grumpy mentor is such a tired trope now; can we have someone new?", "form": "trope", "setting": "conversation"},
    {"text": "The style guide asks writers to avoid tropes that readers have already seen many times before.", "form": "tropes", "setting": "formal"},
    {"text": "Every tale she told began with a storm, a stranger and a locked door, the tropes of her youth.", "form": "tropes", "setting": "fiction"},
-   {"text": "Her analysis treats irony as a trope that shifts meaning between the speaker and the audience.", "form": "trope", "setting": "academic"}
+   {"text": "Her analysis treats the unreliable narrator as a trope that readers of detective fiction now expect.", "form": "trope", "setting": "academic"}
   ],
   "cloze": [
    {"text": "The villain who explains his entire plan before the hero strikes is a familiar ___ of thrillers, a device readers now expect.", "answer": "trope"},
@@ -23,8 +23,8 @@
    {"text": "The lone hero who saves the whole town is a ___ that appears in countless westerns, a pattern readers know well.", "answer": "trope"}
   ],
   "misuse": [
-   {"text": "The scientist described the cell's division as a trope, a clear and predictable result of the experiment.", "why": "A trope is a recurring figure of speech or theme, not a scientific result or finding."},
-   {"text": "She used a trope in her maths exam to prove that the triangle had three sides.", "why": "Trope is a literary term; a familiar theme in writing cannot prove a mathematical fact."}
+   {"text": "A trope is a type of tropical storm that hits the coast every autumn.", "why": "Trope is a literary term for a recurring theme or device; for a storm, the word is tropical storm."},
+   {"text": "Every trope in this book is completely original and has never been seen before.", "why": "A trope is a familiar, recurring pattern, so something never seen before cannot be a trope."}
   ],
   "partners": ["a familiar trope", "a literary trope", "a genre trope", "a stock trope"],
   "phrases": ["This is a familiar trope of...", "The trope of... recurs throughout..."],
@@ -34,7 +34,7 @@
    {"word": "cliche", "vs": "A cliche is a phrase or idea worn out by overuse; a trope is a structure that can still be used well."}
   ],
   "antonyms": ["innovation"],
-  "confusables": [{"word": "tropic", "note": "A tropic is a line of latitude or a hot region; a trope is a figure of speech or theme."}],
+  "confusables": [{"word": "tropic", "note": "A tropic is a line of latitude or a hot region; a trope is a recurring theme or device."}],
   "roots": [{"part": "tropos", "meaning": "a turn, a way of turning (Greek)"}],
   "siblings": ["tropic", "heliotrope", "tropism"],
   "origin": "From Greek tropos, a turn, as in a turn of phrase.",
@@ -60,12 +60,12 @@
   ],
   "cloze": [
    {"text": "The editor's ___ eye caught a misplaced comma on every page, so the proofs came back almost perfect.", "answer": "fastidious"},
-   {"text": "Unlike his careless brother, the accountant was ___ about every penny, recording each receipt in a neat ledger.", "answer": "fastidious"},
+   {"text": "The accountant was ___ about every penny, so fussy that he re-added each column three times and rejected untidy receipts.", "answer": "fastidious"},
    {"text": "Her ___ attention to detail meant that the lab's results were checked twice before anyone else saw them.", "answer": "fastidious"}
   ],
   "misuse": [
-   {"text": "The fastidious rain soaked the crowd, and the picnic was spoiled by a sudden storm.", "why": "Fastidious describes a person who is careful about detail or hard to please, not the weather."},
-   {"text": "The fastidious river carried the boats steadily downstream toward the sea.", "why": "Fastidious describes people's care and standards, so it cannot describe a river; swift would fit."}
+   {"text": "Our fastidious train arrived ten minutes early.", "why": "Fastidious has nothing to do with speed; it means very careful about detail and hard to please."},
+   {"text": "He is very fastidious to his appearance and irons his shirts every day.", "why": "Fastidious is followed by about (or in), not to."}
   ],
   "partners": ["fastidious about detail", "a fastidious editor", "fastidious attention to detail", "fastidious standards"],
   "phrases": ["A fastidious reading of...", "Scholars have been fastidious in...", "The fastidious analyst..."],
@@ -105,8 +105,8 @@
    {"text": "Her ___ reassurances about the budget sounded confident, yet they contained no figures at all.", "answer": "glib"}
   ],
   "misuse": [
-   {"text": "The glib student spent three hours checking every footnote before writing a single word.", "why": "Glib means smooth but shallow, so it cannot describe someone who researches carefully."},
-   {"text": "The glib surgeon operated on the patient with great care and precision.", "why": "Glib describes shallow talk, not careful action; a skilled surgeon would not be called glib."}
+   {"text": "The glib surface of the table made it easy to clean.", "why": "Glib describes smooth talk that is shallow, not a smooth surface; for a surface use smooth or glossy."},
+   {"text": "I admire her glib speech, because every point was deep and carefully proven.", "why": "Glib is critical and implies shallowness; for a fluent and thoughtful speaker use eloquent."}
   ],
   "partners": ["a glib answer", "glib reassurance", "glib generalisations", "glib promises", "a glib dismissal"],
   "phrases": ["Glib claims that...", "It is glib to suggest that...", "A glib response to..."],
@@ -142,11 +142,11 @@
   ],
   "cloze": [
    {"text": "The first draft was ___ and forgettable, so the editor asked for a bolder opening with real stakes.", "answer": "insipid"},
-   {"text": "Without any spices or salt, the vegetable stew tasted ___, and nobody asked for a second bowl.", "answer": "insipid"},
+   {"text": "The film's hero was so ___ that nobody could remember a single thing he said or did.", "answer": "insipid"},
    {"text": "The lecture was so ___ that half the audience had drifted away before the first slide was finished.", "answer": "insipid"}
   ],
   "misuse": [
-   {"text": "The insipid chilli burned my mouth so badly that I needed a glass of milk.", "why": "Insipid means lacking flavour or interest; a chilli that burns is strong, not insipid."},
+   {"text": "The insipid smell from the bin made me feel sick.", "why": "Insipid means lacking flavour or interest, not unpleasant or strong; for a bad smell use foul."},
    {"text": "The insipid crowd cheered loudly and filled the stadium with energy.", "why": "Insipid describes something dull and lacking spirit, not a lively crowd."}
   ],
   "partners": ["an insipid performance", "insipid prose", "insipid food", "an insipid argument"],
@@ -175,14 +175,14 @@
   "forms": [],
   "definition": "Short-sighted in outlook, failing to consider long-term effects or the wider picture.",
   "register": "formal",
-  "nuance": "Myopic describes thinking or policy that looks only at immediate results and ignores future consequences. It is critical, and common in discussions of politics, business and the environment. It can also mean literally unable to see distant things, but in academic writing the figurative sense is almost always meant.",
+  "nuance": "Myopic describes thinking or policy that looks only at immediate results and ignores future consequences. It is critical, and common in discussions of politics, business and the environment. It also has a literal meaning, short-sighted vision, but in academic writing the figurative sense is almost always meant.",
   "everyday": "short-sighted",
   "examples": [
    {"text": "The myopic focus on short-term profit left the company unprepared for the collapse of its main supplier.", "form": "myopic", "setting": "academic"},
    {"text": "Ministers were criticised for a myopic plan that ignored flood risks for the next thirty years.", "form": "myopic", "setting": "news"},
    {"text": "Buying the cheapest boots is a bit myopic when they will fall apart by next winter.", "form": "myopic", "setting": "conversation"},
    {"text": "The board's myopic approach to staffing reflected a reluctance to plan beyond the current budget year.", "form": "myopic", "setting": "formal"},
-   {"text": "The old man was myopic, squinting at the letter until his nose almost touched the page.", "form": "myopic", "setting": "fiction"},
+   {"text": "The mayor's myopic obsession with this year's headlines meant nobody planned for the ageing bridge.", "form": "myopic", "setting": "fiction"},
    {"text": "A myopic reading of the treaty considers only its immediate terms and overlooks its later effects on trade.", "form": "myopic", "setting": "academic"}
   ],
   "cloze": [
@@ -191,8 +191,8 @@
    {"text": "Her ___ planning ignored the long-term costs, so every fix she made caused a new problem later.", "answer": "myopic"}
   ],
   "misuse": [
-   {"text": "The myopic hikers carried telescopes to see the distant mountain peaks clearly.", "why": "Myopic describes poor sight or narrow thinking; a telescope is the cure for distant sight, not the word's meaning."},
-   {"text": "The myopic plan to build the bridge was praised for its careful forty-year design.", "why": "A myopic plan is narrow and short-sighted, so it cannot be praised for long-range care."}
+   {"text": "His myopic opinions about other cultures show that he is an unkind man.", "why": "Myopic means failing to look ahead or see the wider picture, not unkind or prejudiced; use narrow-minded."},
+   {"text": "The myopic of the policy was clear to everyone.", "why": "Myopic is an adjective; the noun is myopia."}
   ],
   "partners": ["a myopic policy", "a myopic view", "myopic thinking", "a myopic approach"],
   "phrases": ["A myopic view of...", "It would be myopic to...", "Myopic policies that..."],
@@ -279,8 +279,8 @@
    {"text": "The judge called the fraud an ___ betrayal of trust, and gave the defendant the longest sentence the law allowed.", "answer": "unmitigated"}
   ],
   "misuse": [
-   {"text": "The unmitigated sunshine was reduced by heavy clouds all afternoon.", "why": "Unmitigated means not lessened, so it cannot describe sunshine that has been reduced."},
-   {"text": "The unmitigated scholars agreed to share their notes and worked gently together on the book.", "why": "Unmitigated describes a bad situation or quality, not people; careful or cooperative would fit."}
+   {"text": "The government unmitigated the damage by building flood defences.", "why": "Unmitigated is an adjective meaning not reduced; the verb meaning to reduce is mitigate."},
+   {"text": "The weather was unmitigated, with light rain and a mild breeze.", "why": "Unmitigated means complete, with nothing softening the effect; mild weather is the opposite."}
   ],
   "partners": ["unmitigated disaster", "unmitigated failure", "unmitigated hardship", "unmitigated optimism"],
   "phrases": ["The policy was an unmitigated failure...", "The results show unmitigated...", "It was an unmitigated..."],
@@ -315,16 +315,16 @@
    {"text": "Learning guitar is analogous to learning a language; the more you practise, the less strange it feels.", "form": "analogous", "setting": "conversation"},
    {"text": "The court found the case analogous to an earlier ruling, and applied the same principle to the new facts.", "form": "analogous", "setting": "formal"},
    {"text": "The old sailor told a story analogous to her own, and for the first time she felt less alone.", "form": "analogous", "setting": "fiction"},
-   {"text": "The author draws an analogous conclusion from the medieval records, arguing that taxation followed the harvest.", "form": "analogous", "setting": "academic"}
+   {"text": "Medieval guilds were analogous to modern trade unions, since both protected the interests of their members.", "form": "analogous", "setting": "academic"}
   ],
   "cloze": [
-   {"text": "The rise of the internet was ___ to the printing press: both changed who could publish and what they could say.", "answer": "analogous"},
+   {"text": "The rise of the internet was ___ to the printing press: different machines, but the same effect on who could publish.", "answer": "analogous"},
    {"text": "The two stories are ___ in structure, with a hero, a loss and a return, though their settings differ.", "answer": "analogous"},
    {"text": "The mechanic explained the engine's valves as ___ to a human heart, since both control a steady flow.", "answer": "analogous"}
   ],
   "misuse": [
    {"text": "The two rivals were analogous in every single detail, so they were impossible to tell apart.", "why": "Analogous means similar in some important respects but otherwise different, not identical in every detail."},
-   {"text": "Her analogous hat was bright red, and it matched her coat perfectly.", "why": "Analogous describes a relation between things being compared, not a colour or style."}
+   {"text": "My phone and my sister's phone are analogous, since they are exactly the same model.", "why": "Analogous means alike in some respects but different otherwise; identical things are not analogous."}
   ],
   "partners": ["analogous to", "an analogous situation", "analogous cases", "analogous structures"],
   "phrases": ["is analogous to...", "an analogous case...", "The situation is analogous..."],
@@ -359,17 +359,17 @@
    {"text": "The archaic rule, which banned Sunday trading for more than a century, was finally repealed on Tuesday.", "form": "archaic", "setting": "news"},
    {"text": "Your grandad's phone is so archaic that it doesn't even take photographs.", "form": "archaic", "setting": "conversation"},
    {"text": "The handbook replaces archaic terms with plain language so that every reader can follow the procedure.", "form": "archaic", "setting": "formal"},
-   {"text": "The castle's archaic gates creaked open, and the guards looked up in surprise at the visitors.", "form": "archaic", "setting": "fiction"},
+   {"text": "The solicitor wrote in an archaic style, full of \"hereinafter\" and \"thereunto\", that nobody under sixty could follow.", "form": "archaic", "setting": "fiction"},
    {"text": "Scholars debate whether the poem's archaic diction was deliberate or simply the poet's habit.", "form": "archaic", "setting": "academic"}
   ],
   "cloze": [
    {"text": "The judge explained that the statute, written in 1850, was so ___ that few lawyers still cited it.", "answer": "archaic"},
    {"text": "Dictionaries mark a word as ___ when it survives only in old books and is no longer used in speech.", "answer": "archaic"},
-   {"text": "The museum's ___ carriage, with its wooden wheels and leather straps, reminded visitors how travel once worked.", "answer": "archaic"}
+   {"text": "The poet's ___ phrasing, with \"thou\" and \"hath\", made her verses sound as if they came from the fifteenth century.", "answer": "archaic"}
   ],
   "misuse": [
    {"text": "The archaic bridge was built only last year and still has its bright new paint.", "why": "Archaic means very old-fashioned or from an earlier period, so a bridge built last year cannot be archaic."},
-   {"text": "The archaic cake was delicious, with fresh cream and strawberries on top.", "why": "Archaic describes something from an earlier time; it does not mean tasty or old-fashioned food."}
+   {"text": "The ruins of the Roman temple are archaic.", "why": "Archaic means outdated and no longer in use, not simply very old; for ruins use ancient."}
   ],
   "partners": ["an archaic word", "archaic language", "archaic spelling", "an archaic term"],
   "phrases": ["The archaic form...", "An archaic term for...", "This archaic usage..."],
@@ -411,7 +411,7 @@
   ],
   "misuse": [
    {"text": "The pertinent view from the hilltop was so beautiful that the walkers stopped to take photographs.", "why": "Pertinent means relevant to a matter, so it cannot describe a view; spectacular or picturesque would fit."},
-   {"text": "The pertinent cat slept on the sofa all afternoon.", "why": "Pertinent describes relevance to a question or topic, not an animal or a pet."}
+   {"text": "It was a pertinent speech, so everyone applauded for ten minutes.", "why": "Pertinent means relevant to the matter, not impressive; for a speech that moves people, use powerful or impressive."}
   ],
   "partners": ["pertinent to", "pertinent evidence", "a pertinent question", "pertinent information"],
   "phrases": ["It is pertinent to note that...", "The pertinent question is...", "Pertinent to this debate is..."],
@@ -455,8 +455,8 @@
    {"text": "Her ___ cartoons poked fun at the rich by drawing their mansions as tiny boxes with enormous doors.", "answer": "satirical"}
   ],
   "misuse": [
-   {"text": "The satirical ceiling was painted with clouds and angels, in a bright and solemn style.", "why": "Satirical means mocking folly; a solemn painting of angels is not satire."},
-   {"text": "The satirical doctor prescribed rest and plenty of fluids to the sick patient.", "why": "Satirical describes writing or art that mocks, not a doctor's advice."}
+   {"text": "She was satirical to me, saying I was stupid and lazy.", "why": "Satirical describes writing or art that mocks folly with wit; a personal insult is not satire (use sarcastic or rude)."},
+   {"text": "The satirical film was a gentle story about a family on holiday, with no target at all.", "why": "Satire needs a target of mockery; a gentle story that mocks nothing is not satirical."}
   ],
   "partners": ["a satirical novel", "satirical comedy", "a satirical cartoon", "a satirical portrait"],
   "phrases": ["a satirical portrait of...", "The satirical edge of...", "Satirical writing often..."],
@@ -531,11 +531,11 @@
    {"text": "I'm not going to cede the last biscuit to you, even if you do ask nicely.", "form": "cede", "setting": "conversation"},
    {"text": "Under the treaty, the province will cede the disputed islands to the neighbouring state.", "form": "cede", "setting": "formal"},
    {"text": "The old king refused to cede his throne, even when the army had already turned against him.", "form": "cede", "setting": "fiction"},
-   {"text": "Several scholars ceded the point, accepting that the sources were too thin to settle the question.", "form": "ceded", "setting": "academic"}
+   {"text": "Rather than cede authority to the regional courts, the monarch insisted that every appeal come to the capital.", "form": "cede", "setting": "academic"}
   ],
   "cloze": [
    {"text": "The negotiators finally agreed to ___ the disputed valley, handing it over in return for fishing rights.", "answer": "cede"},
-   {"text": "Faced with fresh evidence, the government had to ___ ground on the tax plan and accept several changes.", "answer": "cede"},
+   {"text": "As the new survey proved the old boundary wrong, the farmer had to ___ a strip of his land to his neighbour.", "answer": "cede"},
    {"text": "The chairman refused to ___ power to the new committee until the rules had been formally approved.", "answer": "cede"}
   ],
   "misuse": [
@@ -584,8 +584,8 @@
    {"text": "Because the control group was treated by accident, the mistake ___ the results of the entire trial.", "answer": "invalidates"}
   ],
   "misuse": [
-   {"text": "Heavy rain invalidated the garden, which turned into a lovely green lawn.", "why": "Invalidate means to make a claim, result or rule void; a garden is not a claim, so the word cannot fit."},
-   {"text": "The invalidated sandwich was tasty, and I finished it in three quick bites.", "why": "Invalidate describes claims, results and documents becoming void, so it cannot describe food."}
+   {"text": "The critic's comment slightly invalidated the author's argument, which was still mostly sound.", "why": "Invalidate means to make something completely void, not to weaken it a little; use undermine."},
+   {"text": "I invalidated the old files from my computer to free some space.", "why": "Invalidate means to show something is not valid, not to delete it; use delete."}
   ],
   "partners": ["invalidate a result", "invalidate a claim", "invalidate the evidence", "invalidate a contract"],
   "phrases": ["This would invalidate...", "The finding invalidates...", "The mistake invalidated..."],
@@ -612,15 +612,15 @@
   "forms": ["smatterings"],
   "definition": "A small, superficial amount of knowledge about something, which is slight rather than deep.",
   "register": "formal",
-  "nuance": "A smattering is a small, incomplete amount of knowledge or a few scattered examples. It is often used modestly, as in a smattering of French, to admit that your understanding is shallow. Writers also use it for a small number of things, but the knowledge sense is more common in academic and formal writing.",
+  "nuance": "A smattering is a small, incomplete amount of knowledge, such as a few phrases of a language or a little of a subject. It is often used modestly, as in a smattering of French, to admit that your understanding is shallow. It is followed by of, and it is most common in formal and academic writing.",
   "everyday": "a bit",
   "examples": [
    {"text": "She had only a smattering of statistics, which is why her methods section was so cautious.", "form": "smattering", "setting": "academic"},
-   {"text": "A smattering of protesters gathered outside the council offices, far fewer than the organisers had promised.", "form": "smattering", "setting": "news"},
+   {"text": "The minister admitted she had only a smattering of Welsh, yet she began her speech in it, to warm applause.", "form": "smattering", "setting": "news"},
    {"text": "I've got a smattering of Spanish from school, enough to order food and not much else.", "form": "smattering", "setting": "conversation"},
    {"text": "Applicants need at least a smattering of Latin for this course, although no prior study is required.", "form": "smattering", "setting": "formal"},
-   {"text": "The sky held a smattering of stars, and the lighthouse blinked slowly over the quiet bay.", "form": "smattering", "setting": "fiction"},
-   {"text": "The essay offers only a smattering of evidence for its claims, mostly drawn from a few secondary sources.", "form": "smattering", "setting": "academic"}
+   {"text": "His grandmother had a smattering of Italian from her years in Naples, mostly words about food.", "form": "smattering", "setting": "fiction"},
+   {"text": "The essay shows only a smattering of legal theory, enough to name the main schools but not to compare them.", "form": "smattering", "setting": "academic"}
   ],
   "cloze": [
    {"text": "The graduate had only a ___ of philosophy, enough to name a few thinkers but not to argue with them.", "answer": "smattering"},
@@ -628,16 +628,16 @@
    {"text": "After one term of lessons he had acquired a ___ of German, enough to read a menu and say hello.", "answer": "smattering"}
   ],
   "misuse": [
-   {"text": "The smattering of the tutor's knowledge was so vast that she had read every book in the library.", "why": "A smattering is a small, superficial amount of knowledge, so it cannot describe vast expertise."},
-   {"text": "The smattering of the ocean was calm, and the boats drifted peacefully.", "why": "A smattering is a small amount of knowledge or a few scattered things, not a large body of water."}
+   {"text": "My smattering of chemistry won me a Nobel prize last year.", "why": "A smattering is slight, superficial knowledge; a Nobel prize needs deep expertise."},
+   {"text": "I have studied physics for ten years, so I have a smattering of it.", "why": "A smattering is slight knowledge; ten years of study gives real depth."}
   ],
-  "partners": ["a smattering of knowledge", "a smattering of French", "a smattering of applause", "a smattering of evidence"],
-  "phrases": ["With only a smattering of...", "A smattering of evidence...", "A smattering of..."],
+  "partners": ["a smattering of knowledge", "a smattering of French", "a smattering of Latin", "a smattering of history"],
+  "phrases": ["With only a smattering of...", "Having a smattering of...", "A smattering of... is not enough to..."],
   "family": ["smatter"],
   "synonyms": [
    {"word": "rudiments", "vs": "Rudiments are the basic principles a learner must know; a smattering is a small, incomplete sample of knowledge, often less than the rudiments."},
-   {"word": "handful", "vs": "A handful is a small number of things; smattering can mean that too but is more often used for scattered items or light knowledge."},
-   {"word": "touch", "vs": "A touch is informal and vague; smattering is more precise about knowledge that is slight and scattered."}
+   {"word": "a little", "vs": "A little is plain and can mean any small amount; smattering suggests slight, incomplete knowledge, often with a modest or critical tone."},
+   {"word": "a nodding acquaintance", "vs": "A nodding acquaintance is also slight familiarity with a subject; smattering is a single noun and sounds more formal."}
   ],
   "antonyms": ["mastery", "command"],
   "confusables": [],
@@ -665,7 +665,7 @@
   ],
   "cloze": [
    {"text": "As the hospital's new wards opened, the threat of overcrowding began to ___ and staff could breathe again.", "answer": "recede"},
-   {"text": "The sea was slowly drawn back, and the tide would ___ over the sand for another hour.", "answer": "recede"},
+   {"text": "At low water the sea seemed to ___ across the flat sand, moving back and back for another hour.", "answer": "recede"},
    {"text": "Her memory of the accident had ___ over the years, and now it felt like a story someone else had told.", "answer": "receded"}
   ],
   "misuse": [
@@ -708,13 +708,13 @@
    {"text": "Her predilection for qualitative methods led her to interview forty nurses rather than survey thousands.", "form": "predilection", "setting": "academic"}
   ],
   "cloze": [
-   {"text": "The editor's ___ for short, plain sentences meant that every chapter was trimmed to the bone.", "answer": "predilection"},
+   {"text": "The editor's lifelong, almost stubborn ___ for short, plain sentences meant that every chapter was trimmed to the bone.", "answer": "predilection"},
    {"text": "Despite his ___ for dramatic plots, the novelist surprised readers with a quiet study of a village school.", "answer": "predilection"},
    {"text": "Her ___ for abstract art made her bored by the portraits in the gallery's main hall.", "answer": "predilection"}
   ],
   "misuse": [
-   {"text": "The predilection of the storm lasted three days and left the town flooded.", "why": "Predilection is a liking or preference, so it describes a person's taste, not a weather event."},
-   {"text": "She made a predilection of the cake and served it at the party.", "why": "A predilection is a personal preference; it cannot be made or served as food."}
+   {"text": "I have a predilection to go to the cinema tonight.", "why": "Predilection is a steady, settled liking and takes for, not a one-off plan."},
+   {"text": "She has a predilection of classical music and listens to it daily.", "why": "Predilection takes for (or towards), not of."}
   ],
   "partners": ["a predilection for", "a strong predilection", "a natural predilection", "an unexpected predilection"],
   "phrases": ["a predilection for...", "Her predilection for...", "Scholars note a predilection towards..."],
@@ -746,19 +746,19 @@
    {"text": "Can you paraphrase what the professor said about the deadline? I missed the bit about the essays.", "form": "paraphrase", "setting": "conversation"},
    {"text": "Students should paraphrase sources accurately and attribute every idea taken from another author.", "form": "paraphrase", "setting": "formal"},
    {"text": "The old man paraphrased his grandfather's stories so often that the children thought they were his own.", "form": "paraphrased", "setting": "fiction"},
-   {"text": "Each summary paraphrases a single argument, which makes it easy to check against the original text.", "form": "paraphrases", "setting": "academic"}
+   {"text": "Each footnote paraphrases a single argument from the source, which makes it easy to check against the original text.", "form": "paraphrases", "setting": "academic"}
   ],
   "cloze": [
    {"text": "Instead of copying the author's sentences, the student chose to ___ each argument in her own words and cite the source.", "answer": "paraphrase"},
-   {"text": "The interpreter could not ___ the joke word for word, so she explained its meaning in a few plain sentences.", "answer": "paraphrase"},
+   {"text": "The lecturer asked us to ___ the old poem in plain modern English so that its meaning was clear to everyone.", "answer": "paraphrase"},
    {"text": "The editor asked the writer to ___ the long quotation so that the point was clear to readers new to the field.", "answer": "paraphrase"}
   ],
   "misuse": [
-   {"text": "She paraphrased the photograph by changing its colours and cropping the edges.", "why": "To paraphrase is to restate words or meaning in other words, so it applies to texts, not to photographs."},
+   {"text": "I paraphrased the whole article into two short sentences.", "why": "Paraphrase keeps roughly the same length and detail; shortening a text to its main points is to summarise."},
    {"text": "The student paraphrased the whole essay by copying each sentence and changing only one word.", "why": "Changing one word is copying, not paraphrasing; a paraphrase must express the meaning in fresh wording."}
   ],
-  "partners": ["paraphrase a passage", "paraphrase the argument", "a loose paraphrase", "a close paraphrase"],
-  "phrases": ["To paraphrase the argument, ...", "A paraphrase of the argument is...", "This paraphrases..."],
+  "partners": ["paraphrase a passage", "paraphrase the argument", "paraphrase a source", "paraphrase in your own words"],
+  "phrases": ["To paraphrase the argument, ...", "The author paraphrases...", "Rather than quote, I paraphrase..."],
   "family": [],
   "synonyms": [
    {"word": "reword", "vs": "Reword is plain and everyday; paraphrase is the formal academic act of restating a source, keeping its meaning, with citation still needed."},
@@ -799,7 +799,7 @@
    {"text": "The journalist, a patient ___, let the senator talk for an hour before asking the difficult question.", "answer": "interlocutor"}
   ],
   "misuse": [
-   {"text": "The interlocutor of the painting admired its bright colours and gentle brushwork.", "why": "An interlocutor takes part in a conversation, so it cannot describe a painting or any object."},
+   {"text": "The interlocutor translated the speech into French for the delegates.", "why": "An interlocutor takes part in a conversation; a person who translates is an interpreter."},
    {"text": "The interlocutor gave a long speech to a silent crowd without anyone speaking back.", "why": "An interlocutor takes part in a two-way exchange; a speech to silent listeners has none."}
   ],
   "partners": ["a skilled interlocutor", "a sceptical interlocutor", "an interlocutor in the debate", "a willing interlocutor"],
@@ -824,38 +824,38 @@
   "id": "arid#adj",
   "headword": "arid",
   "pos": "adj",
-  "sense": "very dry, or dull and lacking life",
+  "sense": "very dry, with little rain",
   "forms": [],
-  "definition": "Very dry, with little rain, or dull and lacking any life, energy or interest.",
+  "definition": "Very dry, with so little rain that few plants can grow.",
   "register": "formal",
-  "nuance": "Arid describes land with very little rain, and in academic writing it is also used figuratively for things that are dull, barren or lacking inspiration, such as an arid debate or arid prose. The figurative use is critical and somewhat literary. A learner may over-use it for any dry thing, but it strongly implies lifelessness.",
+  "nuance": "Arid describes land or a climate with very little rain, as in an arid region or arid soil. It is common in geography, farming and environmental writing. It is stronger than dry and suggests that little can grow; its figurative use for dull writing is a separate sense.",
   "everyday": "dry",
   "examples": [
-   {"text": "The first chapter dismisses the field as arid, but the later chapters show how much rich work it contained.", "form": "arid", "setting": "academic"},
+   {"text": "Rainfall in the arid interior averages under 150 millimetres a year, so farming depends on irrigation.", "form": "arid", "setting": "academic"},
    {"text": "Farmers across the arid north have lost most of their crops after three years of drought.", "form": "arid", "setting": "news"},
-   {"text": "The seminar was so arid that I started counting the ceiling tiles just to stay awake.", "form": "arid", "setting": "conversation"},
-   {"text": "Applicants should not describe their research in arid technical language that the panel cannot follow.", "form": "arid", "setting": "formal"},
+   {"text": "That whole region is so arid that the locals collect every drop of rain in tanks.", "form": "arid", "setting": "conversation"},
+   {"text": "Crops grown in arid regions must be chosen for drought tolerance, as set out in the guidance.", "form": "arid", "setting": "formal"},
    {"text": "They crossed the arid plain at dusk, where the only sound was wind moving through the dry grass.", "form": "arid", "setting": "fiction"},
-   {"text": "The debate became arid once both sides stopped discussing evidence and only repeated their slogans.", "form": "arid", "setting": "academic"}
+   {"text": "Arid conditions slow the decay of paper, which is why so many ancient manuscripts survived in the desert.", "form": "arid", "setting": "academic"}
   ],
   "cloze": [
    {"text": "The desert landscape, with its ___ plains and cracked earth, supports only a few hardy plants.", "answer": "arid"},
-   {"text": "Her lectures were so ___ that even the keenest students struggled to stay awake past the first half hour.", "answer": "arid"},
+   {"text": "The soil in the ___ valley was so poor and dry that nothing had grown there for ten years.", "answer": "arid"},
    {"text": "The climate of the region is ___, with less than two hundred millimetres of rain in a typical year.", "answer": "arid"}
   ],
   "misuse": [
-   {"text": "The arid garden was soaked with rain, and every flower bloomed in the wet weather.", "why": "Arid describes dryness or dullness, so it cannot describe a garden soaked with rain."},
-   {"text": "The arid trees were lush with leaves and full of singing birds.", "why": "Arid means very dry or lifeless; lush and full of birds is the opposite."}
+   {"text": "My throat feels arid after the long speech.", "why": "Arid describes land or a climate with very little rain, not a dry throat; use dry or parched."},
+   {"text": "It was an arid, humid day, and sweat ran down my back.", "why": "Arid means very dry; humid is the opposite."}
   ],
-  "partners": ["arid land", "an arid climate", "arid prose", "an arid debate"],
-  "phrases": ["An arid debate about...", "The arid landscape of...", "Arid scholarship..."],
+  "partners": ["arid land", "an arid climate", "arid soil", "an arid region"],
+  "phrases": ["In arid regions, ...", "The arid landscape of...", "Arid conditions make..."],
   "family": ["aridity", "aridly"],
   "synonyms": [
    {"word": "dry", "vs": "Dry is everyday and neutral; arid is stronger and used of extreme dryness or, figuratively, of work that lacks life."},
    {"word": "barren", "vs": "Barren describes land that cannot support crops or life, or ideas that produce nothing; arid focuses on dryness and lack of rain."},
    {"word": "desiccated", "vs": "Desiccated means completely dried out, usually of things or plants; arid can describe a whole climate or a dull style."}
   ],
-  "antonyms": ["fertile", "lively"],
+  "antonyms": ["fertile", "lush"],
   "confusables": [{"word": "arable", "note": "Arable land is land fit for growing crops; arid land is too dry for much farming."}],
   "roots": [{"part": "aridus", "meaning": "dry, parched (Latin)"}],
   "siblings": [],
@@ -875,9 +875,9 @@
   "examples": [
    {"text": "The study shows that bipartisan support for the policy depended on its focus on schools rather than taxes.", "form": "bipartisan", "setting": "academic"},
    {"text": "The senators reached a bipartisan deal on the budget, ending weeks of argument on Thursday.", "form": "bipartisan", "setting": "news"},
-   {"text": "Our class council is supposed to be bipartisan, so every group gets a say in the votes.", "form": "bipartisan", "setting": "conversation"},
+   {"text": "Our student union tries to stay bipartisan, so the two rival societies each get a seat on every committee.", "form": "bipartisan", "setting": "conversation"},
    {"text": "The committee's recommendations were bipartisan, and both parties signed the final report without dissent.", "form": "bipartisan", "setting": "formal"},
-   {"text": "The old mayor's bipartisan approach won praise from both the factory owners and the unions.", "form": "bipartisan", "setting": "fiction"},
+   {"text": "The old mayor's bipartisan approach won praise from both the Liberals and the Conservatives on the council.", "form": "bipartisan", "setting": "fiction"},
    {"text": "A bipartisan coalition formed to protect the library budget, bringing together members from opposing benches.", "form": "bipartisan", "setting": "academic"}
   ],
   "cloze": [
@@ -887,7 +887,7 @@
   ],
   "misuse": [
    {"text": "The bipartisan village was split down the middle, with each half refusing to speak to the other.", "why": "Bipartisan means supported by both sides working together, the opposite of split."},
-   {"text": "The bipartisan cake had two layers, one chocolate and one vanilla.", "why": "Bipartisan refers to political parties agreeing; it does not describe things with two parts."}
+   {"text": "The treaty was bipartisan, because it was signed by two countries.", "why": "Bipartisan refers to two political parties agreeing within a country; for two countries, use bilateral."}
   ],
   "partners": ["a bipartisan deal", "bipartisan support", "a bipartisan committee", "a bipartisan agreement"],
   "phrases": ["a bipartisan agreement on...", "Broad bipartisan support for...", "The bipartisan report..."],
@@ -921,7 +921,7 @@
    {"text": "A longitudinal survey found that wages for young workers have stalled since the early 2000s.", "form": "longitudinal", "setting": "news"},
    {"text": "The doctor wants a longitudinal record of my blood pressure, so I have to measure it every week.", "form": "longitudinal", "setting": "conversation"},
    {"text": "Applicants should state whether their data is cross-sectional or longitudinal, and justify the choice.", "form": "longitudinal", "setting": "formal"},
-   {"text": "Her grandfather kept a longitudinal log of the orchard, noting every harvest from 1950 to 1985.", "form": "longitudinal", "setting": "fiction"},
+   {"text": "The nurse's longitudinal notes on the same twelve patients, kept across ten years, showed how slowly the illness advanced.", "form": "longitudinal", "setting": "fiction"},
    {"text": "Longitudinal data show that early reading skill predicts later success, though other factors also matter.", "form": "longitudinal", "setting": "academic"}
   ],
   "cloze": [
@@ -931,7 +931,7 @@
   ],
   "misuse": [
    {"text": "The longitudinal survey was completed in an afternoon and the results were published the same day.", "why": "Longitudinal means tracking over a long period, so a survey finished in an afternoon cannot be longitudinal."},
-   {"text": "We need a longitudinal answer to the question, so please reply in one word.", "why": "A longitudinal answer would span time; a brief one-word reply is the opposite of what the word means."}
+   {"text": "A longitudinal study asked five hundred different people one question on a single day.", "why": "A longitudinal study follows the same people over time; one question to different people on one day is cross-sectional."}
   ],
   "partners": ["a longitudinal study", "longitudinal data", "longitudinal research", "a longitudinal survey"],
   "phrases": ["In a longitudinal study of...", "Longitudinal data suggest...", "A longitudinal design allows..."],
@@ -954,23 +954,23 @@
   "forms": [],
   "definition": "Hard or impossible to understand, because it is unclear, complicated or deliberately hidden.",
   "register": "formal",
-  "nuance": "Opaque describes writing, rules or processes that are hard to follow, so that a reader cannot see what is going on. It is a critical word in academic and public debate, as in opaque funding arrangements. The physical sense, not letting light through, is also common, but in discussion the figurative sense is the one you need.",
+  "nuance": "Opaque describes writing, rules or processes that are hard to follow, so that a reader cannot see what is going on. It is a critical word in academic and public debate, as in opaque funding arrangements. It also has a literal meaning, not letting light through, but in discussion the figurative sense is the one you need.",
   "everyday": "unclear",
   "examples": [
    {"text": "The authors' methods section is so opaque that no one could replicate the experiment from the description alone.", "form": "opaque", "setting": "academic"},
    {"text": "Critics say the company's accounts are opaque, making it hard to see who really owns the business.", "form": "opaque", "setting": "news"},
    {"text": "The instructions for the printer are completely opaque to me; I can't work out which button to press.", "form": "opaque", "setting": "conversation"},
    {"text": "Decision-making in the department should be transparent, not opaque, so that staff can see how choices are made.", "form": "opaque", "setting": "formal"},
-   {"text": "Behind the opaque glass of the window, a shadow moved slowly, and then the lamp went out.", "form": "opaque", "setting": "fiction"},
+   {"text": "The minister's reply was opaque, full of phrases that sounded firm but committed her to nothing.", "form": "opaque", "setting": "fiction"},
    {"text": "The theory is opaque in its key chapter, where the terms shift meaning without any explanation.", "form": "opaque", "setting": "academic"}
   ],
   "cloze": [
    {"text": "The contract's language was so ___ that even the lawyers disagreed about what the clauses actually required.", "answer": "opaque"},
    {"text": "Ministers defended the policy, but the figures they released were so ___ that independent experts could not check them.", "answer": "opaque"},
-   {"text": "Because the thick glass was ___, passers-by could see only dim shapes moving behind the counter.", "answer": "opaque"}
+   {"text": "The funding rules were so ___ that even the departments applying could not say how decisions were made.", "answer": "opaque"}
   ],
   "misuse": [
-   {"text": "The opaque lake was so clear that we could see the fish swimming near the bottom.", "why": "Opaque means not letting light through, or hard to understand; a lake you can see the fish in is the opposite."},
+   {"text": "The opaque account of the policy was so clear that we understood everything at once.", "why": "Opaque means hard to understand or see through; a clear account is the opposite, so lucid would fit."},
    {"text": "The opaque speaker gave a thoughtful and clear account of the policy's effects.", "why": "Opaque describes something hard to understand; a clear account is the opposite, so lucid would fit."}
   ],
   "partners": ["an opaque process", "opaque language", "opaque funding", "an opaque system"],
@@ -1013,7 +1013,7 @@
   ],
   "misuse": [
    {"text": "The spartan hotel had a gold-plated bath, velvet curtains and a view of the sea.", "why": "Spartan describes plainness and lack of luxury, so it is the opposite of gold-plated and velvet."},
-   {"text": "She spartan her friends with lavish gifts and expensive dinners every Friday.", "why": "Spartan is an adjective describing plainness, not a verb meaning to give lavishly."}
+   {"text": "The spartan crowd, only a few people dotted around the hall, cheered politely.", "why": "Spartan means plain and austere; for thinly scattered people or things, use sparse."}
   ],
   "partners": ["a spartan diet", "spartan conditions", "spartan prose", "a spartan life"],
   "phrases": ["spartan conditions...", "The spartan style of...", "A spartan approach to..."],
