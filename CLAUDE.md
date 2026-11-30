@@ -85,6 +85,14 @@ The owner wants usage spent where it matters:
 - `simulation.ts` + `scripts/simulate.ts`: the virtual learner. After changing the
   planner or scheduler, run `npm run simulate`; if the chosen new-word targets change,
   copy them into `NEW_WORDS_BY_MINUTES` and the PLAN 6.7 table.
+- `tuning.ts` + `tuner.svelte.ts` (S15): after 1,000 scored reviews (a review 12+ hours
+  after the one before), the device fits the 21 FSRS weights to your history once a month
+  (coordinate search within ts-fsrs's bounds, log loss, a pull to the defaults; every
+  fifth history held out) and records `fsrs_tuned` (`w` null when the fit did not predict
+  the held-out reviews 1% better). `replay()` puts the latest weights in place before the
+  first event, so every review uses them; the store replays in full when one is
+  recorded. A memory made with tuned weights carries `decay` (w20), which
+  `retrievability` and `intervalDays` use. Roots keep the default weights.
 - A study day runs from 4am to 4am local time (`day.ts`).
 - During a word's introduction (PLAN 4), every check is recorded on the recognition track.
   The production track starts the study day after recognition stability reaches 4 days.

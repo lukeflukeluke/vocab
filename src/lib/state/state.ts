@@ -40,6 +40,10 @@ export interface State {
   roots: Record<string, RootProgress>;
   /** Study days the fortnightly time check-in was answered on (PLAN 6.7). */
   timeCheckIns: number[];
+  /** Your own FSRS weights (ROADMAP S15), or null for the defaults. */
+  weights: number[] | null;
+  /** Every tuning run, kept or not. */
+  tunings: { t: number; reviews: number; lossBefore: number; lossAfter: number; kept: boolean }[];
   /** Number of events replayed. */
   eventCount: number;
   /** Time of the latest event replayed, or 0 for an empty log. */
@@ -136,6 +140,8 @@ export function emptyState(): State {
     seen: {},
     roots: {},
     timeCheckIns: [],
+    weights: null,
+    tunings: [],
     eventCount: 0,
     latestEventTime: 0,
   };

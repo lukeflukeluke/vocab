@@ -98,3 +98,36 @@ test('the two-week check-in suggests a better daily time', async ({ page }) => {
     '15',
   );
 });
+
+test('after 1,000 reviews the scheduler fits itself to you', async ({ page }) => {
+  const start = Date.now() - 40 * DAY;
+  const events: Record<string, unknown>[] = [];
+  const words = ['laconic', 'salient', 'tenuous', 'cogent', 'tacit', 'posit', 'mitigate'];
+  // 260 histories of 5 reviews, three days apart: about 1,000 scored reviews.
+  for (let i = 0; i < 260; i++) {
+    const entryId = `${words[i % words.length]}#${i}`;
+    events.push(event(start + i, { type: 'word_added', entryId, source: 'bank' }));
+    for (let r = 0; r < 5; r++) {
+      events.push(
+        event(start + i * 1000 + r * 3 * DAY, {
+          type: 'review',
+          entryId,
+          track: 'recognition',
+          exercise: 'R1',
+          correct: (i + r) % 7 !== 0,
+          rating: (i + r) % 7 !== 0 ? 3 : 1,
+          ms: 3000,
+          hintsUsed: 0,
+        }),
+      );
+    }
+  }
+  await seed(page, events);
+  await page.getByTestId('tab-progress').click();
+  const card = page.getByTestId('memory-model');
+  await page.getByTestId('tune-now').click();
+  await expect(card).toContainText(/Fitted to your reviews|already suit you best/, {
+    timeout: 30_000,
+  });
+  await expect(page.getByTestId('tune-now')).toBeEnabled();
+});

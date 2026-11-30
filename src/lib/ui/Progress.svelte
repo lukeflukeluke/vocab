@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { tuner } from '../scheduler/tuner.svelte';
+  import { TUNE_MIN_REVIEWS, trainingData } from '../scheduler/tuning';
   import { getBank } from '../content/wordBank';
   import { yourBank } from '../content/yourBank';
   import { calibration, productionGap, selfGradingTrusted } from '../stats/trust';
@@ -22,6 +24,9 @@
   let { onplacement, onjournal, onroots }: Props = $props();
   const rootsMet = $derived(Object.keys(vocab.state.roots).length);
   const gap = $derived(productionGap(vocab.state));
+  const tuningData = $derived(trainingData(vocab.state));
+  const lastTuning = $derived(vocab.state.tunings.at(-1));
+  const keptTuning = $derived([...vocab.state.tunings].reverse().find((x) => x.kept));
   const calib = $derived(calibration(vocab.state));
   const bank = $derived(yourBank(getBank(), vocab.state));
   const headword = (id: string) => bank.byId.get(id)?.headword ?? id.split('#')[0]!;
@@ -143,6 +148,48 @@
     Aim for about {Math.round(vocab.state.settings.targetRetention * 100)}%. Much lower means too
     many new words; much higher means you could go faster.
   </p>
+</section>
+
+<section class="card" data-testid="memory-model">
+  <h2>Your memory model</h2>
+  {#if tuningData.scored < TUNE_MIN_REVIEWS}
+    <p class="muted small">
+      The scheduler starts with settings that suit most people. After {TUNE_MIN_REVIEWS.toLocaleString(
+        'en-GB',
+      )} reviews it fits them to how your own memory behaves: {tuningData.scored.toLocaleString(
+        'en-GB',
+      )} so far.
+    </p>
+  {:else}
+    {#if keptTuning}
+      <p>
+        Fitted to your reviews on {new Date(keptTuning.t).toLocaleDateString('en-GB', {
+          day: 'numeric',
+          month: 'long',
+        })}: it predicts your recall {percent(
+          keptTuning.lossBefore - keptTuning.lossAfter,
+          keptTuning.lossBefore,
+        )}% better than before.
+      </p>
+    {/if}
+    {#if lastTuning && !lastTuning.kept}
+      <p class="muted small">
+        Last check, {new Date(lastTuning.t).toLocaleDateString('en-GB', {
+          day: 'numeric',
+          month: 'long',
+        })}: {keptTuning ? 'your fitted settings' : 'the standard settings'} already suit you best.
+      </p>
+    {/if}
+    <p class="muted small">It checks again by itself every month.</p>
+    <button
+      class="btn wide"
+      data-testid="tune-now"
+      disabled={tuner.running}
+      onclick={() => tuner.run(true)}
+    >
+      {tuner.running ? 'Fitting to your reviews...' : 'Fit it now'}
+    </button>
+  {/if}
 </section>
 
 <section class="card" data-testid="production-gap">

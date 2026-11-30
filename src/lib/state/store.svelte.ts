@@ -45,8 +45,10 @@ class VocabStore {
     const plain = JSON.parse(JSON.stringify(body)) as EventBody;
     return this.#serial(async () => {
       const event = await log.append(plain);
-      // A new local event always sorts last, so it can be applied without a full replay.
-      this.state = applyEvent(this.state, event);
+      // A new local event always sorts last, so it can be applied without a full replay;
+      // new FSRS weights (S15) change every memory, so they need one.
+      this.state =
+        event.type === 'fsrs_tuned' ? replay(await log.all()) : applyEvent(this.state, event);
       return event;
     });
   }

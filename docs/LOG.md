@@ -4,6 +4,39 @@ Newest first. Every session adds an entry at the top.
 
 ---
 
+## 2026-11-30 · S15: Personal FSRS tuning
+
+**Done**
+- **An optimiser in the app** (`src/lib/scheduler/tuning.ts`), since ts-fsrs has none.
+  - Each candidate set of FSRS weights is scored by log loss: how well it predicted every
+    real review that came 12+ hours after the one before.
+  - It searches the 21 weights one at a time within the ranges FSRS allows, with a
+    gentle pull towards the defaults.
+  - Every fifth word's history is held out. New weights are kept only if they predict
+    those held-out reviews at least 1% better, so noise is not mistaken for a pattern.
+- **When it runs**: from 1,000 scored reviews, once a month by itself, a few seconds
+  after the app opens. It yields between trials and takes about a second or two. The
+  result is a `fsrs_tuned` event, which syncs; replay applies the latest weights to the
+  whole history, as FSRS rescheduling does.
+- **Progress, "Your memory model"**: reviews so far until 1,000, then when it was fitted
+  and how much better it predicts, and a "Fit it now" button.
+- **Tests**: synthetic learners. One forgets faster than the defaults expect: tuning
+  finds it, lowers the first-review stability and keeps the fit. One matches the
+  defaults: tuning keeps the defaults. An e2e test fits 1,300 reviews in the browser.
+
+**Decisions**
+- Weights live in the event log (not settings), so replay stays deterministic and both
+  devices agree.
+- Roots keep the default weights: their reviews are few and a different kind of item.
+- `npm run simulate` is unchanged: the virtual learner uses the defaults.
+
+**Owner to-dos**
+- Nothing. It starts by itself once you pass 1,000 reviews (Progress shows the count).
+
+**What's next**: content batches C4 and C5.
+
+---
+
 ## 2026-11-29 · S14: Progress you can trust
 
 **Done**
