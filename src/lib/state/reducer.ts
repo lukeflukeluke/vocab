@@ -149,6 +149,21 @@ function applyInPlace(state: State, event: VocabEvent): void {
       };
       return;
     }
+    case 'fsrs_tuned': {
+      state.tunings = [
+        ...state.tunings,
+        {
+          t: event.t,
+          reviews: event.reviews,
+          lossBefore: event.lossBefore,
+          lossAfter: event.lossAfter,
+          kept: event.w !== null,
+        },
+      ];
+      // The weights themselves are set by replay() before the first event, so the latest
+      // apply to every review; the store replays in full when a tuning is recorded.
+      return;
+    }
     case 'time_checkin': {
       state.timeCheckIns = [...state.timeCheckIns, event.day];
       return;
@@ -207,6 +222,7 @@ function applyInPlace(state: State, event: VocabEvent): void {
 }
 
 function applyReview(word: UserWord, event: VocabEvent & ReviewDone, state: State): UserWord {
+  const weights = state.weights ?? undefined;
   const record: ReviewRecord = {
     t: event.t,
     device: event.device,
@@ -221,7 +237,7 @@ function applyReview(word: UserWord, event: VocabEvent & ReviewDone, state: Stat
   };
   const memory = {
     ...word.memory,
-    [event.track]: remember(word.memory[event.track], event.t, event.rating),
+    [event.track]: remember(word.memory[event.track], event.t, event.rating, weights),
   };
 
   // Sibling rule (PLAN 6.3): producing a word proves you recognise it, so a passed
@@ -233,7 +249,7 @@ function applyReview(word: UserWord, event: VocabEvent & ReviewDone, state: Stat
     recognition &&
     dueTime(recognition, state.settings.targetRetention) <= event.t + DAY_MS
   ) {
-    memory.recognition = remember(recognition, event.t, 3);
+    memory.recognition = remember(recognition, event.t, 3, weights);
   }
 
   return {
@@ -246,7 +262,11 @@ function applyReview(word: UserWord, event: VocabEvent & ReviewDone, state: Stat
 /** Rebuilds the state from scratch. The input order does not matter. */
 export function replay(events: readonly VocabEvent[]): State {
   const state = emptyState();
-  for (const event of sortEvents(events)) applyInPlace(state, event);
+  const sorted = sortEvents(events);
+  // Personal FSRS weights (S15) apply to the whole history, like FSRS rescheduling:
+  // the latest tuning's weights are in place before the first review.
+  for (const event of sorted) if (event.type === 'fsrs_tuned' && event.w) state.weights = event.w;
+  for (const event of sorted) applyInPlace(state, event);
   return state;
 }
 

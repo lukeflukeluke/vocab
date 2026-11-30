@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import { tuner } from './lib/scheduler/tuner.svelte';
   import { now as clockNow, timeTravelDays, tzOffsetMinutes } from './lib/clock';
   import { getBank, loadBank } from './lib/content/wordBank';
   import { yourBank } from './lib/content/yourBank';
@@ -58,6 +59,8 @@
   /** The event log is open and sync is set up. */
   const started = vocab.init().then(() => syncer.init());
   if (!capturing) void started.then(() => reminders.init());
+  // Personal FSRS tuning (S15): once a month, a little after start, when it is due.
+  if (!capturing) void started.then(() => setTimeout(() => void tuner.run(), 8000));
   const inboxCount = $derived(unsorted(vocab.state).length);
 
   /** First launch: nothing recorded yet and the welcome not dismissed on this device. */

@@ -265,6 +265,21 @@ export interface TimeCheckInDone {
   changed: boolean;
 }
 
+/**
+ * FSRS parameters fitted to your own reviews (ROADMAP S15). `w` is the 21 FSRS-6
+ * weights, or null when the fit was no better than what you had (the check is still
+ * recorded, so it waits a month). Replay uses the latest non-null `w` for every review.
+ */
+export interface FsrsTuned {
+  type: 'fsrs_tuned';
+  w: number[] | null;
+  /** Reviews the fit used. */
+  reviews: number;
+  /** Average log loss (lower is better) before and after. */
+  lossBefore: number;
+  lossAfter: number;
+}
+
 /** AI feedback on a sentence you wrote (PLAN 12), kept to show in the journal. */
 export interface AiFeedbackGiven {
   type: 'ai_feedback';
@@ -308,7 +323,8 @@ export type EventBody =
   | ReadingArchived
   | SeenInWild
   | RootReviewed
-  | TimeCheckInDone;
+  | TimeCheckInDone
+  | FsrsTuned;
 
 export type VocabEvent = EventMeta & EventBody;
 

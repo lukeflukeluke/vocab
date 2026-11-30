@@ -322,7 +322,7 @@ it" exercises; roots on word pages; and a root explorer.
 The monthly vocabulary retest and growth chart, the production gap, the self-grading
 calibration stat, and the fortnightly time check-in (PLAN 6.7).
 
-### [ ] S15: Personal FSRS tuning (around week 6-8)
+### [x] S15: Personal FSRS tuning (around week 6-8)
 Once you have about 1,000 reviews: fit the FSRS parameters to your own history. After
 that it re-fits automatically every month.
 
