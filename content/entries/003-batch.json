@@ -2056,8 +2056,7 @@
     ],
     "family": [
       "cognisance",
-      "cognizance",
-      "cognition"
+      "cognizance"
     ],
     "synonyms": [
       {
@@ -2096,7 +2095,8 @@
     ],
     "siblings": [
       "recognise",
-      "diagnosis"
+      "diagnosis",
+      "cognition"
     ],
     "tags": [
       "thought"
@@ -10512,7 +10512,6 @@
     ],
     "family": [
       "patron",
-      "patronage",
       "patronise",
       "patronised"
     ],
@@ -10544,7 +10543,8 @@
     ],
     "siblings": [
       "paternal",
-      "patriarch"
+      "patriarch",
+      "patronage"
     ],
     "tags": [
       "character"
