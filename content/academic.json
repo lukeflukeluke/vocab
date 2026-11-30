@@ -7,6 +7,10 @@
     "casual": "The king basically gave up his throne so he could marry the woman he loved.",
     "model": "The king abdicated his throne so that he could marry the woman he loved."
   },
+  "aberrant#adj": {
+    "casual": "Her grades this term were way off from her usual results, which is really unusual.",
+    "model": "The aberrant results were traced to a faulty sensor in the lab."
+  },
   "aberration#n": {
     "casual": "Last year's dip in results was just a one-off, not really typical of how the school usually does.",
     "model": "Last year's dip in results was an aberration, a departure from the school's usual performance."
@@ -163,6 +167,10 @@
     "casual": "The roots of the revolution go way back to earlier wars and tensions.",
     "model": "The revolution's antecedents lay in earlier wars and longstanding tensions."
   },
+  "antipathy#n": {
+    "casual": "I just really can't stand the way that lecturer talks down to us.",
+    "model": "Many voters felt a deep antipathy towards the party's leadership."
+  },
   "antiquated#adj": {
     "casual": "The school's old-fashioned rules are kind of out of date now, honestly.",
     "model": "The school's rules are antiquated and no longer suit modern life."
@@ -214,6 +222,10 @@
   "archetype#n": {
     "casual": "Honestly, our lecturer is the perfect example of the strict teacher everyone imagines, you know.",
     "model": "The strict tutor became the archetype of the traditional academic in the novel."
+  },
+  "ardent#adj": {
+    "casual": "She's so keen on climate policy, she goes to every protest and debate.",
+    "model": "He was an ardent supporter of free public libraries for all."
   },
   "arid#adj": {
     "casual": "The field trip was in the desert, honestly, it was so dry and hot there, nothing grew.",
@@ -271,9 +283,17 @@
     "casual": "The ruler just does whatever he wants and never bothers asking his council.",
     "model": "The ruler governs in an autocratic manner, ignoring the advice of his council."
   },
+  "aversion#n": {
+    "casual": "Honestly, I really hate group projects, so I try to dodge them.",
+    "model": "Her strong aversion to public speaking kept her out of the debating society."
+  },
   "avert#v": {
     "casual": "Honestly, the tutor stepped in just in time and stopped the row from blowing up in the seminar.",
     "model": "Early intervention by the union averted a strike that would have disrupted exams."
+  },
+  "avow#v": {
+    "casual": "She keeps insisting out loud that she will finish the thesis by March.",
+    "model": "The minister avowed that the reforms would go ahead regardless of protest."
   },
   "axiom#n": {
     "casual": "Honestly, that's just something everyone takes as obviously true, no proof needed, you know.",
@@ -419,6 +439,10 @@
     "casual": "His comments on my essay were super harsh and kind of mean.",
     "model": "His comments on my essay were caustic and deliberately hurtful."
   },
+  "caveat#n": {
+    "casual": "The study's ok, but there's a big catch with the sample size.",
+    "model": "The authors include an important caveat about the small sample size."
+  },
   "ceaseless#adj": {
     "casual": "Honestly, the drilling outside the library never stops, it just goes on and on all day.",
     "model": "The ceaseless debate in the senate left little time for the actual legislation."
@@ -479,6 +503,10 @@
     "casual": "The essay doesn't really hang together, though the ideas are fine on their own.",
     "model": "The essay lacks coherence, so its ideas do not connect logically."
   },
+  "cohesion#n": {
+    "casual": "Our group project fell apart because we never really felt united as a team.",
+    "model": "The essay's cohesion depended on a clear thread linking each paragraph."
+  },
   "colloquial#adj": {
     "casual": "Lots of the dialogue in the novel uses slang and chatty phrases, like real speech.",
     "model": "Much of the dialogue in the novel is colloquial, reflecting how people actually speak."
@@ -531,6 +559,10 @@
     "casual": "Honestly, the feedback on my essay was short and to the point, which I actually liked.",
     "model": "A concise abstract should summarise the aims, methods and findings in under two hundred words."
   },
+  "conclusive#adj": {
+    "casual": "Honestly, that experiment totally settles the question, so there's no doubt left.",
+    "model": "The archive yielded conclusive evidence that the letters were forged."
+  },
   "concomitant#adj": {
     "casual": "Honestly, with more students joining, the noise and the queues came along at the same time.",
     "model": "Rising fees brought a concomitant increase in student debt across the sector."
@@ -578,6 +610,14 @@
   "contemptible#adj": {
     "casual": "Honestly, cheating on a group project is just so mean and shameful, it deserves to be scorned.",
     "model": "Plagiarism of that kind is a contemptible betrayal of the trust placed in students."
+  },
+  "contentious#adj": {
+    "casual": "Honestly, that new phone rule is something everyone argues about and nobody agrees on.",
+    "model": "The proposal to abolish exams remains a contentious issue among teachers."
+  },
+  "contrarian#n": {
+    "casual": "Honestly, Dan always argues the opposite of whatever everyone else in seminar thinks.",
+    "model": "In every seminar, the contrarian student challenged the consensus simply for the sake of it."
   },
   "contrition#n": {
     "casual": "He was really sorry for copying, and he said so, properly sorry.",
@@ -663,13 +703,25 @@
     "casual": "The student hall is honestly falling to bits, the walls are cracked and the roof leaks, you know.",
     "model": "The decrepit laboratory building was closed for safety reasons in the autumn."
   },
+  "deduce#v": {
+    "casual": "I kind of reasoned it out from the clues in the passage I had.",
+    "model": "From the survey data, we can deduce that attendance fell after the change."
+  },
   "defame#v": {
     "casual": "The tabloid spread lies about the professor, which damaged his reputation.",
     "model": "The tabloid defamed the professor by publishing false claims about him."
   },
+  "deleterious#adj": {
+    "casual": "Cramming all night is honestly harmful for your memory, so please don't.",
+    "model": "Long hours of screen time can have a deleterious effect on students' sleep."
+  },
   "delineate#v": {
     "casual": "The textbook kind of lays out exactly where the empire's borders were.",
     "model": "The textbook delineates the empire's borders with considerable precision."
+  },
+  "demagogue#n": {
+    "casual": "That politician just stirs people up with fear and never gives real answers.",
+    "model": "The demagogue won huge crowds by inflaming their fears rather than reasoning with them."
   },
   "denigrate#v": {
     "casual": "The critics kind of put down his earlier books, which felt pretty unfair.",
@@ -726,6 +778,10 @@
   "diaspora#n": {
     "casual": "Honestly, lots of families from my town have moved all over the world, and they're still in touch.",
     "model": "The novel explores the identity of a diaspora community scattered across three continents."
+  },
+  "diatribe#n": {
+    "casual": "Honestly, his angry speech about the new fees went on for ages.",
+    "model": "The editorial was a bitter diatribe against the government's education policy."
   },
   "dichotomy#n": {
     "casual": "There's a big split between people who think art should be useful and those who don't.",
@@ -819,6 +875,10 @@
     "casual": "There's a clash between what the government says and what it actually does.",
     "model": "There is a dissonance between what the government says and what it does."
   },
+  "diverge#v": {
+    "casual": "Our views on the essay started to split apart as the term went on.",
+    "model": "Their interpretations of the poem diverge sharply after the second stanza."
+  },
   "dogma#n": {
     "casual": "Some of my tutors treat their pet theory like it's gospel and nobody can question it, which is annoying.",
     "model": "The department had become a prisoner of dogma, rejecting any evidence that challenged its orthodoxy."
@@ -826,6 +886,10 @@
   "dour#adj": {
     "casual": "Honestly, the head of the department is so grim and stern, never once smiles at anyone.",
     "model": "The dour examiner wrote only a few curt comments in the margins of the thesis."
+  },
+  "downplay#v": {
+    "casual": "He keeps making the problem sound smaller than it really is.",
+    "model": "The minister downplayed the scale of the funding shortfall in her speech."
   },
   "draconian#adj": {
     "casual": "The new library rules are really harsh, with fines for even a few minutes late.",
@@ -871,6 +935,10 @@
     "casual": "I was over the moon when my dissertation got top marks.",
     "model": "I was elated when my dissertation received top marks."
   },
+  "elation#n": {
+    "casual": "I was so happy and proud when my results came through.",
+    "model": "The students' elation at the announcement spread quickly across the campus."
+  },
   "elegy#n": {
     "casual": "Honestly, that poem for her dead friend made me cry, it's basically a sad song for someone who died, you know.",
     "model": "The poet's elegy for her late brother is one of the most moving works in the anthology."
@@ -890,6 +958,10 @@
   "elucidate#v": {
     "casual": "Her lecture went into loads more detail, and the whole theory finally made sense.",
     "model": "Her lecture elucidated the theory in far more detail, so it finally made sense."
+  },
+  "elude#v": {
+    "casual": "I just can't quite get my head around that tricky idea, it keeps slipping away.",
+    "model": "The meaning of the poem continues to elude even the most careful readers."
   },
   "emancipate#v": {
     "casual": "The reform basically freed enslaved people and gave them real legal rights.",
@@ -1051,6 +1123,10 @@
     "casual": "Marie Curie is really the perfect model that every young scientist should try to copy.",
     "model": "Marie Curie is an exemplar for every young scientist, a model worth copying."
   },
+  "exhaustive#adj": {
+    "casual": "I went through every single book on the reading list, really thoroughly.",
+    "model": "The team carried out an exhaustive review of every archived case file."
+  },
   "existential#adj": {
     "casual": "Honestly, the funding cuts are a real threat to whether the whole department can carry on at all.",
     "model": "The loss of its only lecturer posed an existential threat to the course."
@@ -1114,6 +1190,10 @@
   "falsify#v": {
     "casual": "Someone changed the lab results on purpose, which is basically cheating and really serious.",
     "model": "The researcher was dismissed after she falsified the data in her published paper."
+  },
+  "falter#v": {
+    "casual": "My voice started to wobble when I got up to present.",
+    "model": "Her confidence began to falter halfway through the viva."
   },
   "fanatical#adj": {
     "casual": "My flatmate is totally obsessed with Tudor history, honestly, and reads everything on it.",
@@ -1179,6 +1259,10 @@
     "casual": "Honestly, I had this weird feeling before the exam that something bad was about to happen, you know.",
     "model": "A sense of foreboding settled over the campus as the results were about to be released."
   },
+  "foreground#v": {
+    "casual": "The lecturer kept putting the most important point right up front.",
+    "model": "The report foregrounds the environmental costs that the policy ignored."
+  },
   "forerunner#n": {
     "casual": "The early steam engines were kind of the earlier versions that paved the way for modern trains.",
     "model": "The early steam engines were forerunners of the modern trains that followed."
@@ -1231,6 +1315,10 @@
     "casual": "That reading list is huge, like, seriously enormous, I don't know how I'll get through it.",
     "model": "The university faced a gargantuan task in digitising four centuries of manuscripts."
   },
+  "genial#adj": {
+    "casual": "Our new tutor is so friendly and warm, everyone feels at ease in her seminars.",
+    "model": "The head of department was genial and welcoming to every new student."
+  },
   "gentrification#n": {
     "casual": "The area where I grew up is changing fast, with rich newcomers moving in and older families getting priced out.",
     "model": "Gentrification has pushed out many older residents of the area where I grew up."
@@ -1254,6 +1342,14 @@
   "gratuitous#adj": {
     "casual": "The author put in a totally unnecessary violent scene that adds nothing.",
     "model": "The author includes a gratuitous violent scene that adds nothing to the plot."
+  },
+  "gregarious#adj": {
+    "casual": "Ella loves going out with loads of people, she's so sociable.",
+    "model": "The gregarious student organised a welcome party for every new arrival."
+  },
+  "grotesque#adj": {
+    "casual": "That poster for the school play looked so absurdly ugly, honestly, it was embarrassing.",
+    "model": "The budget cuts produced a grotesque imbalance between departments."
   },
   "gullible#adj": {
     "casual": "He believed every single rumour he heard online, without checking any of it.",
@@ -1583,6 +1679,10 @@
     "casual": "Honestly, the students in that country rose up in a big armed revolt against the government, you know.",
     "model": "The historian argues that the insurrection was organised by disaffected university students."
   },
+  "intangible#adj": {
+    "casual": "Honestly, the best part of uni is the stuff you can't really measure.",
+    "model": "The course's greatest benefits are intangible, such as confidence and curiosity."
+  },
   "interdisciplinary#adj": {
     "casual": "Our new course mixes history, maths and art together, so it spans several subjects at once.",
     "model": "The centre runs an interdisciplinary programme linking law, economics and psychology."
@@ -1598,6 +1698,10 @@
   "intermittent#adj": {
     "casual": "The wifi in the library kept cutting out, then coming back, then going again.",
     "model": "Students reported intermittent access to the online library during the upgrade."
+  },
+  "interpolate#v": {
+    "casual": "Someone secretly slipped extra lines into the copy of the poem.",
+    "model": "Later scribes interpolated new verses into the medieval manuscript."
   },
   "intractable#adj": {
     "casual": "The arguments over the border dispute are really hard to solve, and nobody seems willing to budge.",
@@ -1679,6 +1783,10 @@
     "casual": "Honestly, the two paintings in the gallery were hung right next to each other, which was striking.",
     "model": "The essay juxtaposed rural poverty with urban wealth to expose the inequality."
   },
+  "kitsch#n": {
+    "casual": "That gaudy sentimental artwork in the hall is so tacky, honestly.",
+    "model": "The critic dismissed the glittering paintings as cheap kitsch."
+  },
   "kudos#n": {
     "casual": "Honestly, the whole team got loads of praise and credit for the project, which was really nice.",
     "model": "The minister took public credit for the scheme, earning considerable kudos from the press."
@@ -1706,6 +1814,10 @@
   "languish#v": {
     "casual": "Those villages have been stuck in the same rut for ages, and nobody really seems to care.",
     "model": "Those villages have languished for decades, neglected and without any meaningful improvement."
+  },
+  "latent#adj": {
+    "casual": "Honestly, I reckon some kids in our class have real talent that nobody has spotted yet.",
+    "model": "Many students carry latent talents that schools fail to recognise."
   },
   "laud#v": {
     "casual": "Everyone kept praising her talk, saying it was brilliant, really.",
@@ -1750,6 +1862,10 @@
   "longitudinal#adj": {
     "casual": "The study follows the same kids for years, so we can see how they change over time.",
     "model": "The longitudinal survey tracked the same households over twenty years."
+  },
+  "lucid#adj": {
+    "casual": "Her notes were really clear, so the tricky topic finally made sense to me.",
+    "model": "Her lucid argument made the theory easy for the examiners to follow."
   },
   "ludicrous#adj": {
     "casual": "The idea of banning all coffee in the library is just ridiculous, honestly, nobody would go along with it.",
@@ -1799,6 +1915,10 @@
     "casual": "The older students got pushed to the side, and nobody really listened to them.",
     "model": "Critics say the reforms have marginalised rural schools in favour of city academies."
   },
+  "markedly#adv": {
+    "casual": "Her marks have clearly gone up since she started the new course.",
+    "model": "Attendance at the lectures improved markedly after the timetable change."
+  },
   "maxim#n": {
     "casual": "Honestly, my tutor always has a short, catchy saying about starting your reading early, and it's so true.",
     "model": "Her favourite maxim, that revision should begin on day one, guided her entire study plan."
@@ -1847,6 +1967,10 @@
     "casual": "Honestly, I'm trying to really pay attention to my reading and keep the key points in mind.",
     "model": "Mindful of the word limit, the author removed every sentence that repeated an earlier point."
   },
+  "minimalist#adj": {
+    "casual": "Our design tutor insists that every slide should be bare and simple.",
+    "model": "The architect's minimalist design used only plain concrete and glass."
+  },
   "minuscule#adj": {
     "casual": "The difference between the two samples was tiny, honestly hardly worth worrying about.",
     "model": "The difference between the two samples was minuscule, hardly worth considering."
@@ -1855,9 +1979,25 @@
     "casual": "Honestly, lots of people think you need to be a genius to do philosophy, which is just wrong.",
     "model": "A common misconception is that the course requires advanced mathematics, which it does not."
   },
+  "misconstrue#v": {
+    "casual": "I think people totally got the wrong end of what I said in the seminar.",
+    "model": "Critics often misconstrue the author's ironic tone as sincere endorsement."
+  },
+  "misrepresent#v": {
+    "casual": "The paper totally twisted what our survey actually found, which is really unfair.",
+    "model": "The newspaper misrepresented the study's findings in its headline."
+  },
   "mitigate#v": {
     "casual": "Their new policy should kind of cut down the damage from flooding.",
     "model": "Their new policy should mitigate the damage caused by flooding."
+  },
+  "mockery#n": {
+    "casual": "Honestly, that so called fair vote was a total joke, the result was fixed.",
+    "model": "The sham election was a mockery of the democratic process."
+  },
+  "modicum#n": {
+    "casual": "Honestly, I've got just a little bit of time left so let's keep it short.",
+    "model": "The essay needed a modicum of evidence to support its bold claim."
   },
   "momentous#adj": {
     "casual": "Signing that treaty was an incredibly big deal for the whole continent.",
@@ -1987,6 +2127,14 @@
     "casual": "The fire totally wiped out the old archive, so there's nothing left of those records now.",
     "model": "The earthquake obliterated the village, leaving no trace of the original settlement."
   },
+  "oblivious#adj": {
+    "casual": "He was totally unaware of the noise, still scrolling on his phone.",
+    "model": "Lecturers were oblivious to the growing unrest among the students."
+  },
+  "obstinate#adj": {
+    "casual": "My flatmate just won't budge, even when everyone shows her the proof.",
+    "model": "The examiner remained obstinate in rejecting every reasonable objection to the marking."
+  },
   "odious#adj": {
     "casual": "Honestly, the way our tutor mocked shy students in seminars was just awful, you know, really hateful.",
     "model": "The tutor's treatment of shy students was an odious display of cruelty."
@@ -2047,6 +2195,10 @@
     "casual": "His new car and designer watch are kind of showy, like he wants everyone to notice.",
     "model": "The university's ostentatious new building was criticised for wasting public money."
   },
+  "ostracize#v": {
+    "casual": "After the prank, nobody in the seminar would sit next to him.",
+    "model": "The clique deliberately ostracised newcomers who did not share their views."
+  },
   "outlier#n": {
     "casual": "One school's scores were way off from all the others in the dataset, so we dropped them.",
     "model": "One school's scores were an outlier, far from the others, so we excluded it from the dataset."
@@ -2058,6 +2210,10 @@
   "overstate#v": {
     "casual": "Honestly, the brochure makes the course sound way better than it really is, you know.",
     "model": "The manifesto tends to overstate the benefits while ignoring the likely costs."
+  },
+  "overt#adj": {
+    "casual": "The bias in that article is out in the open for anyone to see.",
+    "model": "The university took overt steps to tackle harassment on campus."
   },
   "oxymoron#n": {
     "casual": "Honestly, the phrase 'deafening silence' is kind of a contradictory pair of words.",
@@ -2183,6 +2339,10 @@
     "casual": "Phones are everywhere in school now, spreading into every class and every corner, really.",
     "model": "Social media has a pervasive influence on how students manage their time and attention."
   },
+  "petulant#adj": {
+    "casual": "He sulked like a little kid when he lost the debate.",
+    "model": "The minister's petulant reply to the criticism damaged his reputation."
+  },
   "philanthropic#adj": {
     "casual": "He basically gives away most of his salary to charity, which is kind of amazing.",
     "model": "The foundation was a philanthropic venture, funding schools and hospitals in poorer regions."
@@ -2194,6 +2354,10 @@
   "piety#n": {
     "casual": "She prays every single day and lives by her religion's moral rules.",
     "model": "Her piety showed in her daily prayer and devout moral conduct."
+  },
+  "pious#adj": {
+    "casual": "He talks a lot about caring for the planet but never actually does anything.",
+    "model": "The minister's pious speeches about community never led to any real action."
   },
   "pithy#adj": {
     "casual": "Her summary was short but totally sharp, every word counted and it stuck.",
@@ -2231,6 +2395,10 @@
     "casual": "A healthy society lets many groups and beliefs live side by side and be respected.",
     "model": "Pluralism allows many different groups and beliefs to coexist and be respected."
   },
+  "poignant#adj": {
+    "casual": "That final scene in the film was honestly so sad, I nearly cried.",
+    "model": "The memoir closes with a poignant letter from the author's late mother."
+  },
   "polarize#v": {
     "casual": "Honestly, the debate on the new policy has split everyone into two camps, with no one in the middle.",
     "model": "The tuition fee debate has polarized students and staff into two sharply opposed camps."
@@ -2263,6 +2431,10 @@
     "casual": "Honestly, the government's approach is just sensible and practical, not ideological at all.",
     "model": "The government's approach is pragmatic rather than ideological."
   },
+  "precarious#adj": {
+    "casual": "Our funding is kind of shaky, so the whole project could fall apart.",
+    "model": "The university's position became precarious after the funding cuts."
+  },
   "precipitate#v": {
     "casual": "Honestly, that sudden funding cut kind of set off the protest on campus, way sooner than anyone expected.",
     "model": "The sudden policy change was likely to precipitate a wider political crisis."
@@ -2290,6 +2462,10 @@
   "preempt#v": {
     "casual": "The council basically got in first and announced the new rules before we could even suggest changes.",
     "model": "The government preempted the protest by announcing reforms to the grant system."
+  },
+  "preponderance#n": {
+    "casual": "Honestly, the people in our seminar are mostly from one course, which is weird.",
+    "model": "The preponderance of male applicants in the engineering course surprised the admissions team."
   },
   "preposterous#adj": {
     "casual": "That theory the guy in our seminar proposed is totally ridiculous, honestly.",
@@ -2367,6 +2543,10 @@
     "casual": "Honestly, the strike has dragged on and on, way longer than anyone expected.",
     "model": "The protracted negotiations between the union and the council lasted for months."
   },
+  "proviso#n": {
+    "casual": "The offer's fine, but only if we finish on time, that's the catch.",
+    "model": "The grant was approved with the proviso that results be published openly."
+  },
   "provocative#adj": {
     "casual": "Honestly, his talk was deliberately stirring and controversial, and everyone started arguing straight away.",
     "model": "The lecturer posed a provocative question that challenged the assumptions of the whole seminar."
@@ -2430,6 +2610,10 @@
   "ravage#v": {
     "casual": "Honestly, the flooding wrecked the old lab and destroyed loads of research, which was awful.",
     "model": "The floods ravaged the campus, leaving the library and laboratories badly damaged."
+  },
+  "reactionary#adj": {
+    "casual": "Honestly, his views on the reforms are really stuck in the past.",
+    "model": "The minister's reactionary proposals would undo decades of social progress."
   },
   "rebuke#v": {
     "casual": "The tutor told him off in front of the whole class for being late again.",
@@ -2495,6 +2679,10 @@
     "casual": "The scientist is famous all over the world for her discoveries.",
     "model": "The scientist achieved great renown for her discoveries in genetics."
   },
+  "reparation#n": {
+    "casual": "The company had to pay the students it had cheated to make up for it.",
+    "model": "The government offered reparations to families affected by the wrongful convictions."
+  },
   "replete#adj": {
     "casual": "The textbook is absolutely full of examples and useful diagrams.",
     "model": "The textbook is replete with examples and useful diagrams."
@@ -2503,6 +2691,10 @@
     "casual": "Honestly, what he did to his lab partner was kind of shameful, you know?",
     "model": "His treatment of his lab partner was utterly reprehensible."
   },
+  "reprimand#v": {
+    "casual": "The head teacher told him off in front of the whole year.",
+    "model": "The committee reprimanded the student formally for plagiarising her dissertation."
+  },
   "repudiate#v": {
     "casual": "The minister flat out rejected that report and refused to accept it.",
     "model": "The minister publicly repudiated the report, refusing to accept its findings."
@@ -2510,6 +2702,10 @@
   "repugnant#adj": {
     "casual": "The idea that some people count for less is just totally disgusting to me.",
     "model": "The idea that some lives count for less is repugnant to any decent person."
+  },
+  "requisite#adj": {
+    "casual": "You really need a decent grade in maths, it's essential for the course.",
+    "model": "A second language is a requisite for admission to the programme."
   },
   "rescind#v": {
     "casual": "The uni has officially cancelled that rule about late essays, which is great news, honestly.",
@@ -2538,6 +2734,10 @@
   "retribution#n": {
     "casual": "He got what he deserved for cheating, the school made sure of that, basically.",
     "model": "Many felt the punishment was an act of retribution rather than a fair response."
+  },
+  "retrospect#n": {
+    "casual": "Looking back, I really should have started revising way earlier, honestly.",
+    "model": "In retrospect, the early drafts were far more interesting than the final essay."
   },
   "rife#adj": {
     "casual": "Cheating was really common in that exam hall, and everyone knew it was going on.",
@@ -2603,6 +2803,10 @@
     "casual": "The group totally split apart over a disagreement about what they actually believed.",
     "model": "The group's deep schism over doctrine led to two rival factions."
   },
+  "sectarian#adj": {
+    "casual": "Honestly, some people in the union only back their own faction and ignore everyone else.",
+    "model": "The party's sectarian rhetoric alienated voters who wanted compromise."
+  },
   "sedentary#adj": {
     "casual": "Most of my week is spent sitting at a desk with barely any exercise, which isn't great.",
     "model": "Most of my week is sedentary, involving a lot of sitting with little physical movement."
@@ -2615,9 +2819,21 @@
     "casual": "Our linguistics lecture was all about how words carry meaning, you know, the actual sense of them.",
     "model": "The essay explores the semantic differences between the two translations of the poem."
   },
+  "seminal#adj": {
+    "casual": "Honestly, that book was totally original and everyone in my course cites it now.",
+    "model": "Darwin's book was a seminal work that shaped the whole field of biology."
+  },
   "serendipity#n": {
     "casual": "Honestly, I found my favourite book by pure luck on a shelf I wasn't even looking at.",
     "model": "Her discovery of the manuscript was pure serendipity, found while searching for something else."
+  },
+  "serene#adj": {
+    "casual": "Honestly, the library is so calm during exam week, I love studying there.",
+    "model": "The campus was serene during the vacation, with no students about."
+  },
+  "serenity#n": {
+    "casual": "The library's quiet corner gives me such a calm, peaceful feeling.",
+    "model": "She found a rare serenity in the quiet reading room away from the noise."
   },
   "shoddy#adj": {
     "casual": "The survey results were kind of badly done, so we can't rely on them.",
@@ -2651,6 +2867,14 @@
     "casual": "I've only got a bit of French, just a few phrases I picked up on holiday, honestly.",
     "model": "She had only a smattering of Latin, enough to read inscriptions but not to write essays."
   },
+  "smug#adj": {
+    "casual": "He keeps grinning like he's won the argument, which is so annoying.",
+    "model": "The professor's smug tone irritated the students who had worked hard."
+  },
+  "solace#n": {
+    "casual": "Talking to my mum after the bad result really made me feel better.",
+    "model": "She found solace in her books during the long months after the exam."
+  },
   "soliloquy#n": {
     "casual": "Honestly, in the play the character just talks out loud to himself for ages, it's kind of weird.",
     "model": "The famous soliloquy in act three reveals Hamlet's uncertainty about the nature of death."
@@ -2662,6 +2886,10 @@
   "spartan#adj": {
     "casual": "The halls are really bare, just a bed, a desk and a cold radiator, honestly, it's so basic.",
     "model": "The student lived a spartan existence, with a narrow bed, a single lamp and no heating."
+  },
+  "sporadic#adj": {
+    "casual": "The wifi in the library cuts out now and then, so it's a bit annoying.",
+    "model": "Sporadic power cuts disrupted the university's online exams last term."
   },
   "spurious#adj": {
     "casual": "Half his sources look kind of fake, to be honest.",
@@ -2703,6 +2931,10 @@
     "casual": "Honestly, the marking rules for this module are really strict, so you have to tick every box.",
     "model": "The ethics committee applies stringent criteria before it approves any study involving participants."
   },
+  "stymie#v": {
+    "casual": "The broken printer kept blocking me from getting my essay in on time.",
+    "model": "Bureaucratic delays stymied the students' attempts to register for the course."
+  },
   "subjugate#v": {
     "casual": "The empire kind of crushed the local tribes and forced them under its rule.",
     "model": "The empire subjugated the local tribes and forced them under its rule."
@@ -2734,6 +2966,10 @@
   "suffrage#n": {
     "casual": "Back then, women did not have the legal right to vote in elections at all.",
     "model": "The campaign for women's suffrage transformed British politics in the early twentieth century."
+  },
+  "sullen#adj": {
+    "casual": "He sat there glaring and silent, sulking all through the meeting.",
+    "model": "The student sat in sullen silence after the tutor rejected his essay."
   },
   "superfluous#adj": {
     "casual": "Honestly, the second half of the essay is way too much and could just be cut.",
@@ -2770,6 +3006,10 @@
   "tacit#adj": {
     "casual": "Basically, there's an unspoken deal in our halls that nobody brings up the rent.",
     "model": "There is a tacit agreement in our halls that nobody mentions the rent."
+  },
+  "tangential#adj": {
+    "casual": "That bit about the Romans was a bit of a side issue, really.",
+    "model": "The lecturer's remark on the weather was tangential to the main argument."
   },
   "tantamount#adj": {
     "casual": "Ignoring the warning is basically the same as letting the disaster happen.",
@@ -2835,6 +3075,10 @@
     "casual": "Her performance in the play was so far beyond anything else that night.",
     "model": "Her performance in the play was transcendent, far surpassing anything else that night."
   },
+  "transgress#v": {
+    "casual": "He totally broke the exam rules and got caught on camera.",
+    "model": "Students who plagiarise sources clearly transgress the university's academic code."
+  },
   "transient#adj": {
     "casual": "Plenty of students here are only around for a year, then they're gone.",
     "model": "Many international students have only a transient presence on campus."
@@ -2899,9 +3143,17 @@
     "casual": "Honestly, charging students that much for a textbook is just totally outrageous, you know?",
     "model": "Charging students for basic access to course reading is unconscionable."
   },
+  "undercut#v": {
+    "casual": "Her quiet little jokes kind of weaken the whole argument she made.",
+    "model": "The new data quietly undercut the central claim of the report."
+  },
   "undermine#v": {
     "casual": "Every time the minister contradicts himself, it kind of weakens people's trust in him.",
     "model": "Each contradiction undermines the minister's credibility with the public."
+  },
+  "underpin#v": {
+    "casual": "Honestly, the whole theory is held up by this one basic assumption.",
+    "model": "Trust between teachers and pupils underpins every successful school."
   },
   "underscore#v": {
     "casual": "The tutor kept stressing that the deadline really matters, that's the key point.",
@@ -2922,6 +3174,10 @@
   "unequivocal#adj": {
     "casual": "The minister said, very clearly and with no doubt at all, that the policy failed.",
     "model": "The minister gave an unequivocal statement that the policy had failed."
+  },
+  "unethical#adj": {
+    "casual": "Faking data in a lab report is just really wrong, honestly.",
+    "model": "Selling places on the course to wealthy families was an unethical practice."
   },
   "unfathomable#adj": {
     "casual": "The sheer size of the universe is way too big for anyone to get their head around.",
@@ -2967,6 +3223,10 @@
     "casual": "His argument falls apart the second anyone pushes back on it at all.",
     "model": "His argument is untenable, since no one can defend it against criticism."
   },
+  "untoward#adj": {
+    "casual": "Nothing unexpected or awkward happened during the exam, thankfully, so that was a relief.",
+    "model": "No untoward incidents were reported during the school trip to the museum."
+  },
   "unwarranted#adj": {
     "casual": "The criticism was really unfair, since there was no good reason for it.",
     "model": "The criticism was unwarranted, since the evidence did not support it."
@@ -3002,6 +3262,10 @@
   "verbatim#adv": {
     "casual": "She copied the quote word for word from the book, no changes at all.",
     "model": "She quoted the passage verbatim, changing nothing from the original."
+  },
+  "verdant#adj": {
+    "casual": "The quad is so green and leafy in spring, I love sitting out there.",
+    "model": "The verdant campus lawns were a welcome sight after the long winter."
   },
   "vernacular#n": {
     "casual": "Honestly, the everyday language people speak round here is so different from the textbook English.",
@@ -3054,6 +3318,10 @@
   "whimsical#adj": {
     "casual": "The illustrations in the book are quirky and playful, kind of charming in a silly way.",
     "model": "The illustrations in the book are whimsical and playful, with a charmingly unusual style."
+  },
+  "wistful#adj": {
+    "casual": "I kind of miss my old school friends and those lazy summers.",
+    "model": "She gave a wistful smile as she looked back at her old university halls."
   },
   "wry#adj": {
     "casual": "He gave a dry little smile and called the essay a masterpiece, which was clearly sarcastic.",
