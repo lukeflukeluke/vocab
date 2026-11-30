@@ -166,7 +166,7 @@
         "answer": "negligible"
       },
       {
-        "text": "Fears that the new road would flood the village proved groundless, since the rise in water levels was ___, the engineers reported.",
+        "text": "Fears that the new road would flood the village proved groundless, since the rise in water levels was ___: too small to measure, let alone to matter.",
         "answer": "negligible"
       },
       {
@@ -397,22 +397,22 @@
     ],
     "cloze": [
       {
-        "text": "The judge rejected a ___ sentence, arguing that the offender needed support to change rather than only a heavy penalty.",
+        "text": "The judge rejected a ___ sentence, one meant only to penalise the offender, arguing that he needed support to change.",
         "answer": "punitive"
       },
       {
-        "text": "Instead of ___ measures that only penalised the poorest families, the council offered free classes to help them pay.",
+        "text": "Instead of ___ measures meant only to penalise the poorest families, the council offered free classes to help them pay.",
         "answer": "punitive"
       },
       {
-        "text": "A tough, ___ approach to truancy, with fines for every missed morning, drove families away from the school.",
+        "text": "A tough, ___ approach to truancy, with fines for every missed morning, aimed to penalise families and drove them away from the school.",
         "answer": "punitive"
       }
     ],
     "misuse": [
       {
-        "text": "The punitive price of the tickets was rising, so more fans came to the stadium.",
-        "why": "Punitive means meant as punishment; a high price is steep, not punitive, unless it is deliberately penal."
+        "text": "The punitive cost of the new laptop made me wait for the summer sale.",
+        "why": "Punitive means intended as a punishment; a high price is steep or expensive, not punitive, unless it is deliberately meant to penalise."
       },
       {
         "text": "The punitive teacher gave every pupil a gold star for effort.",
@@ -525,7 +525,7 @@
         "answer": "disintegrate"
       },
       {
-        "text": "The team's unity began to ___ as each member blamed the others for the failed launch.",
+        "text": "The team's unity began to ___ as each member blamed the others, until it was no longer one group but several rival camps.",
         "answer": "disintegrate"
       }
     ],
@@ -640,11 +640,11 @@
     ],
     "cloze": [
       {
-        "text": "The first hour of the orchestra's rehearsal was a ___, with every section tuning at once and no one listening.",
+        "text": "The first hour of the orchestra's rehearsal was a ___ of clashing, tuneless sounds, with every section tuning at once and no one listening.",
         "answer": "cacophony"
       },
       {
-        "text": "Her clear proposal cut through the ___ of clashing voices in the meeting, and everyone could follow it.",
+        "text": "Her clear proposal cut through the ___ of competing voices in the meeting, a jarring clash in which nobody could be heard, and everyone could follow it.",
         "answer": "cacophony"
       },
       {
@@ -837,7 +837,7 @@
     "forms": [],
     "definition": "Refusing to be calmed, softened or changed, however much someone pleads or yields.",
     "register": "formal",
-    "nuance": "Implacable describes a hostile person, force or attitude that cannot be persuaded or stopped. It is often used about enemies, grudges, opponents or relentless forces such as time or disease. It is stronger than determined, because it implies the hostility or refusal to compromise is fixed and cold.",
+    "nuance": "Implacable describes a hostile person or attitude that cannot be calmed, persuaded or bought off. It is often used about enemies, grudges, opponents or critics who will not compromise. It is stronger than determined, because it implies the hostility or refusal is fixed and cold.",
     "everyday": "relentless",
     "examples": [
       {
@@ -866,9 +866,9 @@
         "setting": "fiction"
       },
       {
-        "text": "The implacable pressure of falling prices forced the mill to close, whatever the owners tried.",
+        "text": "The prosecutor was implacable in cross-examination, brushing aside every plea for leniency and every offer to settle.",
         "form": "implacable",
-        "setting": "academic"
+        "setting": "formal"
       }
     ],
     "cloze": [
@@ -881,7 +881,7 @@
         "answer": "implacable"
       },
       {
-        "text": "Against the ___ advance of the tide, the villagers built walls that were swept away again every winter.",
+        "text": "Despite repeated offers of compromise, the union leader remained ___: no concession would ever satisfy her.",
         "answer": "implacable"
       }
     ],
@@ -892,7 +892,7 @@
       },
       {
         "text": "The bridge was implacable, so it fell in the first gale.",
-        "why": "Implacable describes a refusal to be calmed or a relentless force, not an object."
+        "why": "Implacable describes a person or feeling that cannot be calmed or appeased, not an object such as a bridge."
       }
     ],
     "partners": [
@@ -967,9 +967,9 @@
         "setting": "news"
       },
       {
-        "text": "Lincoln's magnanimous policy towards the defeated South is often contrasted with the harsher terms that followed.",
+        "text": "After the election, the winning mayor made a magnanimous offer to her bitter opponents: seats on the planning committee and a share of the credit.",
         "form": "magnanimous",
-        "setting": "academic"
+        "setting": "news"
       },
       {
         "text": "That was really magnanimous of you, letting her have the last slice after she ate everything else.",
@@ -994,7 +994,7 @@
     ],
     "cloze": [
       {
-        "text": "Rather than gloat over her defeat, the champion showed a ___ grace, praising her opponent and offering advice.",
+        "text": "Rather than gloat, the champion's ___ response, rising above any wish to humiliate her beaten rival, was to praise her opponent and offer advice.",
         "answer": "magnanimous"
       },
       {
@@ -1013,7 +1013,7 @@
       },
       {
         "text": "He was magnanimous with his spending, buying expensive cars for everyone he met.",
-        "why": "Magnanimous means generous and forgiving in spirit; lavish spending is not the same, and the word is about dignity."
+        "why": "Magnanimous means generous in spirit, especially towards a rival or an enemy; lavish spending on others is extravagance, not magnanimity."
       }
     ],
     "partners": [
@@ -1125,7 +1125,7 @@
         "answer": "paucity"
       },
       {
-        "text": "With so great a ___ of volunteers, the charity had to close its weekend help line for the winter.",
+        "text": "With such a ___ of volunteers that only three people turned up, the charity had to close its weekend help line for the winter.",
         "answer": "paucity"
       }
     ],
@@ -1311,7 +1311,7 @@
         "setting": "academic"
       },
       {
-        "text": "My uncle is a dissident at every family dinner, and he questions every decision the council makes.",
+        "text": "Even in prison, the dissident kept writing letters to the ministry, asking why her friends had been arrested without charge.",
         "form": "dissident",
         "setting": "conversation"
       },
@@ -1470,8 +1470,8 @@
     ],
     "misuse": [
       {
-        "text": "The extravagant cook used only one egg and a pinch of salt for the whole family's dinner.",
-        "why": "Extravagant means excessive or wasteful; using little is the opposite of extravagant."
+        "text": "My extravagant brother saves every penny and never buys anything he does not need.",
+        "why": "Extravagant means spending too freely or going beyond what is reasonable; someone who saves every penny is frugal."
       },
       {
         "text": "The extravagant wording of the contract was clear and simple, so everyone could follow it.",
@@ -1579,15 +1579,15 @@
     ],
     "cloze": [
       {
-        "text": "The first cracks in the dam were an ___ warning of the flood to come.",
+        "text": "The first cracks in the dam, which widened by the hour, were ___ signs of the flood to come.",
         "answer": "ominous"
       },
       {
-        "text": "A ___ silence fell over the court when the verdict was read, and everyone knew the news was bad.",
+        "text": "The silence in the court was ___ when the verdict was read, and everyone knew the news was bad.",
         "answer": "ominous"
       },
       {
-        "text": "The dark clouds and the sudden drop in temperature made the hikers feel ___, so they turned back before noon.",
+        "text": "The dark clouds and the sudden drop in temperature made the sky look ___, so the hikers turned back before noon.",
         "answer": "ominous"
       }
     ],
@@ -1668,7 +1668,7 @@
         "setting": "news"
       },
       {
-        "text": "I know it's semantic, but I think 'almost finished' and 'nearly done' really mean different things.",
+        "text": "I know it's a semantic quibble, but I think 'almost finished' and 'nearly done' really mean different things.",
         "form": "semantic",
         "setting": "conversation"
       },
@@ -1765,11 +1765,11 @@
     "id": "discordant#adj",
     "headword": "discordant",
     "pos": "adj",
-    "sense": "not in agreement or harmony with something else",
+    "sense": "clashing with something else, not in agreement",
     "forms": [],
-    "definition": "Not matching or agreeing with something else, or producing an unpleasant clash of sounds.",
+    "definition": "Not matching or agreeing with something else, so that the two clash or cannot both be right.",
     "register": "formal",
-    "nuance": "Discordant describes things that clash, such as sounds, views, colours or results that do not fit the expected pattern. In academic writing it is often used with 'with', as in findings discordant with an earlier theory. It is stronger than different, because the difference creates tension or conflict.",
+    "nuance": "Discordant describes views, results, accounts or details that clash with each other or with what is expected. In academic writing it is often used with 'with', as in findings discordant with an earlier theory. It is stronger than different, because the difference creates tension or conflict.",
     "everyday": "clashing",
     "examples": [
       {
@@ -1793,7 +1793,7 @@
         "setting": "formal"
       },
       {
-        "text": "A discordant note broke into the hymn, and the choir faltered as one singer sang a half-tone too low.",
+        "text": "A discordant detail in the witness's story, a date that could not possibly be right, made the detective start the inquiry again.",
         "form": "discordant",
         "setting": "fiction"
       },
@@ -1809,7 +1809,7 @@
         "answer": "discordant"
       },
       {
-        "text": "The ___ sounds of the orchestra tuning up drowned out the first notes of the symphony.",
+        "text": "The ___ findings of the two studies, which pointed to opposite conclusions, left the committee unable to agree on a policy.",
         "answer": "discordant"
       },
       {
@@ -1819,17 +1819,17 @@
     ],
     "misuse": [
       {
-        "text": "The discordant melody was so soft and sweet that the room fell silent in admiration.",
-        "why": "Discordant means clashing or not in harmony; a soft, sweet melody is harmonious."
+        "text": "The two experiments gave discordant results, so they matched each other exactly and confirmed the theory.",
+        "why": "Discordant means clashing or in disagreement; results that match and support each other are consistent."
       },
       {
-        "text": "The two friends were discordant about everything, so they always agreed on the best holiday.",
-        "why": "Discordant means in disagreement or clashing; agreeing on everything is the opposite."
+        "text": "Her discordant essay was full of spelling mistakes and had no clear argument.",
+        "why": "Discordant means clashing with something else, not simply poor or messy; an essay needs something to clash with, such as the evidence."
       }
     ],
     "partners": [
       "discordant views",
-      "discordant sounds",
+      "discordant evidence",
       "discordant with",
       "discordant results"
     ],
@@ -1846,7 +1846,7 @@
     "synonyms": [
       {
         "word": "dissonant",
-        "vs": "Dissonant is mainly about sounds that clash; discordant can describe clashing sounds, views, or results that do not fit together."
+        "vs": "Dissonant is mainly about sounds that clash; discordant is the usual choice for views, results or accounts that do not fit together."
       },
       {
         "word": "incompatible",
@@ -1859,8 +1859,8 @@
     ],
     "confusables": [
       {
-        "word": "dissident",
-        "note": "A dissident is a person who openly opposes an official line; discordant describes things that clash or do not match."
+        "word": "disconcerting",
+        "note": "Disconcerting means unsettling or upsetting; discordant means clashing or not agreeing with something else."
       }
     ],
     "roots": [
@@ -1934,7 +1934,7 @@
         "answer": "impetuous"
       },
       {
-        "text": "Rather than make an ___ purchase, he waited a month to compare prices and read the reviews.",
+        "text": "Rather than make an ___ purchase on a sudden rush of enthusiasm, he waited a month to compare prices and read the reviews.",
         "answer": "impetuous"
       }
     ],
@@ -2052,11 +2052,11 @@
         "answer": "malfeasance"
       },
       {
-        "text": "Auditors looked for signs of ___ in the accounts, such as payments with no invoices and contracts given to friends.",
+        "text": "Auditors looked for signs of ___, the formal term for wrongdoing by officials, such as payments with no invoices and contracts given to friends.",
         "answer": "malfeasance"
       },
       {
-        "text": "The report did not accuse the minister of ___, but it criticised his failure to act on warnings from his own staff.",
+        "text": "The report did not accuse the minister of ___ in office, meaning any law-breaking or abuse of power, but it criticised his failure to act on warnings from his own staff.",
         "answer": "malfeasance"
       }
     ],
@@ -2152,7 +2152,7 @@
         "setting": "conversation"
       },
       {
-        "text": "The guidance uses prosaic language so that every instruction can be understood by staff with no legal training.",
+        "text": "The guidance is deliberately prosaic, a list of practical steps with no flourishes, but staff say it is easy to follow.",
         "form": "prosaic",
         "setting": "formal"
       },
@@ -2169,7 +2169,7 @@
     ],
     "cloze": [
       {
-        "text": "The ___ explanation was that the train was late because of a signal fault, not a secret conspiracy.",
+        "text": "The ___ explanation, with nothing romantic or mysterious about it, was that the train was late because of a signal fault.",
         "answer": "prosaic"
       },
       {
@@ -2177,7 +2177,7 @@
         "answer": "prosaic"
       },
       {
-        "text": "Her novels are full of dreams and omens, but her letters are ___ lists of groceries and bills.",
+        "text": "Her novels are full of dreams and omens, but her letters are ___ lists of groceries and bills, with no imagination or colour in them.",
         "answer": "prosaic"
       }
     ],
@@ -2287,11 +2287,11 @@
         "answer": "vicarious"
       },
       {
-        "text": "Children often learn courtesy by ___ means, watching how adults greet guests and copying them.",
+        "text": "Children often learn courtesy through ___ learning, watching how adults greet guests rather than being taught, and copying them.",
         "answer": "vicarious"
       },
       {
-        "text": "Her ___ pride in her son's medal was so strong that she talked about the race for a week.",
+        "text": "Her ___ pleasure in her daughter's fame was the closest she ever came to being famous herself.",
         "answer": "vicarious"
       }
     ],
@@ -2380,8 +2380,8 @@
         "setting": "news"
       },
       {
-        "text": "A bit of sunshine and a lick of paint transmuted the dingy room into somewhere I actually want to sit.",
-        "form": "transmuted",
+        "text": "Somehow my gran transmutes a few leftovers into the best soup you have ever tasted.",
+        "form": "transmutes",
         "setting": "conversation"
       },
       {
@@ -2745,7 +2745,7 @@
         "setting": "conversation"
       },
       {
-        "text": "Within a year, the new steward had superseded the old one in every room of the house.",
+        "text": "The new steward soon superseded the old one, and by spring no servant remembered taking orders from anyone else.",
         "form": "superseded",
         "setting": "fiction"
       },
@@ -2761,11 +2761,11 @@
         "answer": "superseded"
       },
       {
-        "text": "The updated manual ___ every earlier edition, so please throw away the older copies.",
+        "text": "The updated manual ___ every earlier edition, which no longer applies, so please throw away the older copies.",
         "answer": "supersedes"
       },
       {
-        "text": "Newer technologies have been quick to ___ the old fax machines in most offices, though some lawyers still use them.",
+        "text": "Newer technologies have been quick to ___ the old fax machines, which most offices no longer use at all.",
         "answer": "supersede"
       }
     ],
@@ -2879,7 +2879,7 @@
     ],
     "cloze": [
       {
-        "text": "Safety fears have ___ the number of school trips this year, as teachers fear the cost of cover.",
+        "text": "Illness ___ the president's tour: instead of the planned ten days, she cut it short and flew home after three.",
         "answer": "curtailed"
       },
       {
@@ -2985,7 +2985,7 @@
         "setting": "fiction"
       },
       {
-        "text": "A flippant approach to evidence, treating every claim as equally doubtful, is no more rigorous than credulity.",
+        "text": "A flippant approach to evidence, brushing aside every objection with a joke, is no more rigorous than blind belief.",
         "form": "flippant",
         "setting": "academic"
       }
@@ -3145,20 +3145,15 @@
     ],
     "confusables": [
       {
-        "word": "hereafter",
-        "note": "Hereafter means from now on, or in a future life; heretofore means up to now, so the two point in opposite directions."
+        "word": "therefore",
+        "note": "Therefore means as a result; heretofore means until now. They look alike but point in different directions."
       }
     ],
-    "roots": [
-      {
-        "part": "fore",
-        "meaning": "before, in front (Old English)"
-      }
-    ],
+    "roots": [],
     "siblings": [
       "therefore",
-      "wherefore",
-      "forward"
+      "hitherto",
+      "hereafter"
     ],
     "tags": [
       "connecting"
@@ -3214,11 +3209,11 @@
         "answer": "monologue"
       },
       {
-        "text": "Rather than a conversation, the seminar became her ___, with her talking for forty minutes while the group waited.",
+        "text": "Rather than a conversation, the seminar became her ___, with only her voice heard for forty minutes while the group waited.",
         "answer": "monologue"
       },
       {
-        "text": "Each ___ in the novel gives the private thoughts of a different character, though no two accounts agree.",
+        "text": "Each ___ in the novel is a single character speaking alone for pages, giving private thoughts, though no two accounts agree.",
         "answer": "monologue"
       }
     ],
@@ -3263,8 +3258,8 @@
     ],
     "confusables": [
       {
-        "word": "dialogue",
-        "note": "Dialogue is talk between two or more people; a monologue is one person speaking, which is the key difference."
+        "word": "monotone",
+        "note": "A monotone is a flat, unvarying voice; a monologue is a long speech by one person, however lively."
       }
     ],
     "roots": [
@@ -3444,7 +3439,7 @@
     ],
     "cloze": [
       {
-        "text": "The council must ___ the mistake in the planning map before the public consultation opens next month.",
+        "text": "The airline has promised to ___ the wrong done to passengers whose flights were cancelled without notice, by paying full compensation.",
         "answer": "rectify"
       },
       {
@@ -3458,8 +3453,8 @@
     ],
     "misuse": [
       {
-        "text": "We rectified the sunshine so that it would stay on for the whole picnic.",
-        "why": "Rectify means put right a fault or wrong; nothing needed putting right, and weather cannot be corrected."
+        "text": "Please rectify your answers before the exam to see whether they are right.",
+        "why": "Rectify means to put right a known fault, not to check; use check or review for testing whether something is correct."
       },
       {
         "text": "The critic rectified the film's bold ending and praised its surprising risks.",
@@ -3932,7 +3927,7 @@
     ],
     "cloze": [
       {
-        "text": "The founders imagined a perfect ___ where every citizen would share the work and the wealth equally.",
+        "text": "The word ___ was coined from Greek words meaning 'no place', and it now describes any imagined society where everything is perfect.",
         "answer": "utopia"
       },
       {
@@ -3940,14 +3935,14 @@
         "answer": "utopia"
       },
       {
-        "text": "Many early socialists wrote about a ___ in which work would be a joy and poverty would be unknown.",
+        "text": "Many early socialists wrote about a ___, a society that has never existed anywhere, in which work would be a joy and poverty would be unknown.",
         "answer": "utopia"
       }
     ],
     "misuse": [
       {
-        "text": "The overcrowded city was a true utopia, with noisy traffic and long queues at every bus stop.",
-        "why": "Utopia means an imagined perfect society; a place full of problems is the opposite."
+        "text": "Our hotel was a utopia, because the room was clean and the staff were polite.",
+        "why": "A utopia is an imagined perfect society, not a pleasant place; a clean hotel with polite staff is simply good."
       },
       {
         "text": "The utopia of the cake was a little too dry, so we added some cream.",

@@ -1265,6 +1265,121 @@
     ]
   },
   {
+    "id": "meritocracy#n",
+    "headword": "meritocracy",
+    "pos": "n",
+    "sense": "power and rewards go to people by ability",
+    "forms": [],
+    "definition": "A system that gives power and rewards according to ability and effort, not wealth or birth.",
+    "register": "formal",
+    "nuance": "Meritocracy is a value-laden term in social and political writing, describing a society where advancement depends on talent and effort. Supporters praise it for fairness, while critics argue that wealth and privilege still shape who gets ahead, so the word is often used with a sceptical tone. Learners sometimes use it for any fair system, but the term refers to a whole social order.",
+    "everyday": "rewards for talent",
+    "examples": [
+      {
+        "text": "In the meritocracy the company promised, promotion would go to whoever worked hardest, regardless of family or school.",
+        "form": "meritocracy",
+        "setting": "news"
+      },
+      {
+        "text": "Sociologists argue that a true meritocracy would still be shaped by inherited advantages, such as the money that pays for tutors.",
+        "form": "meritocracy",
+        "setting": "academic"
+      },
+      {
+        "text": "My sister says the whole school is a meritocracy, but I think the teachers have favourites.",
+        "form": "meritocracy",
+        "setting": "conversation"
+      },
+      {
+        "text": "In the kingdom of the novel, the queen chose her ministers by their learning, a cold meritocracy that her courtiers hated.",
+        "form": "meritocracy",
+        "setting": "fiction"
+      },
+      {
+        "text": "The report recommends open competition for senior posts, to strengthen the meritocracy of the civil service.",
+        "form": "meritocracy",
+        "setting": "formal"
+      },
+      {
+        "text": "Critics argue that the exam system only looks like a meritocracy, because wealthy families buy extra tuition.",
+        "form": "meritocracy",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The new scheme rewards pupils for effort and ability alone, which its supporters present as a proper ___ in education.",
+        "answer": "meritocracy"
+      },
+      {
+        "text": "Critics say the ___ is a myth, since children from rich homes start with far more help than the rest.",
+        "answer": "meritocracy"
+      },
+      {
+        "text": "Rather than inherit the crown, a ___ is a state in which leaders are chosen for their ability, not their birth.",
+        "answer": "meritocracy"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The meritocracy at the party was delicious, and everyone agreed the cake was excellent.",
+        "why": "Meritocracy is a social system based on ability; it does not describe food or a party."
+      },
+      {
+        "text": "The meritocracy of the village meant that the oldest family always ran the council.",
+        "why": "This describes inherited privilege, the opposite of a meritocracy, in which power goes by ability."
+      }
+    ],
+    "partners": [
+      "a true meritocracy",
+      "a meritocracy of talent",
+      "a meritocracy in name only",
+      "an open meritocracy"
+    ],
+    "phrases": [
+      "In a meritocracy, ...",
+      "The myth of meritocracy...",
+      "Meritocracy assumes that..."
+    ],
+    "family": [
+      "meritocratic"
+    ],
+    "synonyms": [
+      {
+        "word": "technocracy",
+        "vs": "Technocracy means rule by experts; meritocracy is wider, rewarding ability and effort across society, not only specialists."
+      }
+    ],
+    "antonyms": [
+      "aristocracy",
+      "plutocracy"
+    ],
+    "confusables": [
+      {
+        "word": "meritorious",
+        "note": "Meritorious means deserving praise; meritocracy is a system in which people rise by ability."
+      }
+    ],
+    "roots": [
+      {
+        "part": "meritum",
+        "meaning": "deserving reward, merit (Latin)"
+      },
+      {
+        "part": "-cracy",
+        "meaning": "rule, government (Greek)"
+      }
+    ],
+    "siblings": [
+      "democracy",
+      "bureaucracy",
+      "autocracy"
+    ],
+    "tags": [
+      "society"
+    ]
+  },
+  {
     "id": "outmoded#adj",
     "headword": "outmoded",
     "pos": "adj",
@@ -2418,6 +2533,122 @@
     ]
   },
   {
+    "id": "patronage#n",
+    "headword": "patronage",
+    "pos": "n",
+    "sense": "support, usually money, given by a patron to a person or cause",
+    "forms": [],
+    "definition": "A form of support, often money, given to an artist, cause or institution by a backer.",
+    "register": "formal",
+    "nuance": "Patronage describes the financial or practical support that a wealthy person or body gives to art, learning or a good cause, and it is common in historical and cultural writing. It can also mean jobs or favours given to supporters in politics, a different and often criticised sense. Learners sometimes use it for any kind of backing, but it usually refers to ongoing support from a benefactor.",
+    "everyday": "financial backing",
+    "examples": [
+      {
+        "text": "The painter lived for years on the patronage of a rich merchant, who paid for her paints and her rent.",
+        "form": "patronage",
+        "setting": "fiction"
+      },
+      {
+        "text": "Historians debate how much the patronage of the church shaped the style of medieval painting.",
+        "form": "patronage",
+        "setting": "academic"
+      },
+      {
+        "text": "The orchestra survived the recession thanks to the patronage of a local family, who gave money every year.",
+        "form": "patronage",
+        "setting": "news"
+      },
+      {
+        "text": "Thanks to her patronage, the little bookshop on the corner has stayed open through three bad winters.",
+        "form": "patronage",
+        "setting": "conversation"
+      },
+      {
+        "text": "Applicants should name any patronage or sponsorship that has supported their research so far.",
+        "form": "patronage",
+        "setting": "formal"
+      },
+      {
+        "text": "Much of the city's art was produced under the patronage of wealthy merchant families.",
+        "form": "patronage",
+        "setting": "academic"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "Without the ___ of a wealthy merchant, who paid for his lessons and his paper, the young composer could never have trained.",
+        "answer": "patronage"
+      },
+      {
+        "text": "The museum has relied for a century on the ___ of rich collectors, who donate paintings and fund new galleries.",
+        "answer": "patronage"
+      },
+      {
+        "text": "Rather than state funding, the theatre survives on private ___ from local families who give money each year.",
+        "answer": "patronage"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "She showed her patronage by criticising the artist's work in front of the whole gallery.",
+        "why": "Patronage is support, usually money or backing; criticising someone's work in public is the opposite."
+      },
+      {
+        "text": "He used his patronage to win the spelling bee.",
+        "why": "Patronage is financial or other support given to a cause or person, not a skill that wins a contest."
+      }
+    ],
+    "partners": [
+      "private patronage",
+      "royal patronage",
+      "generous patronage",
+      "patronage of the arts"
+    ],
+    "phrases": [
+      "Under the patronage of...",
+      "The patronage of... shaped...",
+      "Such patronage raises questions about..."
+    ],
+    "family": [
+      "patron",
+      "patronise",
+      "patronising"
+    ],
+    "synonyms": [
+      {
+        "word": "sponsorship",
+        "vs": "Sponsorship is usually a business deal with publicity in return; patronage is support given freely, often because the patron admires the work."
+      },
+      {
+        "word": "backing",
+        "vs": "Backing is the general word for support; patronage suggests a benefactor who funds or promotes something over a long period."
+      }
+    ],
+    "antonyms": [
+      "neglect",
+      "indifference"
+    ],
+    "confusables": [
+      {
+        "word": "patronising",
+        "note": "Patronising means talking down to someone as if they were less able; it is nothing like giving support."
+      }
+    ],
+    "roots": [
+      {
+        "part": "patronus",
+        "meaning": "protector, sponsor (Latin)"
+      }
+    ],
+    "siblings": [
+      "patrician",
+      "paternal"
+    ],
+    "tags": [
+      "society"
+    ]
+  },
+  {
     "id": "relinquish#v",
     "headword": "relinquish",
     "pos": "v",
@@ -3002,6 +3233,121 @@
     ],
     "tags": [
       "time"
+    ]
+  },
+  {
+    "id": "languid#adj",
+    "headword": "languid",
+    "pos": "adj",
+    "sense": "slow and relaxed, lacking energy or spirit",
+    "forms": [],
+    "definition": "Slow and relaxed, with little energy, interest or enthusiasm.",
+    "register": "formal",
+    "nuance": "Languid describes someone or something that moves slowly and seems to lack energy, often in a relaxed or dreamy way. It can be used of a pose, a summer afternoon or a manner, and it is somewhat literary. A common mistake is to use it for simply lazy, which is critical, whereas languid can sound pleasant or elegant.",
+    "everyday": "lazy and slow",
+    "examples": [
+      {
+        "text": "On the hot afternoon the cat stretched out in a languid sprawl across the warm stones of the terrace.",
+        "form": "languid",
+        "setting": "fiction"
+      },
+      {
+        "text": "The essay describes the languid pace of the Victorian novel, which lingers over every description for pages.",
+        "form": "languid",
+        "setting": "academic"
+      },
+      {
+        "text": "Trading was languid on Monday, with few buyers or sellers and prices barely moving.",
+        "form": "languid",
+        "setting": "news"
+      },
+      {
+        "text": "After the big lunch, Dad sat in a languid heap on the sofa and refused to move until the film ended.",
+        "form": "languid",
+        "setting": "conversation"
+      },
+      {
+        "text": "The inspector described the languid response to the flood warnings as a serious failure.",
+        "form": "languid",
+        "setting": "formal"
+      },
+      {
+        "text": "She gave him a languid smile over her glass, as if nothing in the world could hurry her.",
+        "form": "languid",
+        "setting": "fiction"
+      }
+    ],
+    "cloze": [
+      {
+        "text": "The summer afternoon passed in a ___ haze, with nobody in the garden willing to do more than doze in the shade.",
+        "answer": "languid"
+      },
+      {
+        "text": "After weeks of rushing, the holiday felt like a ___ pause, a chance to lie in bed and do nothing at all.",
+        "answer": "languid"
+      },
+      {
+        "text": "The ___ movement of the river, slow and unhurried, made it look as though time itself had slowed down.",
+        "answer": "languid"
+      }
+    ],
+    "misuse": [
+      {
+        "text": "The languid runner sprinted to the finish line in record time.",
+        "why": "Languid means slow and lacking energy; a record-breaking sprint is energetic."
+      },
+      {
+        "text": "The languid alarm rang loudly and woke the entire street.",
+        "why": "Languid describes slow, relaxed movement or manner; a loud alarm is the opposite."
+      }
+    ],
+    "partners": [
+      "a languid pose",
+      "languid summer",
+      "a languid smile",
+      "languid movement"
+    ],
+    "phrases": [
+      "In a languid...",
+      "The languid pace of...",
+      "A languid tone..."
+    ],
+    "family": [
+      "languidly",
+      "languor"
+    ],
+    "synonyms": [
+      {
+        "word": "lethargic",
+        "vs": "Lethargic suggests tiredness or sluggishness and is often negative; languid can be relaxed, even pleasant, and often describes a pose or pace."
+      },
+      {
+        "word": "listless",
+        "vs": "Listless means lacking interest or energy, often in a sad way; languid is slower and more relaxed, sometimes deliberately so."
+      }
+    ],
+    "antonyms": [
+      "energetic",
+      "brisk"
+    ],
+    "confusables": [
+      {
+        "word": "languish",
+        "note": "Languish means to suffer neglect or waste away; languid means slow and relaxed."
+      }
+    ],
+    "roots": [
+      {
+        "part": "languere",
+        "meaning": "to be faint, weary (Latin)"
+      }
+    ],
+    "siblings": [
+      "languish",
+      "languor"
+    ],
+    "tags": [
+      "describing"
     ]
   },
   {
