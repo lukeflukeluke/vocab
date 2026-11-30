@@ -301,7 +301,7 @@ small prepaid credit, create an API key, and paste it into Cloudflare as a secre
 
 Done when: you get AI feedback on a sentence you wrote.
 
-### [ ] C4, [ ] C5: Content batches 4 and 5 (about 750 total)
+### [x] C4, [x] C5: Content batches 4 and 5 (about 750 total)
 ### [ ] F3: Feedback and fixes
 
 ---

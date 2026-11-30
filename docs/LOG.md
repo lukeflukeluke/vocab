@@ -4,6 +4,46 @@ Newest first. Every session adds an entry at the top.
 
 ---
 
+## 2026-11-30 · C4 and C5: Content batches 4 and 5
+
+**Done**
+- 316 new entries: `004-batch.json` (153, candidate positions 517 to 696) and
+  `005-batch.json` (163, positions 697 to 876). The bank is now 838 entries, each with a
+  "Make it academic" pair.
+- 37 skips recorded in `content/skipped.txt` (28 family members of existing entries, 8
+  everyday words, 1 archaic).
+- Ten Haiku writers (five per batch), each part reviewed by a Sonnet reviewer, which
+  changed about 75% of entries. The main fixes:
+  - Misuse sentences that were nonsense or correct English became realistic learner
+    errors.
+  - Entries mixing two senses were narrowed.
+  - Blanks where a near-synonym fitted got clues.
+- Fixed four older family lists that named different words: meritocracy (under
+  meritorious), languid (languish), cognition (cognizant) and patronage (patronizing)
+  are now siblings. Writers had skipped those words because of them; they now have
+  entries. Writers also wrongly skipped affluent, disdain, expedite and extrinsic, and
+  missed unassailable; all five were added.
+
+**Decisions**
+- C4 and C5 ship in one pull request, since their drafts shared the branch.
+- The usage limit cut the writers off halfway. They were resumed after the reset, so no
+  work was lost.
+
+**Notes for later sessions**
+- Haiku writers misjudge "family member" (affluent is not a form of superfluous). Check
+  their skips against `family` lists by hand. A family list should only hold the same
+  word in other parts of speech; words that share a root belong in `siblings`.
+- Some American headword spellings (polarize, rancor) come from the candidate list. The
+  app accepts both spellings in answers.
+
+**Owner to-dos**
+- Nothing.
+
+**What's next**: the plan's build and content sessions are done. F1-F3 (feedback) need
+your notes from using the app.
+
+---
+
 ## 2026-11-30 · S15: Personal FSRS tuning
 
 **Done**
