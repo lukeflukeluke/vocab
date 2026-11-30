@@ -43,7 +43,7 @@
     ],
     "cloze": [
       {
-        "text": "The report praised the district's character as a place of several cultures, each with its own schools and shops, living side by side.",
+        "text": "The report praised the district's ___ character: several cultures living side by side, each with its own schools and shops.",
         "answer": "multicultural"
       },
       {
@@ -365,7 +365,7 @@
     "everyday": "harsh",
     "examples": [
       {
-        "text": "Campaigners say the new fines will hit low-income drivers hardest, even when their mistakes are minor.",
+        "text": "Campaigners say the new punitive fines will hit low-income drivers hardest, even when their mistakes are minor.",
         "form": "punitive",
         "setting": "news"
       },
@@ -1154,7 +1154,7 @@
     "synonyms": [
       {
         "word": "dearth",
-        "vs": "Dearth is a stronger, more literary word for a severe shortage; paucity is more neutral and used in reports for a limited amount of something needed."
+        "vs": "Dearth is a stronger, more literary word for a severe shortage; paucity is more neutral, used for a limited amount of something needed."
       },
       {
         "word": "scarcity",
@@ -2681,7 +2681,7 @@
     "synonyms": [
       {
         "word": "abstract",
-        "vs": "An abstract is a short summary at the start of an academic article, with a fixed place; a synopsis can summarise any text, plan or film."
+        "vs": "An abstract is a short summary placed at the start of an academic article; a synopsis can summarise any text or film."
       },
       {
         "word": "outline",
@@ -3174,7 +3174,7 @@
     ],
     "definition": "A long speech by one person, in a play or in a conversation that leaves no room for others.",
     "register": "neutral",
-    "nuance": "Monologue is used in theatre and literature for a long speech by one character, often revealing their thoughts. In everyday speech it describes someone who talks at length without listening. In academic writing it can describe a text where one voice dominates, such as a report that ignores other views. Use dialogue for an exchange between people.",
+    "nuance": "Monologue is used in theatre and literature for a long speech by one character, often revealing their thoughts. In everyday speech it describes someone who talks at length without listening. In academic writing it can describe a text where one voice dominates, such as a report that ignores other views.",
     "everyday": "long speech",
     "examples": [
       {
@@ -3250,7 +3250,7 @@
     "synonyms": [
       {
         "word": "soliloquy",
-        "vs": "A soliloquy is a speech in a play where a character speaks their thoughts alone on stage; a monologue can be spoken to others, and is wider."
+        "vs": "A soliloquy is a speech where a character speaks their thoughts alone on stage; a monologue can be spoken to others too."
       },
       {
         "word": "lecture",
@@ -3605,7 +3605,7 @@
     "synonyms": [
       {
         "word": "equality",
-        "vs": "Equality is the general word for being equal in rights or treatment; parity is more technical and often refers to matching pay, status or standards between groups."
+        "vs": "Equality is the general word for equal rights or treatment; parity is more technical, often about matching pay, status or standards."
       },
       {
         "word": "equivalence",
@@ -3645,7 +3645,7 @@
     "forms": [],
     "definition": "Lasting only for a short time, passing quickly, or staying only briefly in a place.",
     "register": "formal",
-    "nuance": "Transient describes something that does not last, such as a mood, a fashion, a population of workers or a short-lived effect. It is common in academic and news writing. It can be neutral, as in a transient population, or slightly literary, as in transient beauty. It is less casual than short-lived, and it often suggests the thing is passing through.",
+    "nuance": "Transient describes something that does not last, such as a mood, a fashion, a population of workers or a short-lived effect. It can be neutral, as in a transient population, or slightly literary, as in transient beauty. It is less casual than short-lived, and it often suggests the thing is passing through.",
     "everyday": "temporary",
     "examples": [
       {
@@ -3769,6 +3769,7 @@
       "marginalizes",
       "marginalized",
       "marginalizing",
+      "marginalise",
       "marginalises",
       "marginalised",
       "marginalising"
@@ -3825,7 +3826,7 @@
     ],
     "misuse": [
       {
-        "text": "The new policy will marginalise the city's parks, adding trees and benches to every square.",
+        "text": "The new policy will marginalize the city's parks, adding trees and benches to every square.",
         "why": "Marginalise means push to the edge and ignore; adding trees and benches is the opposite."
       },
       {
@@ -3971,7 +3972,7 @@
     "synonyms": [
       {
         "word": "paradise",
-        "vs": "Paradise is a religious or poetic word for a place of perfect happiness, often a place rather than a society; utopia describes a planned, imagined society."
+        "vs": "Paradise is a religious or poetic word for a place of perfect happiness; utopia describes a planned, imagined society."
       },
       {
         "word": "ideal",
